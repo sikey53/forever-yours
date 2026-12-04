@@ -1104,7 +1104,7 @@ const MY_CLASS = window.FY_CLASS || 'druid';
 const CLASS_COLORS = {general:'#c9bfa8', druid:'#FF7C0A', hunter:'#AAD372', mage:'#3FC7EB', paladin:'#F48CBA', priest:'#F2F2F2', rogue:'#FFF468', shaman:'#2E8BFF', warlock:'#8788EE', warrior:'#C69B6D'};
 const TYPE_COLORS = {XP:'var(--spam)', Fix:'var(--caster)', Issue:'var(--long)', Launch:'var(--gold)', News:'var(--muted)', Event:'var(--cat)'};
 const NEWS = {
-  checked: '2026-12-03',
+  checked: '2026-12-04',
   milestones: [
     {name:'Launch', date:'2026-11-04', detail:'Forever went live in all regions.', source:'https://www.warcrafttavern.com/forever/news/world-of-warcraft-forever-is-now-live/', items:[
       [null,'Everyone starts at level 1. Beta characters were wiped.'],
@@ -1116,12 +1116,15 @@ const NEWS = {
       ['warlock','Affliction: damage over time spells made worth casting next to Wrack, without raising total damage.'],
       ['shaman','Enhancement: Strength and Attack Power made better than Intellect and Spell Power.'],
       [null,'Most quests from level 48 give gold. The 1 copper Auction House deposit was pulled and comes with weekly maintenance on November 17 (Americas) and 18 (Europe).']]},
-    {name:'First raids', date:'2026-12-09', detail:'The first raids open for level 60 characters.', source:'https://www.warcrafttavern.com/forever/news/world-of-warcraft-forever-is-now-live/', items:[
-      [null,'Barrow Deeps'],[null,'Hyjal Summit'],[null,"Onyxia's Lair"]]},
+    {name:'First raids', date:'2026-12-09', detail:'The first raids open for level 60 characters at 3:00 pm PST in every region. All raids reset weekly.', source:'https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9', items:[
+      [null,'The Barrow Deeps: 10 players, 8 bosses'],[null,'Hyjal Summit: 20 players, 13 bosses'],[null,"Onyxia's Lair: 40 players, Drakefire Amulet needed"]]},
     {name:'Hardcore', date:null, detail:'Blizzard has announced the Hardcore ruleset for after launch, with no date yet.', source:'https://www.zockify.com/forever/', items:[
       [null,'The launch roadmap placed it in winter 2026.']]}
   ],
   announced: [
+    ['Dec 4','News','Raids open December 9 at 3:00 pm PST in every region for level 60: The Barrow Deeps (10 players, 8 bosses), Hyjal Summit (20 players, 13 bosses) and Onyxia\'s Lair (40 players). All raids reset weekly, on Tuesdays 7:00 am PST in the Americas and Wednesdays 5:00 am CET in Europe. Onyxia needs the Drakefire Amulet in your bags, from the Blackrock Spire attunement quests.','https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9'],
+    ['Dec 3','Fix','New hotfixes: Dire Maul Tribute buffs end on death, Retribution Eye for an Eye hits the attacker, Assassination Relentless Strikes follows its talent rank, Preparation resets Shank, Demonic Aegis no longer drops Demon Armor on instance changes, Baron Rivendare opens the Stratholme portcullis.','https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18'],
+    ['Dec 3','News','Official Forever podcast episode 9 on raids: no launch raid boss has damage immunities, some bosses are reputation gated and closed in week 1, some fights are easier with certain classes, and the first legendary, Taldramir, the Whispering Wood, is a healer staff.','https://www.warcrafttavern.com/forever/news/episode-9-of-the-wow-forever-podcast-covers-raids/'],
     ['Dec 1','Fix','New hotfixes: each point of Stamina above 20 gives 15 health (was 10), food, bandages and healing potions heal 25% more and drinks give 25% more mana, while level 50+ dungeon enemies hit 10% harder and outdoor enemies 20% harder. Blizzard calls it a first step against burst in PvP, with more PvP changes coming.','https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026'],
     ['Nov 28','News','Dire Maul Tribute chest: Wowhead testing found it holds up to 3 blue items and loses one (down to 1) each time a guard or King Gordok is reset, or when Captain Kromcrush is still at his post as the chest spawns. Using the Gordok Ogre Suit on him or sending him away after the King dies keeps all 3. Blizzard has not confirmed it.','https://happygamer.com/wow-forever-dire-maul-tribute-run-chest-loot-187116/'],
     ['Nov 25','Fix','New hotfixes: Balance Druid talent rework (Starlight Wrath, Moon and Stars, Dreamstate, Moonkin Form +10% damage; Improved Starfire now 2 points and refunds talents if you had 3 or more), Alterac Valley reworked so objectives give more reputation than the General, Oath of Light lasts an hour, hunter and warlock pet crit fixed.','https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026'],
@@ -1155,6 +1158,7 @@ const NEWS = {
   /* rows: [date, text, planned?] newest first */
   changes: {
     general:[
+      ['Dec 3','Dire Maul Tribute buffs now end on death. Baron Rivendare opens the Stratholme outer portcullis when he dies or resets. Discombobulator Ray dismounts targets again. Tastyfish schools keep spawning after the Fishing Extravaganza winners are declared. "A Crumpled-Up Note" no longer drops for Horde in Blackrock Depths.'],
       ['Dec 1','Each point of Stamina above 20 gives 15 health (was 10): about 25% more health while leveling, about 35% at 60 in dungeon or Honor gear. Food, bandages and healing potions heal 25% more, drinks restore 25% more mana. Enemies in level 50+ dungeons deal 10% more damage, outdoor enemies 20% more.'],
       ['Dec 1','Dire Maul Immol\'thar and Tsu\'zee, Scholomance Rattlegore and Stratholme Timmy the Cruel and Ramstein respawn on reset. Stratholme Jarien and Sothos loot goes to the party. Blackthorne\'s Ward can no longer be dispelled. Don Rodrigo\'s Band has no class restriction but is unique with Don Julio\'s Band. Undead Touch of the Grave no longer triggers on targets in breakable crowd control or roots. Cooking, Engineering and quest fixes.'],
       ['Nov 25','Alterac Valley: killing the enemy General gives much less reputation and honor, towers, graveyards, mines, Lieutenants and enemy NPCs give more. Long match bonus after 20 min (was 60). Enemy NPCs hit harder with more health, Generals and Warmasters are stronger while objectives stand.'],
@@ -1224,6 +1228,7 @@ const NEWS = {
       ['Nov 2','Frost Blast, Piercing Ice and Arcane Focus removed. Critical Mass 3 points for 6% crit.']
     ],
     paladin:[
+      ['Dec 3','Retribution: Eye for an Eye now hits whoever struck you (it hit your current target) and no longer triggers on crits from heals over time. Sanctified Judgements no longer refunds too much mana with Benediction.'],
       ['Nov 25','Holy: Oath of Light lasts 1 hour (was 5 min). Exorcism can crit, Judgements refresh from attacks below 20 sec, Libram of Law works with Judgement of Command. The epic mount quests grant Journeyman Riding, and those who already did them can claim it from Danitha Morr or Lord Grayson Shadowbreaker.'],
       ['Nov 24','Summon Charger and Summon Forsaken Charger now also teach Journeyman Riding.'],
       ['Nov 19','Retribution: Two-Handed Weapon Specialization now boosts all Holy damage while a two-handed weapon is equipped.'],
@@ -1250,6 +1255,7 @@ const NEWS = {
       ['Nov 2','Vampiric Embrace can no longer crit. Cure and Abolish Disease no longer remove Shadowform.']
     ],
     rogue:[
+      ['Dec 3','Assassination: Relentless Strikes now follows your talent rank (it acted as 5/5). Subtlety: Preparation now resets Shank.'],
       ['Dec 1','Sap can no longer raise weapon skill. Hack and Slash reapplies after resurrecting in a battleground.'],
       ['Nov 25','Poised is no longer lost when you cast Sap or Distract in Stealth. Poisons and Blinding Powder stay bind on pickup for now while Blizzard fixes a bug.'],
       ['Nov 24','Poisons and Blinding Powder now bind on pickup and sell to vendors for nothing.'],
@@ -1275,6 +1281,7 @@ const NEWS = {
       ['Nov 2','Riptide 40% cheaper, 12 sec cooldown, no instant heal. Lava Burst replaced by Call of Thunder.']
     ],
     warlock:[
+      ['Dec 3','Demonology: Demonic Aegis no longer makes Demon Skin and Demon Armor fall off when entering or leaving instances.'],
       ['Dec 1','Succubus and Incubus spell crit fixed. Affliction: Wrack no longer pushed to action bars. Demonology: Demonic Sacrifice kept on login with a Demonic Pact pet. Destruction: Bane of Havoc keeps working when the target changes or despawns. Magician\'s Cord can be bought by warlocks.'],
       ['Nov 25','Pet melee attacks can crit again (were at 0%). Succubus and Incubus crit 5% less (was too high). Dreadsteed of Xoroth grants Journeyman Riding, past completers can claim it from Zevrost or Ursula Deline.'],
       ['Nov 24','Summon Dreadsteed now also teaches Journeyman Riding.'],
