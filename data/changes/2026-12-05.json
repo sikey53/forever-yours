@@ -1,0 +1,346 @@
+{
+ "date": "2026-12-05",
+ "changes": [
+  {
+   "class": "druid",
+   "kind": "spell",
+   "name": "Lacerate",
+   "what": "changed",
+   "field": "d",
+   "old": "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 10% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target.",
+   "new": "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target."
+  },
+  {
+   "class": "druid",
+   "kind": "talent",
+   "name": "Lacerate",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 10% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target."
+   ],
+   "new": [
+    "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target."
+   ]
+  },
+  {
+   "class": "druid",
+   "kind": "talent",
+   "name": "Natural Reaction",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Increases your dodge chance by 1%, and gives you a 20% chance to gain 5 Rage each time you dodge.",
+    "Increases your dodge chance by 2%, and gives you a 40% chance to gain 5 Rage each time you dodge.",
+    "Increases your dodge chance by 3%, and gives you a 60% chance to gain 5 Rage each time you dodge.",
+    "Increases your dodge chance by 4%, and gives you a 80% chance to gain 5 Rage each time you dodge.",
+    "Increases your dodge chance by 5%, and gives you a 100% chance to gain 5 Rage each time you dodge."
+   ],
+   "new": [
+    "Increases your dodge chance by 2%, and gives you a 20% chance to gain 5 Rage each time you dodge.",
+    "Increases your dodge chance by 4%, and gives you a 40% chance to gain 5 Rage each time you dodge.",
+    "Increases your dodge chance by 6%, and gives you a 60% chance to gain 5 Rage each time you dodge.",
+    "Increases your dodge chance by 8%, and gives you a 80% chance to gain 5 Rage each time you dodge.",
+    "Increases your dodge chance by 10%, and gives you a 100% chance to gain 5 Rage each time you dodge."
+   ]
+  },
+  {
+   "class": "hunter",
+   "kind": "spell",
+   "name": "Volley",
+   "what": "changed",
+   "field": "cd",
+   "old": "",
+   "new": "30 sec"
+  },
+  {
+   "class": "hunter",
+   "kind": "spell",
+   "name": "Trueshot Aura",
+   "what": "changed",
+   "field": "d",
+   "old": "Increases the Ranged Attack Power of party or raid members within 45 yds by 20.",
+   "new": "Increases the Ranged Attack Power of party or raid members within 45 yds by 15."
+  },
+  {
+   "class": "hunter",
+   "kind": "spell",
+   "name": "Summon Hawk",
+   "what": "changed",
+   "field": "d",
+   "old": "Command a hawk to dive-bomb your targeted enemy, dealing 32 plus 5% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
+   "new": "Command a hawk to dive-bomb your targeted enemy, dealing 24 plus 4% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot."
+  },
+  {
+   "class": "hunter",
+   "kind": "spell",
+   "name": "Hunter's Mark",
+   "what": "changed",
+   "field": "d",
+   "old": "Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by 26. In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible. The target also appears on the mini-map. Lasts for 2 min.",
+   "new": "Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by 15. In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible. The target also appears on the mini-map. Lasts for 2 min."
+  },
+  {
+   "class": "hunter",
+   "kind": "spell",
+   "name": "Arcane Shot",
+   "what": "changed",
+   "field": "d",
+   "old": "An instant shot that causes 25 Arcane damage.",
+   "new": "An instant shot that causes 18 Arcane damage."
+  },
+  {
+   "class": "hunter",
+   "kind": "talent",
+   "name": "Trueshot Aura",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Increases the Ranged Attack Power of party or raid members within 45 yds by 20."
+   ],
+   "new": [
+    "Increases the Ranged Attack Power of party or raid members within 45 yds by 15."
+   ]
+  },
+  {
+   "class": "hunter",
+   "kind": "talent",
+   "name": "Lone Wolf",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "You deal 20% increased damage with all attacks while you do not have an active pet."
+   ],
+   "new": [
+    "You deal 15% increased damage with all attacks while you do not have an active pet."
+   ]
+  },
+  {
+   "class": "hunter",
+   "kind": "talent",
+   "name": "Summon Hawk",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Command a hawk to dive-bomb your targeted enemy, dealing 32 plus 5% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot."
+   ],
+   "new": [
+    "Command a hawk to dive-bomb your targeted enemy, dealing 24 plus 4% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot."
+   ]
+  },
+  {
+   "class": "paladin",
+   "kind": "spell",
+   "name": "Seal of Fury",
+   "what": "changed",
+   "field": "d",
+   "old": "Fills you with divine fury for 30 sec, causing melee attacks to deal an additional 6 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 50% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 32 to 34 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+   "new": "Fills you with divine fury for 30 sec, causing melee attacks to deal an additional 6 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 32 to 34 Holy damage to an enemy and taunts the target to attack you for 3 sec."
+  },
+  {
+   "class": "paladin",
+   "kind": "spell",
+   "name": "Holy Shock",
+   "what": "changed",
+   "field": "d",
+   "old": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 110 to 118 healing to an ally.",
+   "new": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 132 to 142 healing to an ally."
+  },
+  {
+   "class": "paladin",
+   "kind": "spell",
+   "name": "Righteous Fury",
+   "what": "changed",
+   "field": "d",
+   "old": "Increases all threat generated by 33%, and all threat generated by your Holy attacks by an additional 90%. Lasts 30 min.",
+   "new": "Increases all threat generated by 80%, and all threat generated by your Holy attacks by an additional 90%. Lasts 30 min."
+  },
+  {
+   "class": "paladin",
+   "kind": "talent",
+   "name": "Holy Shock",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 110 to 118 healing to an ally."
+   ],
+   "new": [
+    "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 132 to 142 healing to an ally."
+   ]
+  },
+  {
+   "class": "paladin",
+   "kind": "talent",
+   "name": "Improved Righteous Fury",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "While Righteous Fury is active, all damage taken is reduced by 3%.",
+    "While Righteous Fury is active, all damage taken is reduced by 6%.",
+    "While Righteous Fury is active, all damage taken is reduced by 9%."
+   ],
+   "new": [
+    "While Righteous Fury is active, all damage taken is reduced by 4%.",
+    "While Righteous Fury is active, all damage taken is reduced by 8%.",
+    "While Righteous Fury is active, all damage taken is reduced by 12%."
+   ]
+  },
+  {
+   "class": "priest",
+   "kind": "talent",
+   "name": "Improved Mind Flay",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Each instance of damage of Mind Flay deals 10% more damage than its previous instance of damage.",
+    "Each instance of damage of Mind Flay deals 20% more damage than its previous instance of damage."
+   ],
+   "new": [
+    "Each instance of damage of Mind Flay deals 18% more damage than its previous instance of damage.",
+    "Each instance of damage of Mind Flay deals 25% more damage than its previous instance of damage."
+   ]
+  },
+  {
+   "class": "priest",
+   "kind": "talent",
+   "name": "Shadow Weaving",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Your Shadow damage spells have a 33% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times.",
+    "Your Shadow damage spells have a 67% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times.",
+    "Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times."
+   ],
+   "new": [
+    "Your Shadow damage spells have a 33% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times.",
+    "Your Shadow damage spells have a 67% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times.",
+    "Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times."
+   ]
+  },
+  {
+   "class": "rogue",
+   "kind": "spell",
+   "name": "Hemorrhage",
+   "what": "changed",
+   "field": "d",
+   "old": "An instant strike that deals 100% weapon damage (145% if a Dagger is equipped) and causes the target to take 15% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point.",
+   "new": "An instant strike that deals 145% weapon damage (210% if a Dagger is equipped) and causes the target to take 40% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point."
+  },
+  {
+   "class": "rogue",
+   "kind": "spell",
+   "name": "Mutilate",
+   "what": "changed",
+   "field": "d",
+   "old": "Instantly attacks with both weapons for 90% weapon damage plus an additional 36 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
+   "new": "Instantly attacks with both weapons for 100% weapon damage plus an additional 36 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points."
+  },
+  {
+   "class": "rogue",
+   "kind": "talent",
+   "name": "Boot Knife",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Grants your Shank ability a 20% chance to add 2 Combo Points to the target.",
+    "Grants your Shank ability a 40% chance to add 2 Combo Points to the target.",
+    "Grants your Shank ability a 60% chance to add 2 Combo Points to the target.",
+    "Grants your Shank ability a 80% chance to add 2 Combo Points to the target.",
+    "Grants your Shank ability a 100% chance to add 2 Combo Points to the target."
+   ],
+   "new": [
+    "Grants your Shank ability a 20% chance to add 2 Combo Points to the target. When it triggers, your next Finishing Move also costs 10 less Energy.",
+    "Grants your Shank ability a 40% chance to add 2 Combo Points to the target. When it triggers, your next Finishing Move also costs 10 less Energy.",
+    "Grants your Shank ability a 60% chance to add 2 Combo Points to the target. When it triggers, your next Finishing Move also costs 10 less Energy.",
+    "Grants your Shank ability a 80% chance to add 2 Combo Points to the target. When it triggers, your next Finishing Move also costs 10 less Energy.",
+    "Grants your Shank ability a 100% chance to add 2 Combo Points to the target. When it triggers, your next Finishing Move also costs 10 less Energy."
+   ]
+  },
+  {
+   "class": "rogue",
+   "kind": "talent",
+   "name": "Hemorrhage",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "An instant strike that deals 100% weapon damage (145% if a Dagger is equipped) and causes the target to take 15% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point."
+   ],
+   "new": [
+    "An instant strike that deals 145% weapon damage (210% if a Dagger is equipped) and causes the target to take 40% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point."
+   ]
+  },
+  {
+   "class": "rogue",
+   "kind": "talent",
+   "name": "Mutilate",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Instantly attacks with both weapons for 90% weapon damage plus an additional 36 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points."
+   ],
+   "new": [
+    "Instantly attacks with both weapons for 100% weapon damage plus an additional 36 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points."
+   ]
+  },
+  {
+   "class": "rogue",
+   "kind": "talent",
+   "name": "Aggression",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Increases the damage of your Sinister Strike and Eviscerate abilities by 5%.",
+    "Increases the damage of your Sinister Strike and Eviscerate abilities by 10%.",
+    "Increases the damage of your Sinister Strike and Eviscerate abilities by 15%."
+   ],
+   "new": [
+    "Increases the damage of your Sinister Strike and Eviscerate abilities by 10%.",
+    "Increases the damage of your Sinister Strike and Eviscerate abilities by 20%.",
+    "Increases the damage of your Sinister Strike and Eviscerate abilities by 30%."
+   ]
+  },
+  {
+   "class": "shaman",
+   "kind": "spell",
+   "name": "Lightning Mastery",
+   "what": "changed",
+   "field": "cd",
+   "old": "3 min",
+   "new": "2 min"
+  },
+  {
+   "class": "shaman",
+   "kind": "talent",
+   "name": "Call of Thunder",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%."
+   ],
+   "new": [
+    "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%, and reduces their Mana cost by 50%."
+   ]
+  },
+  {
+   "class": "shaman",
+   "kind": "talent",
+   "name": "Maelstrom Weapon",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec. Activates about 6 times per minute.",
+    "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec. Activates about 7 times per minute.",
+    "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec. Activates about 8 times per minute.",
+    "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec. Activates about 9 times per minute.",
+    "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec. Activates about 10 times per minute."
+   ],
+   "new": [
+    "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Each stack also increases that Lightning Bolt's damage by 3%. Stacks up to 5 times. Lasts 30 sec. Activates about 6 times per minute. Also increases your spell hit chance by 1%.",
+    "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Each stack also increases that Lightning Bolt's damage by 6%. Stacks up to 5 times. Lasts 30 sec. Activates about 7 times per minute. Also increases your spell hit chance by 3%.",
+    "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Each stack also increases that Lightning Bolt's damage by 9%. Stacks up to 5 times. Lasts 30 sec. Activates about 8 times per minute. Also increases your spell hit chance by 5%.",
+    "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Each stack also increases that Lightning Bolt's damage by 12%. Stacks up to 5 times. Lasts 30 sec. Activates about 9 times per minute. Also increases your spell hit chance by 7%.",
+    "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Each stack also increases that Lightning Bolt's damage by 15%. Stacks up to 5 times. Lasts 30 sec. Activates about 10 times per minute. Also increases your spell hit chance by 9%."
+   ]
+  }
+ ]
+}
