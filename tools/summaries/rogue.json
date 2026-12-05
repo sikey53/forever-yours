@@ -208,8 +208,8 @@
   "sig": "An instant strike that deals #% weapon damage (#% if a Dagger is equipped) and causes the target to take #% increased Rupture and Garrote damage from the Rogue. Lasts # sec. Awards # Combo Point."
  },
  "Boot Knife": {
-  "t": "Shank adds 2 combo points",
-  "sig": "Grants your Shank ability a #% chance to add # Combo Points to the target."
+  "t": "Shank has a {1}% chance to add {2} combo points, then your next finisher costs {3} less Energy",
+  "sig": "Grants your Shank ability a #% chance to add # Combo Points to the target. When it triggers, your next Finishing Move also costs # less Energy."
  },
  "Death Mark": {
   "t": "Finisher that stores your damage and releases it after {1} sec",
