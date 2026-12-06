@@ -209,7 +209,7 @@
  },
  "Boot Knife": {
   "t": "Shank has a {1}% chance to add {2} combo points, then your next finisher costs {3} less Energy",
-  "sig": "Grants your Shank ability a #% chance to add # Combo Points to the target. When it triggers, your next Finishing Move also costs # less Energy."
+  "sig": "Grants your Shank ability a #% chance to add # Combo Points to the target and cause your next Finishing Move to cost # less Energy."
  },
  "Death Mark": {
   "t": "Finisher that stores your damage and releases it after {1} sec",

@@ -188,8 +188,8 @@
   "sig": "Reduces the cooldown of your Trap and Deterrence abilities by #%."
  },
  "Strider Kick": {
-  "t": "Weapon kick, +{2}% speed for {3} sec",
-  "sig": "A powerful kick that deals #% melee weapon damage and increases movement speed by #% for # sec."
+  "t": "Weapon kick, +{2}% speed for {3} sec, shares a cooldown with Aimed Shot and Multi-Shot",
+  "sig": "A powerful kick that deals #% melee weapon damage and increases movement speed by #% for # sec. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot."
  },
  "Lightning Reflexes": {
   "t": "+{1}% Agility",

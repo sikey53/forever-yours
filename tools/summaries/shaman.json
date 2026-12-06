@@ -49,7 +49,7 @@
  },
  "Call of Thunder": {
   "t": "+{1}% Lightning crit and {2}% cheaper Lightning Bolt and Chain Lightning",
-  "sig": "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by #%, and reduces their Mana cost by #%."
+  "sig": "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by #% and reduces their Mana cost by #%."
  },
  "Lightning Overload": {
   "t": "{1}% chance Lightning casts a free half-damage copy",
@@ -128,8 +128,8 @@
   "sig": "When you Stormstrike, you have a #% chance to gain #% mana regeneration while casting spells for # sec, and Stormstrike's cooldown has a #% chance to reset each time you Dodge or Parry."
  },
  "Maelstrom Weapon": {
-  "t": "Hits make your next Lightning Bolt {1}% faster and cheaper and {2}% stronger per stack, up to {3} stacks, plus {6}% spell hit",
-  "sig": "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by #%. Each stack also increases that Lightning Bolt's damage by #%. Stacks up to # times. Lasts # sec. Activates about # times per minute. Also increases your spell hit chance by #%."
+  "t": "+{1}% spell hit; hits make your next Lightning Bolt {2}% faster and cheaper and {3}% stronger per stack, up to {4} stacks",
+  "sig": "Increases your chance to hit with spells by #% and when you deal damage with a melee attack, you have a chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by #% and to increase its damage by #%. Stacks up to # times. Lasts # sec. Activates about # times per minute."
  },
  "Rage of the Farseer": {
   "t": "+{1}% attack speed for {2} sec",
