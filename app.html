@@ -1104,7 +1104,7 @@ const MY_CLASS = window.FY_CLASS || 'druid';
 const CLASS_COLORS = {general:'#c9bfa8', druid:'#FF7C0A', hunter:'#AAD372', mage:'#3FC7EB', paladin:'#F48CBA', priest:'#F2F2F2', rogue:'#FFF468', shaman:'#2E8BFF', warlock:'#8788EE', warrior:'#C69B6D'};
 const TYPE_COLORS = {XP:'var(--spam)', Fix:'var(--caster)', Issue:'var(--long)', Launch:'var(--gold)', News:'var(--muted)', Event:'var(--cat)'};
 const NEWS = {
-  checked: '2026-12-07',
+  checked: '2026-12-08',
   milestones: [
     {name:'Launch', date:'2026-11-04', detail:'Forever went live in all regions.', source:'https://www.warcrafttavern.com/forever/news/world-of-warcraft-forever-is-now-live/', items:[
       [null,'Everyone starts at level 1. Beta characters were wiped.'],
@@ -1122,7 +1122,8 @@ const NEWS = {
       [null,'The launch roadmap placed it in winter 2026.']]}
   ],
   announced: [
-    ['Dec 4','News','Pre-raid class tuning for six classes: Hunter nerfs are live, and buffs for Rogues, Shadow Priests, Elemental and Enhancement Shamans, Protection and Holy Paladins plus a bear threat nerf and survival buff for Druids are planned for Monday, December 7. Blizzard says more tuning may follow as more players reach 60.','https://www.icy-veins.com/wow-forever/news/big-pre-raid-class-tuning-pass-in-wow-forever-december-4th-and-7th/'],
+    ['Dec 7','Fix','Pre-raid class tuning is live: bear tanks take less damage but make less threat, Protection Paladin threat up a lot, Shadow Priest, Rogue (all specs), Elemental and Enhancement Shaman damage up. Bind on Pickup boss loot, the Dire Maul Tribute chest included, now goes only to players there when the boss died.','https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040'],
+    ['Dec 4','News','Pre-raid class tuning for six classes: Hunter nerfs went live first, then buffs for Rogues, Shadow Priests, Elemental and Enhancement Shamans, Protection and Holy Paladins plus a bear threat nerf and survival buff for Druids followed on Monday, December 7. Blizzard says more tuning may follow as more players reach 60.','https://www.icy-veins.com/wow-forever/news/big-pre-raid-class-tuning-pass-in-wow-forever-december-4th-and-7th/'],
     ['Dec 4','Fix','New hotfixes: Hunter damage lowered in all specs (Arcane Shot about 30% weaker, Hunter\'s Mark and Trueshot Aura weaker, Lone Wolf 15%, Volley gets a 30 sec cooldown, Summon Hawk about 25% weaker), Strider Kick shares a cooldown with Aimed Shot and Multi-Shot. Blackmaw Hold Elder Bloodmane no longer purges player buffs.','https://www.bluetracker.gg/wow/topic/us-en/24315281-blogs/'],
     ['Dec 4','News','Raids open December 9 at 3:00 pm PST in every region for level 60: The Barrow Deeps (10 players, 8 bosses), Hyjal Summit (20 players, 13 bosses) and Onyxia\'s Lair (40 players). All raids reset weekly, on Tuesdays 7:00 am PST in the Americas and Wednesdays 5:00 am CET in Europe. Onyxia needs the Drakefire Amulet in your bags, from the Blackrock Spire attunement quests.','https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9'],
     ['Dec 3','Fix','New hotfixes: Dire Maul Tribute buffs end on death, Retribution Eye for an Eye hits the attacker, Assassination Relentless Strikes follows its talent rank, Preparation resets Shank, Demonic Aegis no longer drops Demon Armor on instance changes, Baron Rivendare opens the Stratholme portcullis.','https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18'],
@@ -1160,6 +1161,7 @@ const NEWS = {
   /* rows: [date, text, planned?] newest first */
   changes: {
     general:[
+      ['Dec 7','Bind on Pickup boss rewards, including the Dire Maul Tribute chest, now go only to players present when the boss died. Potions of Demon Slaying and Beast Slaying also give ranged attack power. Whitemane\'s Chapeau now speeds up Druid Revive. Draconic Infused Emblem no longer procs on 0 damage Soul Link transfers. Black Dragonflight Molt drops for the whole party, more Badlands buzzards, Pattern: Cenarion Herb Bag sold by Mishta.'],
       ['Dec 4','Blackmaw Hold: Elder Bloodmane\'s Purge no longer removes player buffs. "The Great Masquerade": Reginald Windsor is immune to Sap and similar effects.'],
       ['Dec 3','Dire Maul Tribute buffs now end on death. Baron Rivendare opens the Stratholme outer portcullis when he dies or resets. Discombobulator Ray dismounts targets again. Tastyfish schools keep spawning after the Fishing Extravaganza winners are declared. "A Crumpled-Up Note" no longer drops for Horde in Blackrock Depths.'],
       ['Dec 1','Each point of Stamina above 20 gives 15 health (was 10): about 25% more health while leveling, about 35% at 60 in dungeon or Honor gear. Food, bandages and healing potions heal 25% more, drinks restore 25% more mana. Enemies in level 50+ dungeons deal 10% more damage, outdoor enemies 20% more.'],
@@ -1194,7 +1196,7 @@ const NEWS = {
       ['Nov 2','Racials: Dwarf +1% hit, Human Spirit 10%, Orc Blood Fury every 2 min, Plainsrunning up to 60%, Berserking 15 sec, Touch of the Grave every 15 sec.']
     ],
     druid:[
-      ['Dec 7','Bear tanking: Natural Reaction dodge up to 2/4/6/8/10% (was 1/2/3/4/5%), Thick Hide 1/2/3 armor per defense point above five times your level (was 0.67/1.33/2; the game data already shows it, the 1/2/3 armor per level stays), Lacerate weapon damage 20% per stack (was 10%). Threat cut: Maul 1.2x (was 1.75x), Lacerate weapon hit 1.5x (was 3.33x), Lacerate bleed 2.3x (was 3.33x), Primal Bite 2.1x (was 3x).',true],
+      ['Dec 7','Bear tanking: Natural Reaction dodge up to 2/4/6/8/10% (was 1/2/3/4/5%), Thick Hide 1/2/3 armor per defense point above five times your level (was 0.67/1.33/2; the game data already shows it, the 1/2/3 armor per level stays), Lacerate weapon damage 20% per stack (was 10%). Threat cut: Maul 1.2x (was 1.75x), Lacerate weapon hit 1.5x (was 3.33x), Lacerate bleed 2.3x (was 3.33x), Primal Bite 2.1x (was 3x).'],
       ['Dec 1','Feral Charge in Cat Form no longer breaks Prowl when it fails with No Path Available or No Line of Sight. Demoralizing Roar now tags the enemies it hits. Plated Armorfish armor is no longer multiplied by Bear Form.'],
       ['Nov 25','Balance: Improved Wrath is now Starlight Wrath and also cuts Starfire cast time by up to 0.5 sec. Improved Moonfire is now Moon and Stars and also keeps Starfire from being slowed by hits (up to 100%).'],
       ['Nov 25','Balance: Improved Starfire down from 5 to 2 points, only the stun (8/15%), no cast time cut. Druids with 3 or more points in it get all talents reset. Eclipse also gives Wrath up to 20% crit. Moonfury replaced by Dreamstate (you get up to 100% of an Innervate you cast on others). Moonkin Form now adds 10% Arcane and Nature damage.'],
@@ -1213,6 +1215,7 @@ const NEWS = {
       ['Nov 2','Starfire about 40% stronger. Swiftmend needs your own HoT. Berserk removed.']
     ],
     hunter:[
+      ['Dec 7','Early development Hunter talents removed from the game, with the points spent on them refunded.'],
       ['Dec 4','Damage lowered in all specs: Arcane Shot about 30% less, Hunter\'s Mark 90 ranged attack power at max rank (was 143), Trueshot Aura 90 (was 100), Lone Wolf 15% (was 20%), Volley now has a 30 sec cooldown, Summon Hawk about 25% less. Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot.'],
       ['Nov 25','Pet melee attacks can crit again (were at 0%). Beast Mastery: Summoned Hawks crit about 5% more, attack their target even with a Passive pet, and leave with Dismiss Pet or a right-click on their icon.'],
       ['Nov 19','Survival Lacerate (bleed, from 30) and Marksmanship Enchanted Flare (from 32) are no longer in the Hunter spellbook in the game data. Use Flare to reveal stealth.'],
@@ -1233,7 +1236,7 @@ const NEWS = {
       ['Nov 2','Frost Blast, Piercing Ice and Arcane Focus removed. Critical Mass 3 points for 6% crit.']
     ],
     paladin:[
-      ['Dec 7','Protection: Righteous Fury threat up from 33% to 80%, Improved Righteous Fury 4/8/12% less damage (was 3/6/9%), Seal of Fury shields 100% of its Holy damage (was 50%), while Seal of Fury, Judgement of Fury and Holy Shield deal about 18% less damage. Holy: Holy Shock heals 20% more and Oath of Light is about 50% stronger. The game data already shows Holy Shield 62 damage per block (was 75), Seal of Fury 5 Holy per hit (was 6) and its judgement 26 to 28 (was 32 to 34), and the Oath of Light talent up to 600 Holy Light, 175 Flash of Light and 345 Holy Shock healing (was 400, 115, 230).',true],
+      ['Dec 7','Protection: Righteous Fury threat up from 33% to 80%, Improved Righteous Fury 4/8/12% less damage (was 3/6/9%), Seal of Fury shields 100% of its Holy damage (was 50%), while Seal of Fury, Judgement of Fury and Holy Shield deal about 18% less damage. Holy: Holy Shock heals 20% more and Oath of Light is about 50% stronger. The game data already shows Holy Shield 62 damage per block (was 75), Seal of Fury 5 Holy per hit (was 6) and its judgement 26 to 28 (was 32 to 34), and the Oath of Light talent up to 600 Holy Light, 175 Flash of Light and 345 Holy Shock healing (was 400, 115, 230).'],
       ['Dec 3','Retribution: Eye for an Eye now hits whoever struck you (it hit your current target) and no longer triggers on crits from heals over time. Sanctified Judgements no longer refunds too much mana with Benediction.'],
       ['Nov 25','Holy: Oath of Light lasts 1 hour (was 5 min). Exorcism can crit, Judgements refresh from attacks below 20 sec, Libram of Law works with Judgement of Command. The epic mount quests grant Journeyman Riding, and those who already did them can claim it from Danitha Morr or Lord Grayson Shadowbreaker.'],
       ['Nov 24','Summon Charger and Summon Forsaken Charger now also teach Journeyman Riding.'],
@@ -1248,7 +1251,8 @@ const NEWS = {
       ['Nov 2','Conviction gives 2/4/6% crit to all spells and attacks. Vengeance stacks 5 times.']
     ],
     priest:[
-      ['Dec 7','Shadow: Shadow Weaving 3% per stack (was 2%), Improved Mind Flay 18/25% more per tick (was 10/20%), though the game data already shows rank 2 at 35%.',true],
+      ['Dec 7','Early development Priest talents removed from the game, with the points spent on them refunded.'],
+      ['Dec 7','Shadow: Shadow Weaving 3% per stack (was 2%), Improved Mind Flay 18/25% more per tick (was 10/20%), though the game data already shows rank 2 at 35%.'],
       ['Dec 1','Soulstone now works with Spirit of Redemption, with no resurrection after it ends. Shadow Focus now makes Mana Burn land more often. Magician\'s Cord can be bought by priests.'],
       ['Nov 23','Mind Vision no longer triggers procs. Shadow: Dark Inspiration from Mind Flay now gives the correct Spirit increase, and Chastise can be used in Shadowform.'],
       ['Nov 17','Shadow priests can equip the Night Watchman\'s Torch.'],
@@ -1262,8 +1266,8 @@ const NEWS = {
       ['Nov 2','Vampiric Embrace can no longer crit. Cure and Abolish Disease no longer remove Shadowform.']
     ],
     rogue:[
-      ['Dec 7','Found in the game data ahead of Monday, not in Blizzard\'s notes: Dual Wield Specialization off-hand damage 50/100% (was 25/50%). Also Garrote 168 base damage (was 144), Mutilate 44 extra per weapon (was 36), Eviscerate 31 to 35 at 5 points on rank 1 (was 26 to 30) and Rupture 104 at 5 points on rank 1 (was 87).',true],
-      ['Dec 7','Eviscerate 11%, Deadly Poison 35%, Instant Poison 20% and Rupture 18% stronger. Mutilate 100% weapon damage (was 90%) and 50% more on poisoned targets (was 20%). Aggression 10/20/30% (was 5/10/15%). Hemorrhage 145% weapon damage, 210% with a dagger (was 100/145%) and Rupture and Garrote 40% stronger (was 15%). Boot Knife procs make your next finisher cost 10 less Energy. Death Mark stores 50% more damage.',true],
+      ['Dec 7','Found in the game data ahead of Monday, not in Blizzard\'s notes: Dual Wield Specialization off-hand damage 50/100% (was 25/50%). Also Garrote 168 base damage (was 144), Mutilate 44 extra per weapon (was 36), Eviscerate 31 to 35 at 5 points on rank 1 (was 26 to 30) and Rupture 104 at 5 points on rank 1 (was 87).'],
+      ['Dec 7','Eviscerate 11%, Deadly Poison 35%, Instant Poison 20%, Garrote 18% and Rupture 18% stronger. Mutilate 100% weapon damage (was 90%) and 50% more on poisoned targets (was 20%). Aggression 10/20/30% (was 5/10/15%). Hemorrhage 145% weapon damage, 210% with a dagger (was 100/145%) and Rupture and Garrote 40% stronger (was 15%). Boot Knife procs make your next finisher cost 10 less Energy. Death Mark stores 50% more damage.'],
       ['Dec 3','Assassination: Relentless Strikes now follows your talent rank (it acted as 5/5). Subtlety: Preparation now resets Shank.'],
       ['Dec 1','Sap can no longer raise weapon skill. Hack and Slash reapplies after resurrecting in a battleground.'],
       ['Nov 25','Poised is no longer lost when you cast Sap or Distract in Stealth. Poisons and Blinding Powder stay bind on pickup for now while Blizzard fixes a bug.'],
@@ -1276,7 +1280,7 @@ const NEWS = {
       ['Nov 2','Talent reworks: Death Mark and Boot Knife added, Murder, Quietus, Cutthroat and Thousand Cuts removed.']
     ],
     shaman:[
-      ['Dec 7','Elemental: Call of Thunder also makes Lightning Bolt and Chain Lightning 50% cheaper, Lightning Mastery cooldown 2 min (was 3). Enhancement: Maelstrom Weapon adds 3/6/9/12/15% Lightning Bolt damage per stack and 1/3/5/7/9% spell hit.',true],
+      ['Dec 7','Elemental: Call of Thunder also makes Lightning Bolt and Chain Lightning 50% cheaper, Lightning Mastery cooldown 2 min (was 3). Enhancement: Maelstrom Weapon adds 3/6/9/12/15% Lightning Bolt damage per stack and 1/3/5/7/9% spell hit.'],
       ['Dec 1','Windfury Totem now applies its attack power bonus on the extra attack itself.'],
       ['Nov 25','Chain Lightning now uses Clearcasting when you also have 5 Maelstrom Weapon stacks.'],
       ['Nov 23','Totem of the Storm, the level 60 relic that lets Lightning Bolt trigger Maelstrom Weapon, is renamed Totem of the Maelstrom.'],
