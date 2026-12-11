@@ -1104,7 +1104,7 @@ const MY_CLASS = window.FY_CLASS || 'druid';
 const CLASS_COLORS = {general:'#c9bfa8', druid:'#FF7C0A', hunter:'#AAD372', mage:'#3FC7EB', paladin:'#F48CBA', priest:'#F2F2F2', rogue:'#FFF468', shaman:'#2E8BFF', warlock:'#8788EE', warrior:'#C69B6D'};
 const TYPE_COLORS = {XP:'var(--spam)', Fix:'var(--caster)', Issue:'var(--long)', Launch:'var(--gold)', News:'var(--muted)', Event:'var(--cat)'};
 const NEWS = {
-  checked: '2026-12-10',
+  checked: '2026-12-11',
   milestones: [
     {name:'Launch', date:'2026-11-04', detail:'Forever went live in all regions.', source:'https://www.warcrafttavern.com/forever/news/world-of-warcraft-forever-is-now-live/', items:[
       [null,'Everyone starts at level 1. Beta characters were wiped.'],
@@ -1122,6 +1122,8 @@ const NEWS = {
       [null,'The launch roadmap placed it in winter 2026.']]}
   ],
   announced: [
+    ['Dec 10','Fix','Raid nerfs after a hard first night: every enemy in The Barrow Deeps and Hyjal Summit deals 25% less melee damage, and most bosses lose 10 to 20% health and hit 10 to 20% softer. Blizzard says early raid bosses dealt too much damage and needed too much healing. Warsong Gulch flag captures now give 180 honor (was 80).','https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-december-10-2026'],
+    ['Dec 9','News','Over 150 crafting recipes need fewer or cheaper materials, for example Bottomless Reagent Bag 4 Mooncloth (was 12) and Formula: Dreamstaff 2 Small Radiant Shards (was 4).','https://www.icy-veins.com/wow-forever/news/over-150-crafting-recipes-just-got-cheaper-in-wow-forever/'],
     ['Dec 9','Launch','The first raids are live: The Barrow Deeps, Hyjal Summit and a retuned Onyxia\'s Lair. Only Onyxia needs an attunement. The Barrow Deeps has entrances in Mount Hyjal, Azshara (Blackmaw Hold gate) and Winterspring, and its locked door before the last 3 bosses is expected to stay shut for at least a week.','https://www.warcrafttavern.com/forever/news/wow-forevers-first-raids-are-now-live'],
     ['Dec 9','Fix','New hotfixes: Warchief\'s Blessing, Might of Stormwind and Rallying Cry of the Dragonslayer now work in every capital city but no longer in Durotar, The Barrens, Elwynn Forest, Westfall or Redridge. Darkmoon Faire Decks work, Lesser Deflection and Deflection enchants give +5 Defense (was +2), Grand Crusader Dathrohan always transforms at 40%.','https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-9-2026/2403040'],
       ['Dec 8','Fix','New hotfixes: Hunter and Warlock pets have 25% more health but 20% less auto attack damage, Mend Pet and Health Funnel heal 25% more, Healthstones and many healing and absorb items are 25% stronger, Undead Touch of the Grave deals 4% of max health (was 5%) and heals 25% more, Craftsman\'s Writs are now one-time quests with more reputation and gold.','https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040'],
@@ -1164,6 +1166,9 @@ const NEWS = {
   /* rows: [date, text, planned?] newest first */
   changes: {
     general:[
+      ['Dec 10','Barrow Deeps and Hyjal Summit: all enemies deal 25% less melee damage. Barrow Deeps: Chillhowl, Elder Tangleclaw, its totems and Well of Sorrow 20% less health, Khalith and Broodweaver Arrax 10% less, Deepscar Brute Cleave 40% weaker and hits 3 targets (was 5). Hyjal: Bandalar, Ancient of Decay and Anara Chillwind 20% less health, Snow Giant Frost Nova 50% weaker, Frostbolt Volley hits 10 targets (was 15) but 20% harder, many boss abilities 10 to 20% weaker.'],
+      ['Dec 10','Warsong Gulch flag capture honor up to 180 (was 80). Blackrock Spire: Rend Blackhand, Pyroguard Emberseer and Lord Valthalak are now Elite, Chromatic Elite Guards respawn with General Drakkisath. Ruins of Lordaeron Ghoul Plague weaker. Draconic Infused Emblem is unique-equipped. Riverglades Murloc Tideskimmer potion heals less and has a 1.5 sec cast.'],
+      ['Dec 9','Over 150 crafting recipes need fewer or cheaper materials: Bottomless Reagent Bag 4 Mooncloth (was 12), Formula: Dreamstaff 2 Small Radiant Shards and 2 Magenta Dye (was 4 each), Unsanctified Grenade uses a Thorium Bar instead of an Enchanted Thorium Bar.'],
       ['Dec 9','World buffs (Warchief\'s Blessing, Might of Stormwind, Rallying Cry of the Dragonslayer) now apply in all six capital cities and no longer in Durotar, The Barrens, Elwynn Forest, Westfall or Redridge Mountains. Enchant Bracer - Lesser Deflection and Enchant Necklace - Deflection give +5 Defense (was +2). Darkmoon Faire Decks work. Stratholme: Premium Grimm Tobacco always spawns Ezra Grimm, Grand Crusader Dathrohan always transforms at 40% health. Quest fixes for "The Man in the Iron Chains", "The Bloody Missive", "Release Them", "Amulet of Secrets" and "Wet Job".'],
       ['Dec 8','Craftsman\'s Writs are one-time quests (were daily): Journeyman 175 reputation and up to 1 gold (was 75 and 50 silver), Expert 225 and 2 gold 50 silver at level 20 (was 125 and 1 gold), Artisan 300 and 6 gold at level 35 (was 200 and 2 gold). New one-time quests "You\'re Hired!" and "Special Deliveries", writs drop a bit more often. Iceblade Hacker, Warblade of Caer Darrow, Dreadfrost Saber and the Defias Enforcer\'s Garb set no longer proc from non-damaging attacks or twice from Execute.'],
       ['Dec 8','Healthstones, Whipper Root Tuber, Manna Biscuits, Ankh of Life, Recombobulators, Crystal Restore, Night Dragon\'s Breath, Restoring Balm and absorbs like the Arena Grand Master, Talisman of Arathor, Defiler\'s Talisman, Gnomish Harm Prevention Belt and Blazing Emblem heal or absorb 25% more. Lesser Arcanum of Constitution gives 50% more health. Undead Touch of the Grave deals 4% of max health (was 5%) and heals 25% more.'],
@@ -1221,6 +1226,7 @@ const NEWS = {
       ['Nov 2','Starfire about 40% stronger. Swiftmend needs your own HoT. Berserk removed.']
     ],
     hunter:[
+      ['Dec 10','Explosive Trap hits its targets reliably and now triggers Entrapment. Explosive Trap and Frost Trap from several Hunters no longer stack on the same target.'],
       ['Dec 8','Pets have 25% more base health and health from Stamina but deal 20% less auto attack damage, Mend Pet heals 25% more. Pets now use your ranged hit chance (they had too much hit), and Summon Hawk damage was raised back after being lowered too far.'],
       ['Dec 7','Early development Hunter talents removed from the game, with the points spent on them refunded.'],
       ['Dec 4','Damage lowered in all specs: Arcane Shot about 30% less, Hunter\'s Mark 90 ranged attack power at max rank (was 143), Trueshot Aura 90 (was 100), Lone Wolf 15% (was 20%), Volley now has a 30 sec cooldown, Summon Hawk about 25% less. Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot.'],
