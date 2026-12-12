@@ -1104,7 +1104,7 @@ const MY_CLASS = window.FY_CLASS || 'druid';
 const CLASS_COLORS = {general:'#c9bfa8', druid:'#FF7C0A', hunter:'#AAD372', mage:'#3FC7EB', paladin:'#F48CBA', priest:'#F2F2F2', rogue:'#FFF468', shaman:'#2E8BFF', warlock:'#8788EE', warrior:'#C69B6D'};
 const TYPE_COLORS = {XP:'var(--spam)', Fix:'var(--caster)', Issue:'var(--long)', Launch:'var(--gold)', News:'var(--muted)', Event:'var(--cat)'};
 const NEWS = {
-  checked: '2026-12-11',
+  checked: '2026-12-12',
   milestones: [
     {name:'Launch', date:'2026-11-04', detail:'Forever went live in all regions.', source:'https://www.warcrafttavern.com/forever/news/world-of-warcraft-forever-is-now-live/', items:[
       [null,'Everyone starts at level 1. Beta characters were wiped.'],
@@ -1122,6 +1122,8 @@ const NEWS = {
       [null,'The launch roadmap placed it in winter 2026.']]}
   ],
   announced: [
+    ['Dec 12','News','Raid loot update coming: Blizzard is making most drops in the new raids more useful for players with good pre-raid gear, with modest item level increases from the later bosses. Expected Monday, December 14. Blizzard suggests keeping current drops until then.','https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823'],
+    ['Dec 11','Fix','New hotfixes: low ranks of Ice Barrier, Mana Shield, Fire and Frost Ward, Power Word: Shield and Drain Life are stronger for leveling, Hyjal Summit Anara Chillwind is easier, 30 minute stat Elixirs last 1 hour and flasks and raid potions need fewer herbs, Damaged Undermine Supply Crates give more raid herbs.','https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026'],
     ['Dec 10','Fix','Raid nerfs after a hard first night: every enemy in The Barrow Deeps and Hyjal Summit deals 25% less melee damage, and most bosses lose 10 to 20% health and hit 10 to 20% softer. Blizzard says early raid bosses dealt too much damage and needed too much healing. Warsong Gulch flag captures now give 180 honor (was 80).','https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-december-10-2026'],
     ['Dec 9','News','Over 150 crafting recipes need fewer or cheaper materials, for example Bottomless Reagent Bag 4 Mooncloth (was 12) and Formula: Dreamstaff 2 Small Radiant Shards (was 4).','https://www.icy-veins.com/wow-forever/news/over-150-crafting-recipes-just-got-cheaper-in-wow-forever/'],
     ['Dec 9','Launch','The first raids are live: The Barrow Deeps, Hyjal Summit and a retuned Onyxia\'s Lair. Only Onyxia needs an attunement. The Barrow Deeps has entrances in Mount Hyjal, Azshara (Blackmaw Hold gate) and Winterspring, and its locked door before the last 3 bosses is expected to stay shut for at least a week.','https://www.warcrafttavern.com/forever/news/wow-forevers-first-raids-are-now-live'],
@@ -1166,6 +1168,8 @@ const NEWS = {
   /* rows: [date, text, planned?] newest first */
   changes: {
     general:[
+      ['Dec 11','Alchemy: 30 minute stat Elixirs now last 1 hour, Winterfall and Distilled Firewater 30 min (was 20). Flask of the Titans 20 Gromsblood and 6 Stonescale Oil (was 30 and 10), Distilled Wisdom, Supreme Power and Chromatic Resistance 20 and 6 herbs (was 30 and 10), and about 20 elixirs and raid potions need fewer herbs. Damaged Undermine Supply Crates give much more raid herbs plus Dark Rune and Death Lotus. Disenchanting crafted raid items no longer gives Malleable Essence of Nature.'],
+      ['Dec 11','Hyjal Summit Anara Chillwind: Singularity, Starfall and Lunar Venting deal 35% less damage (Singularity and Starfall now resistable), Lunar Mark hits 5 targets (was 6) with a 7 sec longer cooldown. Two enemies outside the Barrow Deeps portal in Winterspring removed.'],
       ['Dec 10','Barrow Deeps and Hyjal Summit: all enemies deal 25% less melee damage. Barrow Deeps: Chillhowl, Elder Tangleclaw, its totems and Well of Sorrow 20% less health, Khalith and Broodweaver Arrax 10% less, Deepscar Brute Cleave 40% weaker and hits 3 targets (was 5). Hyjal: Bandalar, Ancient of Decay and Anara Chillwind 20% less health, Snow Giant Frost Nova 50% weaker, Frostbolt Volley hits 10 targets (was 15) but 20% harder, many boss abilities 10 to 20% weaker.'],
       ['Dec 10','Warsong Gulch flag capture honor up to 180 (was 80). Blackrock Spire: Rend Blackhand, Pyroguard Emberseer and Lord Valthalak are now Elite, Chromatic Elite Guards respawn with General Drakkisath. Ruins of Lordaeron Ghoul Plague weaker. Draconic Infused Emblem is unique-equipped. Riverglades Murloc Tideskimmer potion heals less and has a 1.5 sec cast.'],
       ['Dec 9','Over 150 crafting recipes need fewer or cheaper materials: Bottomless Reagent Bag 4 Mooncloth (was 12), Formula: Dreamstaff 2 Small Radiant Shards and 2 Magenta Dye (was 4 each), Unsanctified Grenade uses a Thorium Bar instead of an Enchanted Thorium Bar.'],
@@ -1240,6 +1244,7 @@ const NEWS = {
       ['Nov 2','Aspect of the Hawk, Trueshot Aura, Barrage and Lightning Reflexes buffed.']
     ],
     mage:[
+      ['Dec 11','Low rank absorbs stronger for leveling: Ice Barrier ranks 1-2 +20%, rank 3 +10%; Mana Shield ranks 1-4 +20%, rank 5 +8%; Fire and Frost Ward ranks 1-3 +30%, rank 4 +15%. Top ranks unchanged.'],
       ['Dec 1','Frigid Power is now a Magic effect that can be dispelled. Fingers of Frost rolls once per Blizzard wave (was once per target). Arcane: Frostfire Bolt no longer gets double Arcane Blast stacks, Clearcasting rolls fixed. Fire: back-to-back Pyroblasts no longer double dip Heating Up.'],
       ['Nov 13','Frost Nova roots now break from proc damage and from Blizzard.'],
       ['Nov 9','Flamestrike ground ticks no longer use Clearcasting. Arcane Concentration chance split across the cast and each bolt.'],
@@ -1265,6 +1270,7 @@ const NEWS = {
       ['Nov 2','Conviction gives 2/4/6% crit to all spells and attacks. Vengeance stacks 5 times.']
     ],
     priest:[
+      ['Dec 11','Power Word: Shield absorbs more at low ranks for leveling: ranks 1-6 +30%, rank 7 +20%, rank 8 +15%, rank 9 +7%. Rank 10 unchanged.'],
       ['Dec 7','Early development Priest talents removed from the game, with the points spent on them refunded.'],
       ['Dec 7','Shadow: Shadow Weaving 3% per stack (was 2%), Improved Mind Flay 18/25% more per tick (was 10/20%), though the game data already shows rank 2 at 35%.'],
       ['Dec 1','Soulstone now works with Spirit of Redemption, with no resurrection after it ends. Shadow Focus now makes Mana Burn land more often. Magician\'s Cord can be bought by priests.'],
@@ -1309,6 +1315,7 @@ const NEWS = {
       ['Nov 2','Riptide 40% cheaper, 12 sec cooldown, no instant heal. Lava Burst replaced by Call of Thunder.']
     ],
     warlock:[
+      ['Dec 11','Drain Life stronger at low ranks for leveling: ranks 1-4 +20%, rank 5 +9%. Rank 6 unchanged.'],
       ['Dec 8','Demons have 25% more base health and health from Stamina but deal 20% less auto attack damage, Health Funnel heals 25% more. Warlocks who missed Apprentice Riding from the level 40 mount get it by summoning the Felsteed.'],
       ['Dec 3','Demonology: Demonic Aegis no longer makes Demon Skin and Demon Armor fall off when entering or leaving instances.'],
       ['Dec 1','Succubus and Incubus spell crit fixed. Affliction: Wrack no longer pushed to action bars. Demonology: Demonic Sacrifice kept on login with a Demonic Pact pet. Destruction: Bane of Havoc keeps working when the target changes or despawns. Magician\'s Cord can be bought by warlocks.'],
