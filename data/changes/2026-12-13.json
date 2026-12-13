@@ -1,0 +1,307 @@
+{
+ "date": "2026-12-13",
+ "changes": [
+  {
+   "class": "paladin",
+   "kind": "spell",
+   "name": "Oath of Light",
+   "what": "changed",
+   "field": "cost",
+   "old": "8% of base mana",
+   "new": ""
+  },
+  {
+   "class": "paladin",
+   "kind": "spell",
+   "name": "Oath of Light",
+   "what": "changed",
+   "field": "d",
+   "old": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 380, your Flash of Light by up to 110, and your Holy Shock by up to 218. Only one Oath of Light may be sworn by the Paladin at any one time.",
+   "new": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 380, your Flash of Light by up to 221, and your Holy Shock by up to 380. Only one Oath of Light may be sworn by the Paladin at any one time."
+  },
+  {
+   "class": "paladin",
+   "kind": "spell",
+   "name": "Holy Shock",
+   "what": "changed",
+   "field": "d",
+   "old": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 132 to 142 healing to an ally.",
+   "new": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 264 to 284 healing to an ally."
+  },
+  {
+   "class": "paladin",
+   "kind": "spell",
+   "name": "Light's Vigil",
+   "what": "changed",
+   "field": "cost",
+   "old": "730 Mana",
+   "new": "584 Mana"
+  },
+  {
+   "class": "paladin",
+   "kind": "talent",
+   "name": "Illumination",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 20% chance to gain Mana equal to 50% of the base cost of the spell.",
+    "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 40% chance to gain Mana equal to 50% of the base cost of the spell.",
+    "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 60% chance to gain Mana equal to 50% of the base cost of the spell.",
+    "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 80% chance to gain Mana equal to 50% of the base cost of the spell.",
+    "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 100% chance to gain Mana equal to 50% of the base cost of the spell."
+   ],
+   "new": [
+    "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 20% chance to gain Mana equal to 70% of the base cost of the spell.",
+    "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 40% chance to gain Mana equal to 70% of the base cost of the spell.",
+    "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 60% chance to gain Mana equal to 70% of the base cost of the spell.",
+    "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 80% chance to gain Mana equal to 70% of the base cost of the spell.",
+    "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 100% chance to gain Mana equal to 70% of the base cost of the spell."
+   ]
+  },
+  {
+   "class": "paladin",
+   "kind": "talent",
+   "name": "Oath of Light",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 600, your Flash of Light by up to 175, and your Holy Shock by up to 345. Only one Oath of Light may be sworn by the Paladin at any one time."
+   ],
+   "new": [
+    "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 600, your Flash of Light by up to 350, and your Holy Shock by up to 600. Only one Oath of Light may be sworn by the Paladin at any one time."
+   ]
+  },
+  {
+   "class": "paladin",
+   "kind": "talent",
+   "name": "Infusion of Light",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within 15 sec by 0.5 sec.",
+    "Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within 15 sec by 1.0 sec."
+   ],
+   "new": [
+    "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light casts by 0.5 sec for 15 sec.",
+    "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light casts by 1.0 sec for 15 sec."
+   ]
+  },
+  {
+   "class": "paladin",
+   "kind": "talent",
+   "name": "Holy Shock",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 132 to 142 healing to an ally."
+   ],
+   "new": [
+    "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 264 to 284 healing to an ally."
+   ]
+  },
+  {
+   "class": "priest",
+   "kind": "spell",
+   "name": "Power Infusion",
+   "what": "changed",
+   "field": "d",
+   "old": "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec.",
+   "new": "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec. Always applies to you as well."
+  },
+  {
+   "class": "priest",
+   "kind": "spell",
+   "name": "Penance",
+   "what": "changed",
+   "field": "d",
+   "old": "Launches a volley of holy light at the target, causing 44 Holy damage to an enemy, or 133 healing to an ally, instantly and every 1 sec for 2 sec.",
+   "new": "Launches a volley of holy light at the target, causing 44 Holy damage to an enemy, or 266 healing to an ally, instantly and every 1 sec for 2 sec."
+  },
+  {
+   "class": "priest",
+   "kind": "talent",
+   "name": "Power Infusion",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec."
+   ],
+   "new": [
+    "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec. Always applies to you as well."
+   ]
+  },
+  {
+   "class": "priest",
+   "kind": "talent",
+   "name": "Penance",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Launches a volley of holy light at the target, causing 44 Holy damage to an enemy, or 133 healing to an ally, instantly and every 1 sec for 2 sec."
+   ],
+   "new": [
+    "Launches a volley of holy light at the target, causing 44 Holy damage to an enemy, or 266 healing to an ally, instantly and every 1 sec for 2 sec."
+   ]
+  },
+  {
+   "class": "priest",
+   "kind": "talent",
+   "name": "Soul Warding",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Reduces the cooldown on your Power Word: Shield spell by 4 sec and reduces its mana cost by 15%."
+   ],
+   "new": [
+    "Reduces the cooldown on your Power Word: Shield spell by 4 sec and reduces its mana cost by 60%."
+   ]
+  },
+  {
+   "class": "shaman",
+   "kind": "spell",
+   "name": "Mana Tide Totem",
+   "what": "changed",
+   "field": "d",
+   "old": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 88 mana every 3 seconds to group members within 30 yards.",
+   "new": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 110 mana every 3 seconds to group members within 30 yards."
+  },
+  {
+   "class": "shaman",
+   "kind": "spell",
+   "name": "Riptide",
+   "what": "changed",
+   "field": "cd",
+   "old": "12 sec",
+   "new": "8 sec"
+  },
+  {
+   "class": "shaman",
+   "kind": "spell",
+   "name": "Riptide",
+   "what": "changed",
+   "field": "d",
+   "old": "Heals a friendly target for 445 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+   "new": "Heals a friendly target for 445 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 50%."
+  },
+  {
+   "class": "shaman",
+   "kind": "talent",
+   "name": "Tidal Focus",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Reduces the Mana cost of your healing spells by 1% and improves your chance to hit by 1%.",
+    "Reduces the Mana cost of your healing spells by 2% and improves your chance to hit by 2%.",
+    "Reduces the Mana cost of your healing spells by 3% and improves your chance to hit by 3%.",
+    "Reduces the Mana cost of your healing spells by 4% and improves your chance to hit by 4%.",
+    "Reduces the Mana cost of your healing spells by 5% and improves your chance to hit by 5%."
+   ],
+   "new": [
+    "Reduces the Mana cost of your healing spells by 2% and improves your chance to hit by 1%.",
+    "Reduces the Mana cost of your healing spells by 4% and improves your chance to hit by 2%.",
+    "Reduces the Mana cost of your healing spells by 6% and improves your chance to hit by 3%.",
+    "Reduces the Mana cost of your healing spells by 8% and improves your chance to hit by 4%.",
+    "Reduces the Mana cost of your healing spells by 10% and improves your chance to hit by 5%."
+   ]
+  },
+  {
+   "class": "shaman",
+   "kind": "talent",
+   "name": "Purification",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Increases the effectiveness of your healing spells by 2%.",
+    "Increases the effectiveness of your healing spells by 4%.",
+    "Increases the effectiveness of your healing spells by 6%.",
+    "Increases the effectiveness of your healing spells by 8%.",
+    "Increases the effectiveness of your healing spells by 10%."
+   ],
+   "new": [
+    "Increases the effectiveness of your healing spells by 2%, and reduces the casting time of your Healing Wave and Chain Heal spells by 0.1 sec.",
+    "Increases the effectiveness of your healing spells by 4%, and reduces the casting time of your Healing Wave and Chain Heal spells by 0.2 sec.",
+    "Increases the effectiveness of your healing spells by 6%, and reduces the casting time of your Healing Wave and Chain Heal spells by 0.3 sec.",
+    "Increases the effectiveness of your healing spells by 8%, and reduces the casting time of your Healing Wave and Chain Heal spells by 0.4 sec.",
+    "Increases the effectiveness of your healing spells by 10%, and reduces the casting time of your Healing Wave and Chain Heal spells by 0.5 sec."
+   ]
+  },
+  {
+   "class": "shaman",
+   "kind": "talent",
+   "name": "Mana Tide Totem",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 88 mana every 3 seconds to group members within 30 yards."
+   ],
+   "new": [
+    "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 110 mana every 3 seconds to group members within 30 yards."
+   ]
+  },
+  {
+   "class": "shaman",
+   "kind": "talent",
+   "name": "Riptide",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Heals a friendly target for 445 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%."
+   ],
+   "new": [
+    "Heals a friendly target for 445 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 50%."
+   ]
+  },
+  {
+   "class": "warrior",
+   "kind": "spell",
+   "name": "Spearing Strike",
+   "what": "changed",
+   "field": "cost",
+   "old": "15 Rage",
+   "new": ""
+  },
+  {
+   "class": "warrior",
+   "kind": "spell",
+   "name": "Spearing Strike",
+   "what": "changed",
+   "field": "d",
+   "old": "A brutal attack that deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted.",
+   "new": "A brutal attack that deals 75% weapon damage and generates 15 Rage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage absorb. Mounted targets are dismounted."
+  },
+  {
+   "class": "warrior",
+   "kind": "talent",
+   "name": "Spearing Strike",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "A brutal attack that deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted."
+   ],
+   "new": [
+    "A brutal attack that deals 75% weapon damage and generates 15 Rage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage absorb. Mounted targets are dismounted."
+   ]
+  },
+  {
+   "class": "warrior",
+   "kind": "talent",
+   "name": "Enrage",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Gives you a 30% chance to deal 2% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+    "Gives you a 30% chance to deal 4% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+    "Gives you a 30% chance to deal 6% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+    "Gives you a 30% chance to deal 8% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+    "Gives you a 30% chance to deal 10% increased Physical damage for 12 sec after being the victim of any damaging attack."
+   ],
+   "new": [
+    "Gives you a 30% chance to deal 2% increased Physical damage for 12 sec after being the victim of any damaging attack, and a 100% chance to deal 5% increased Physical damage for 12 sec after being the victim of a critical strike.",
+    "Gives you a 30% chance to deal 4% increased Physical damage for 12 sec after being the victim of any damaging attack, and a 100% chance to deal 10% increased Physical damage for 12 sec after being the victim of a critical strike.",
+    "Gives you a 30% chance to deal 6% increased Physical damage for 12 sec after being the victim of any damaging attack, and a 100% chance to deal 15% increased Physical damage for 12 sec after being the victim of a critical strike.",
+    "Gives you a 30% chance to deal 8% increased Physical damage for 12 sec after being the victim of any damaging attack, and a 100% chance to deal 20% increased Physical damage for 12 sec after being the victim of a critical strike.",
+    "Gives you a 30% chance to deal 10% increased Physical damage for 12 sec after being the victim of any damaging attack, and a 100% chance to deal 25% increased Physical damage for 12 sec after being the victim of a critical strike."
+   ]
+  }
+ ]
+}
