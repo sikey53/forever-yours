@@ -40,8 +40,8 @@
   "sig": "Improves your chance to hit with Holy spells by #%, and reduces the duration of Silence effects on you by #%."
  },
  "Infusion of Light": {
-  "t": "Holy Shock and Flash crits make the next Holy Light {2} sec faster",
-  "sig": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within # sec by # sec."
+  "t": "Holy Shock and Flash crits make Holy Light {1} sec faster for {2} sec",
+  "sig": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light casts by # sec for # sec."
  },
  "Oath of Light": {
   "t": "Your heals on one sworn ally get much stronger",

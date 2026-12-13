@@ -75,7 +75,7 @@
         <div class="eyebrow">Healer</div>
         <ol class="steps">
           <li>Totems down with Call of the Elements, which drops up to four totems from your Totem Bar set in one press.</li>
-          <li>Riptide on the tank from 40 with the talent: it also boosts your next Chain Heal on them.</li>
+          <li>Riptide on the tank from 40 with the talent: it also makes your Chain Heals on them 50% stronger.</li>
           <li>Chain Heal for groups, Lesser Healing Wave for quick saves.</li>
           <li>Water Shield keeps your mana up. Totems last 5 min now, and Totemic Call moves them to you.</li>
         </ol>

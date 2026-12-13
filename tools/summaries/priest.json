@@ -68,8 +68,8 @@
   "sig": "Your non-periodic critical heals create a protective shield on the target, absorbing #% of the amount healed. Shields up to # damage and lasts # sec."
  },
  "Power Infusion": {
-  "t": "+{1}% spell damage and healing on a target for {2} sec",
-  "sig": "Infuses the target with power, increasing their spell damage and healing done by #% for # sec."
+  "t": "+{1}% spell damage and healing on a target and yourself for {2} sec",
+  "sig": "Infuses the target with power, increasing their spell damage and healing done by #% for # sec. Always applies to you as well."
  },
  "Twilight Focus": {
   "t": "{1}% chance to ignore pushback",

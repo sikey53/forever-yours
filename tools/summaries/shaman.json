@@ -192,11 +192,11 @@
   "sig": "When activated, your next Nature spell with a casting time less than # sec. becomes an instant cast spell."
  },
  "Purification": {
-  "t": "Heals {1}% stronger",
-  "sig": "Increases the effectiveness of your healing spells by #%."
+  "t": "Heals {1}% stronger, Healing Wave and Chain Heal {2} sec faster",
+  "sig": "Increases the effectiveness of your healing spells by #%, and reduces the casting time of your Healing Wave and Chain Heal spells by # sec."
  },
  "Riptide": {
-  "t": "Heal over time, next Chain Heal on the target +{3}%",
+  "t": "Heal over time, Chain Heal on the target +{3}%",
   "sig": "Heals a friendly target for # over # sec, and increases the effectiveness of your Chain Heal casts directly on that target by #%."
  },
  "_spells": {

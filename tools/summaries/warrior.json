@@ -32,8 +32,8 @@
   "sig": "Your critical strikes cause your opponent to Bleed, dealing #% of your melee weapon's average damage over # sec."
  },
  "Spearing Strike": {
-  "t": "{1}% weapon hit, double against Giants, Dragonkin and mounts, dismounts",
-  "sig": "A brutal attack that deals #% weapon damage. Deals an additional #% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted."
+  "t": "{1}% weapon hit that gives {2} Rage, double against Giants, Dragonkin, mounts and shielded targets",
+  "sig": "A brutal attack that deals #% weapon damage and generates # Rage. Deals an additional #% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage absorb. Mounted targets are dismounted."
  },
  "Two-Handed Weapon Specialization": {
   "t": "+{1}% two-handed damage",
@@ -96,8 +96,8 @@
   "sig": "Regenerates #% of your total Health over # sec after being the victim of a critical strike or suffering more than #% of your maximum Health from a single attack."
  },
  "Enrage": {
-  "t": "{1}% chance for +{2}% damage for {3} sec when hit",
-  "sig": "Gives you a #% chance to deal #% increased Physical damage for # sec after being the victim of any damaging attack."
+  "t": "{1}% chance for +{2}% damage for {3} sec when hit, +{5}% after any crit taken",
+  "sig": "Gives you a #% chance to deal #% increased Physical damage for # sec after being the victim of any damaging attack, and a #% chance to deal #% increased Physical damage for # sec after being the victim of a critical strike."
  },
  "Dual Wield Specialization": {
   "t": "+{1}% off-hand damage, +{2}% off-hand Rage",
