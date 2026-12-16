@@ -1104,7 +1104,7 @@ const MY_CLASS = window.FY_CLASS || 'druid';
 const CLASS_COLORS = {general:'#c9bfa8', druid:'#FF7C0A', hunter:'#AAD372', mage:'#3FC7EB', paladin:'#F48CBA', priest:'#F2F2F2', rogue:'#FFF468', shaman:'#2E8BFF', warlock:'#8788EE', warrior:'#C69B6D'};
 const TYPE_COLORS = {XP:'var(--spam)', Fix:'var(--caster)', Issue:'var(--long)', Launch:'var(--gold)', News:'var(--muted)', Event:'var(--cat)'};
 const NEWS = {
-  checked: '2026-12-15',
+  checked: '2026-12-16',
   milestones: [
     {name:'Launch', date:'2026-11-04', detail:'Forever went live in all regions.', source:'https://www.warcrafttavern.com/forever/news/world-of-warcraft-forever-is-now-live/', items:[
       [null,'Everyone starts at level 1. Beta characters were wiped.'],
@@ -1122,6 +1122,7 @@ const NEWS = {
       [null,'The launch roadmap placed it in winter 2026.']]}
   ],
   announced: [
+    ['Dec 16','News','More raid nerfs coming from December 17: Blizzard is cutting the health and damage of almost every encounter in The Barrow Deeps and Hyjal Summit again, saying the raids missed their intended difficulty. The recently found optional boss Umbrinoth stays unchanged as an intended challenge. Blizzard may also change how easy consumables and materials are to get, and will talk about it on the Forever podcast in January.','https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302'],
     ['Dec 15','Fix','Class tuning is live: Holy Paladin, Discipline Priest and Restoration Shaman healing buffs, Spearing Strike now generates Rage with a 15 sec cooldown (was 20), Mortal Strike 150% weapon damage. Raid trash in The Barrow Deeps and Hyjal Summit has 15% less health and many boss abilities hit softer.','https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/2403040'],
     ['Dec 14','Fix','Raid loot update live: most gear from The Barrow Deeps, Hyjal Summit and Onyxia\'s Lair modestly improved, with higher item levels from later bosses. Frost Mage Winter\'s Chill chance now depends on Frostbolt cast time.','https://www.bluetracker.gg/wow/topic/us-en/24315281-wow-forever-hotfixes-december-14-2026/'],
     ['Dec 12','News','Class tuning coming with weekly maintenance on Tuesday, December 15: big Holy Paladin, Discipline Priest and Restoration Shaman healing buffs (Holy Shock and Penance heal twice as much, Riptide every 8 sec), plus Warrior changes to Spearing Strike, Mortal Strike, Enrage and Iron Will.','https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984'],
@@ -1171,6 +1172,7 @@ const NEWS = {
   /* rows: [date, text, planned?] newest first */
   changes: {
     general:[
+      ['Dec 17','Barrow Deeps and Hyjal Summit: health and damage of almost every encounter lowered again (no numbers given yet). Umbrinoth is not changed.',true],
       ['Dec 15','Barrow Deeps and Hyjal Summit: all trash has 15% less health. Barrow Deeps: Chillhowl Stalagmite Upheaval and Well of Sorrow Power Overwhelming 10% weaker, Khalith Ruinous Blight 10% and 15% weaker, Elder Tangleclaw Flame Nova 9% weaker. Hyjal: Bandalar Thorns Aura 15% weaker, Mycosis 33% weaker, Boiling Scream 20% weaker, Anara Chillwind Lunar Mark hits 4 targets (was 5) and 10% softer, Lunar Bombardment 15% weaker, Wild Spirits 25% less health, Dreamfall 15% weaker. Shaper\'s Terrace bosses drop Tarnished Undermine Reals. Rock Sentinel Slicer, Matron\'s Call and Spirit of Eskhandar 4-piece bonuses fixed. "The Wild King Must Die" now has a reward, claimable from Rix Xizzix in Booty Bay.'],
       ['Dec 14','Most raid gear from The Barrow Deeps, Hyjal Summit and Onyxia\'s Lair modestly improved: early bosses get more useful stats, later bosses higher item levels. Hyjal Underdusk Frenzies hit much softer, Well of Sorrow no longer blocks casting with Power Overwhelming and Clearcasting both up, and Power Overwhelming can no longer be taken outside raids.'],
       ['Dec 11','Alchemy: 30 minute stat Elixirs now last 1 hour, Winterfall and Distilled Firewater 30 min (was 20). Flask of the Titans 20 Gromsblood and 6 Stonescale Oil (was 30 and 10), Distilled Wisdom, Supreme Power and Chromatic Resistance 20 and 6 herbs (was 30 and 10), and about 20 elixirs and raid potions need fewer herbs. Damaged Undermine Supply Crates give much more raid herbs plus Dark Rune and Death Lotus. Disenchanting crafted raid items no longer gives Malleable Essence of Nature.'],
