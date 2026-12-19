@@ -1104,7 +1104,7 @@ const MY_CLASS = window.FY_CLASS || 'druid';
 const CLASS_COLORS = {general:'#c9bfa8', druid:'#FF7C0A', hunter:'#AAD372', mage:'#3FC7EB', paladin:'#F48CBA', priest:'#F2F2F2', rogue:'#FFF468', shaman:'#2E8BFF', warlock:'#8788EE', warrior:'#C69B6D'};
 const TYPE_COLORS = {XP:'var(--spam)', Fix:'var(--caster)', Issue:'var(--long)', Launch:'var(--gold)', News:'var(--muted)', Event:'var(--cat)'};
 const NEWS = {
-  checked: '2026-12-18',
+  checked: '2026-12-19',
   milestones: [
     {name:'Launch', date:'2026-11-04', detail:'Forever went live in all regions.', source:'https://www.warcrafttavern.com/forever/news/world-of-warcraft-forever-is-now-live/', items:[
       [null,'Everyone starts at level 1. Beta characters were wiped.'],
@@ -1125,6 +1125,7 @@ const NEWS = {
       [null,'Level 60 titles: the Undying, or the Lone Survivor for Self-Found. 12 Hardcore-only Legacy points.']]}
   ],
   announced: [
+    ['Dec 18','Fix','New hotfixes: camping buffs pause instead of vanishing under a similar buff, Warrior Iron Will fear and stun reduction fixed, Barrow Deeps Seat of the Raven combat bug and Cache of the Wardens loot fixed, free Apprentice Riding for Paladins and Warlocks who missed it, Winter Wonderform works again.','https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026'],
     ['Dec 17','Fix','New hotfixes: herb nodes give twice as many herbs on average and high-level herbs have a 1-3% chance to hold a Black Lotus, mana potions drop twice as often, Leader of the Pack and Moonkin Aura no longer stack with the Camp Chair buff, a Fallen Warden ghost at the Winterspring entrance of The Barrow Deeps teleports dead players to the Mount Hyjal entrance, and The Wild King health cut is 40% (the 60% in the notes was a typo).','https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040/28'],
     ['Dec 16','News','Hardcore arrives February 4, 2027 at 3:00 pm PST in every region: permanent death with a one-way transfer off Hardcore, no battlegrounds, /pvp flagging, Duel to the Death (/makgora), 24 hour lockouts on dungeons below 60, an optional Self-Found mode and 12 Hardcore-only Legacy points.','https://worldofwarcraft.blizzard.com/en-us/news/24319210'],
     ['Dec 15','Event','The Feast of Winter Veil runs until January 2: holiday quests in Orgrimmar and Ironforge, Greatfather Winter in the Valley of Strength and the Commons, Smokywood Pastures vendors in Stormwind, Thunder Bluff and Undercity, and presents under the tree on December 25.','https://news.blizzard.com/en-gb/article/24315750/the-festive-feast-of-winter-veil-fun-has-begun'],
@@ -1179,6 +1180,7 @@ const NEWS = {
   /* rows: [date, text, planned?] newest first */
   changes: {
     general:[
+      ['Dec 18','Camping buffs no longer vanish when you get a similar buff: they drop to 0 while the other buff (for example Blessing of Wisdom over Mana Well) is active and come back when it ends. The Barrow Deeps: no more getting stuck in combat in the Seat of the Raven after Sonya Darkhallow, and the Cache of the Wardens is unlocked and lootable by everyone in the fight. The Reliquary of Tyr quest item in Blackmaw Hold and Maraudon Shadowshard Fragments drop for the whole group, player spells behave normally in Gadgetzan, creature-specific Attack Power set bonuses now also raise Ranged Attack Power, and the Winter Wonderform works again.'],
       ['Dec 17','Herbs: nodes give 100% more herbs on average (not scarce or quest herbs), Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage and Marefoil have a 1-3% chance to hold a bonus Black Lotus. Enemies drop mana potions twice as often and food a bit less. Eight level 50+ cooking dishes (Savory Turtle Stew, Clam Linguine and others) sell for 5 silver and are no longer Bind on Pickup, as is Formula: Enchant Bracer - Agility. Darkmoon Card: Heroism no longer gets its bonus proc chance in cities at all times. Venomhide Ravasaur no longer needs Raptor Riding, 3 sec cast.'],
       ['Dec 17','Raids: a Fallen Warden ghost near the Winterspring entrance of The Barrow Deeps teleports dead players to the Mount Hyjal entrance. Conqueror of the Deeps credit fixed for Del\'lynar Songwood and Sonya Darkhallow (the Legacy Point comes on your next clear). Hyjal: The Wild King health cut is 40%, not the 60% first written. Nythus Crushing Brambles damage change reverted. Elder Minderel starts when Ala\'ro is healed, Council of Thorns and Anara Chillwind reset when you leave their area. Red and Green Winter Hats are now Cosmetic for every class.'],
       ['Dec 16','Big raid nerf live. Barrow Deeps and Hyjal Summit trash: 15% less health, 10% less melee damage. Barrow Deeps: Ravus and Darlissa 40% less health and melee, Amethrax 20% less (Jagged Wounds 15 sec, was 20), Sonya Darkhallow, Del\'lynar Songwood 20% less health, Chillhowl 14%, Khalith and Elder Tangleclaw 10%, Well of Sorrow enrage 60 sec later, Crystal Revenants immune to crowd control. Hyjal: The Wild King 40% less health (Blizzard first said 60%, a typo; Dreamfall 60% weaker), Time-Lost Battalion 40%, Ancient of Decay 35%, Tracker Stillwind and Sylvestris 30%, Kathris and Nythus 20%, Council of Thorns 15%, Anara Chillwind 10% (Lunar Mark 3 targets, was 6), most boss abilities 20 to 60% weaker. Onyxia 33% less health, her guards and whelps 30%. Umbrinoth unchanged. Snowballs no longer trigger other effects, Hyjal Berries drop from Hyjal Bears and Deadwood Furbolgs, In Dreams quest can be turned in to Tirion in Eastern Plaguelands.'],
@@ -1273,6 +1275,7 @@ const NEWS = {
       ['Nov 2','Frost Blast, Piercing Ice and Arcane Focus removed. Critical Mass 3 points for 6% crit.']
     ],
     paladin:[
+      ['Dec 18','Paladins who missed Apprentice Riding after the level 40 mount quest can learn it free from Lord Grayson Shadowbreaker (Stormwind Cathedral) or Danitha Morr (Bandarion Keep, Forsaken).'],
       ['Dec 15','Holy: Holy Shock base healing doubled (now 264 to 284 at max rank, was 132 to 142). Oath of Light adds up to 350 to Flash of Light (was 175) and 600 to Holy Shock (was 345) and costs no mana. Infusion of Light makes Holy Light 1 sec faster for the full 15 sec instead of one cast. Illumination refunds 70% of the spell\'s mana (was 50%). Light\'s Vigil costs 20% less mana.'],
       ['Dec 8','Holy: Revelation is no longer used up by the first Holy Shock or Light\'s Vigil cast, so both can crit. Paladins who missed Apprentice Riding from the level 40 mount get it by summoning their charger.'],
       ['Dec 7','Protection: Righteous Fury threat up from 33% to 80%, Improved Righteous Fury 4/8/12% less damage (was 3/6/9%), Seal of Fury shields 100% of its Holy damage (was 50%), while Seal of Fury, Judgement of Fury and Holy Shield deal about 18% less damage. Holy: Holy Shock heals 20% more and Oath of Light is about 50% stronger. The game data already shows Holy Shield 62 damage per block (was 75), Seal of Fury 5 Holy per hit (was 6) and its judgement 26 to 28 (was 32 to 34), and the Oath of Light talent up to 600 Holy Light, 175 Flash of Light and 345 Holy Shock healing (was 400, 115, 230).'],
@@ -1337,6 +1340,7 @@ const NEWS = {
       ['Nov 2','Riptide 40% cheaper, 12 sec cooldown, no instant heal. Lava Burst replaced by Call of Thunder.']
     ],
     warlock:[
+      ['Dec 18','Warlocks who missed Apprentice Riding after the level 40 mount quest can learn it free from Ursula Deline (Slaughtered Lamb, Stormwind) or Zevrost (Cleft of Shadow, Orgrimmar).'],
       ['Dec 17','Rain of Fire channel is no longer sped up by Haste.'],
       ['Dec 11','Drain Life stronger at low ranks for leveling: ranks 1-4 +20%, rank 5 +9%. Rank 6 unchanged.'],
       ['Dec 8','Demons have 25% more base health and health from Stamina but deal 20% less auto attack damage, Health Funnel heals 25% more. Warlocks who missed Apprentice Riding from the level 40 mount get it by summoning the Felsteed.'],
@@ -1355,6 +1359,7 @@ const NEWS = {
       ['Nov 2','Drain Soul gives shards much less often. Spellstones only boost Shadow. Training cheaper.']
     ],
     warrior:[
+      ['Dec 18','Iron Will now really shortens fear and stun durations (bug fix).'],
       ['Dec 16','Fury: Enrage now gives the correct damage increase after being hit by a critical strike (bug fix).'],
       ['Dec 15','Arms: Spearing Strike now generates 15 Rage (it cost 15), has a 15 sec cooldown (was 20) and also deals double damage to targets with a Physical damage absorb such as Power Word: Shield or Ice Barrier. Mortal Strike 150% weapon damage (was 100%). Fury: Enrage also gives a 100% chance for 5 to 25% more Physical damage for 12 sec after a crit taken. Protection: Iron Will is 3 points for 5/10/15% shorter fears and stuns (was 5 points, 3 to 15%).'],
       ['Dec 1','Found in the game data: Weaponmaster now teaches its weapon specializations as passive spells.'],
