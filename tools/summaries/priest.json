@@ -69,7 +69,7 @@
  },
  "Power Infusion": {
   "t": "+{1}% spell damage and healing on a target and yourself for {2} sec",
-  "sig": "Infuses the target with power, increasing their spell damage and healing done by #% for # sec. Always applies to you as well."
+  "sig": "Infuses the Priest and their target with power, increasing their spell damage and healing done by #% for # sec."
  },
  "Twilight Focus": {
   "t": "{1}% chance to ignore pushback",

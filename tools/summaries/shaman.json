@@ -193,7 +193,7 @@
  },
  "Purification": {
   "t": "Heals {1}% stronger, Healing Wave and Chain Heal {2} sec faster",
-  "sig": "Increases the effectiveness of your healing spells by #%, and reduces the casting time of your Healing Wave and Chain Heal spells by # sec."
+  "sig": "Increases the effectiveness of your healing spells by #% and reduces the cast time of Healing Wave and Chain Heal by # sec."
  },
  "Riptide": {
   "t": "Heal over time, Chain Heal on the target +{3}%",

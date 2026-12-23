@@ -204,8 +204,8 @@
   "sig": "Gives your Chill effects a #% chance to grant you the Fingers of Frost effect, which treats your next # spells cast as if the target were Frozen. Lasts # sec."
  },
  "Winter's Chill": {
-  "t": "Frostbolt and empowered Ice Lance make Cone of Cold {2}% stronger",
-  "sig": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a #% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by #% and it gains an additional #% of your spell damage, stacking up to # times."
+  "t": "Frostbolt and empowered Ice Lance make Cone of Cold {2}% stronger (lower chance on short Frostbolt ranks)",
+  "sig": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a #% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by #% and it gains an additional #% of your spell damage, stacking up to # times. Frostbolt's chance is reduced for ranks with shorter base cast times."
  },
  "Ice Barrier": {
   "t": "Absorb shield, +{2}% Frost damage while it lasts",
