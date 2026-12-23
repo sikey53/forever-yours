@@ -1,0 +1,341 @@
+{
+ "date": "2026-12-23",
+ "changes": [
+  {
+   "class": "hunter",
+   "kind": "spell",
+   "name": "Mend Pet",
+   "what": "changed",
+   "field": "d",
+   "old": "Heals your pet 20 health every second while you focus. Lasts 5 sec.",
+   "new": "Heals your pet 25 health every second while you focus. Lasts 5 sec."
+  },
+  {
+   "class": "mage",
+   "kind": "spell",
+   "name": "Ice Barrier",
+   "what": "changed",
+   "field": "d",
+   "old": "Shield yourself, absorbing 447 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
+   "new": "Shield yourself, absorbing 537 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage."
+  },
+  {
+   "class": "mage",
+   "kind": "spell",
+   "name": "Mana Shield",
+   "what": "changed",
+   "field": "d",
+   "old": "Absorbs 120 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
+   "new": "Absorbs 144 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min."
+  },
+  {
+   "class": "mage",
+   "kind": "spell",
+   "name": "Fire Ward",
+   "what": "changed",
+   "field": "d",
+   "old": "Absorbs 162 Fire damage. Lasts 30 sec.",
+   "new": "Absorbs 211 Fire damage. Lasts 30 sec."
+  },
+  {
+   "class": "mage",
+   "kind": "spell",
+   "name": "Frost Ward",
+   "what": "changed",
+   "field": "d",
+   "old": "Absorbs 162 Frost damage. Lasts 30 sec.",
+   "new": "Absorbs 211 Frost damage. Lasts 30 sec."
+  },
+  {
+   "class": "mage",
+   "kind": "talent",
+   "name": "Ice Barrier",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Shield yourself, absorbing 447 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage."
+   ],
+   "new": [
+    "Shield yourself, absorbing 537 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage."
+   ]
+  },
+  {
+   "class": "mage",
+   "kind": "talent",
+   "name": "Winter's Chill",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 20% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times.",
+    "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 40% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times.",
+    "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 60% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times.",
+    "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 80% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times.",
+    "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 100% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times."
+   ],
+   "new": [
+    "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 20% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
+    "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 40% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
+    "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 60% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
+    "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 80% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
+    "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 100% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times."
+   ]
+  },
+  {
+   "class": "paladin",
+   "kind": "spell",
+   "name": "Oath of Light",
+   "what": "changed",
+   "field": "d",
+   "old": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 380, your Flash of Light by up to 221, and your Holy Shock by up to 380. Only one Oath of Light may be sworn by the Paladin at any one time.",
+   "new": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 600, your Flash of Light by up to 350, and your Holy Shock by up to 600. Only one Oath of Light may be sworn by the Paladin at any one time."
+  },
+  {
+   "class": "paladin",
+   "kind": "spell",
+   "name": "Light's Vigil",
+   "what": "changed",
+   "field": "cost",
+   "old": "584 Mana",
+   "new": "585 Mana"
+  },
+  {
+   "class": "paladin",
+   "kind": "talent",
+   "name": "Infusion of Light",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light casts by 0.5 sec for 15 sec.",
+    "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light casts by 1.0 sec for 15 sec."
+   ],
+   "new": [
+    "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by 0.5 sec for 15 sec.",
+    "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by 1.0 sec for 15 sec."
+   ]
+  },
+  {
+   "class": "priest",
+   "kind": "spell",
+   "name": "Power Infusion",
+   "what": "changed",
+   "field": "d",
+   "old": "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec. Always applies to you as well.",
+   "new": "Infuses the Priest and their target with power, increasing their spell damage and healing done by 20% for 15 sec."
+  },
+  {
+   "class": "priest",
+   "kind": "spell",
+   "name": "Power Word: Shield",
+   "what": "changed",
+   "field": "d",
+   "old": "Draws on the soul of the party member to shield them, absorbing 48 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+   "new": "Draws on the soul of the party member to shield them, absorbing 62 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec."
+  },
+  {
+   "class": "priest",
+   "kind": "spell",
+   "name": "Penance",
+   "what": "changed",
+   "field": "d",
+   "old": "Launches a volley of holy light at the target, causing 44 Holy damage to an enemy, or 266 healing to an ally, instantly and every 1 sec for 2 sec.",
+   "new": "Launches a volley of holy light at the target, causing 44 Holy damage to an enemy, or 259 healing to an ally, instantly and every 1 sec for 2 sec."
+  },
+  {
+   "class": "priest",
+   "kind": "talent",
+   "name": "Power Infusion",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec. Always applies to you as well."
+   ],
+   "new": [
+    "Infuses the Priest and their target with power, increasing their spell damage and healing done by 20% for 15 sec."
+   ]
+  },
+  {
+   "class": "priest",
+   "kind": "talent",
+   "name": "Penance",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Launches a volley of holy light at the target, causing 44 Holy damage to an enemy, or 266 healing to an ally, instantly and every 1 sec for 2 sec."
+   ],
+   "new": [
+    "Launches a volley of holy light at the target, causing 44 Holy damage to an enemy, or 259 healing to an ally, instantly and every 1 sec for 2 sec."
+   ]
+  },
+  {
+   "class": "shaman",
+   "kind": "talent",
+   "name": "Purification",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Increases the effectiveness of your healing spells by 2%, and reduces the casting time of your Healing Wave and Chain Heal spells by 0.1 sec.",
+    "Increases the effectiveness of your healing spells by 4%, and reduces the casting time of your Healing Wave and Chain Heal spells by 0.2 sec.",
+    "Increases the effectiveness of your healing spells by 6%, and reduces the casting time of your Healing Wave and Chain Heal spells by 0.3 sec.",
+    "Increases the effectiveness of your healing spells by 8%, and reduces the casting time of your Healing Wave and Chain Heal spells by 0.4 sec.",
+    "Increases the effectiveness of your healing spells by 10%, and reduces the casting time of your Healing Wave and Chain Heal spells by 0.5 sec."
+   ],
+   "new": [
+    "Increases the effectiveness of your healing spells by 2% and reduces the cast time of Healing Wave and Chain Heal by 0.1 sec.",
+    "Increases the effectiveness of your healing spells by 4% and reduces the cast time of Healing Wave and Chain Heal by 0.2 sec.",
+    "Increases the effectiveness of your healing spells by 6% and reduces the cast time of Healing Wave and Chain Heal by 0.3 sec.",
+    "Increases the effectiveness of your healing spells by 8% and reduces the cast time of Healing Wave and Chain Heal by 0.4 sec.",
+    "Increases the effectiveness of your healing spells by 10% and reduces the cast time of Healing Wave and Chain Heal by 0.5 sec."
+   ]
+  },
+  {
+   "class": "warlock",
+   "kind": "spell",
+   "name": "Create Healthstone",
+   "what": "changed",
+   "field": "d",
+   "old": "Creates a Minor Healthstone that can be used to instantly restore 120 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
+   "new": "Creates a Minor Healthstone that can be used to instantly restore 150 health.\n\nConjured items disappear if logged out for more than 15 minutes."
+  },
+  {
+   "class": "warlock",
+   "kind": "spell",
+   "name": "Health Funnel",
+   "what": "changed",
+   "field": "d",
+   "old": "Gives 12 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
+   "new": "Gives 15 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat."
+  },
+  {
+   "class": "warlock",
+   "kind": "spell",
+   "name": "Drain Life",
+   "what": "changed",
+   "field": "d",
+   "old": "Transfers 10 health every 1 second from the target to the caster. Lasts 5 sec.",
+   "new": "Transfers 12 health every 1 second from the target to the caster. Lasts 5 sec."
+  },
+  {
+   "class": "warrior",
+   "kind": "spell",
+   "name": "Mortal Strike",
+   "what": "changed",
+   "field": "d",
+   "old": "A vicious strike that deals weapon damage plus 85 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
+   "new": "A vicious strike that deals 150% weapon damage plus 127 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec."
+  },
+  {
+   "class": "warrior",
+   "kind": "spell",
+   "name": "Spearing Strike",
+   "what": "changed",
+   "field": "cd",
+   "old": "20 sec",
+   "new": "15 sec"
+  },
+  {
+   "class": "warrior",
+   "kind": "spell",
+   "name": "Spearing Strike",
+   "what": "changed",
+   "field": "d",
+   "old": "A brutal attack that deals 75% weapon damage and generates 15 Rage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage absorb. Mounted targets are dismounted.",
+   "new": "A brutal attack that generates 15 Rage and deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted."
+  },
+  {
+   "class": "warrior",
+   "kind": "talent",
+   "name": "Bastion",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Increases all damage you deal by 2% while a shield is equipped.",
+    "Increases all damage you deal by 4% while a shield is equipped.",
+    "Increases all damage you deal by 6% while a shield is equipped.",
+    "Increases all damage you deal by 8% while a shield is equipped.",
+    "Increases all damage you deal by 10% while a shield is equipped."
+   ],
+   "new": [
+    "Increases all Physical damage you deal by 2% while a shield is equipped.",
+    "Increases all Physical damage you deal by 4% while a shield is equipped.",
+    "Increases all Physical damage you deal by 6% while a shield is equipped.",
+    "Increases all Physical damage you deal by 8% while a shield is equipped.",
+    "Increases all Physical damage you deal by 10% while a shield is equipped."
+   ]
+  },
+  {
+   "class": "warrior",
+   "kind": "talent",
+   "name": "Mortal Strike",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "A vicious strike that deals weapon damage plus 85 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec."
+   ],
+   "new": [
+    "A vicious strike that deals 150% weapon damage plus 127 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec."
+   ]
+  },
+  {
+   "class": "warrior",
+   "kind": "talent",
+   "name": "Iron Will",
+   "what": "changed",
+   "field": "max",
+   "old": 5,
+   "new": 3
+  },
+  {
+   "class": "warrior",
+   "kind": "talent",
+   "name": "Iron Will",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Reduces the duration of Stun and Fear effects inflicted on you by 3%.",
+    "Reduces the duration of Stun and Fear effects inflicted on you by 6%.",
+    "Reduces the duration of Stun and Fear effects inflicted on you by 9%.",
+    "Reduces the duration of Stun and Fear effects inflicted on you by 12%.",
+    "Reduces the duration of Stun and Fear effects inflicted on you by 15%."
+   ],
+   "new": [
+    "Reduces the duration of Stun and Fear effects inflicted on you by 5%.",
+    "Reduces the duration of Stun and Fear effects inflicted on you by 10%.",
+    "Reduces the duration of Stun and Fear effects inflicted on you by 15%."
+   ]
+  },
+  {
+   "class": "warrior",
+   "kind": "talent",
+   "name": "Spearing Strike",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "A brutal attack that deals 75% weapon damage and generates 15 Rage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage absorb. Mounted targets are dismounted."
+   ],
+   "new": [
+    "A brutal attack that generates 15 Rage and deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted."
+   ]
+  },
+  {
+   "class": "warrior",
+   "kind": "talent",
+   "name": "Enrage",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Gives you a 30% chance to deal 2% increased Physical damage for 12 sec after being the victim of any damaging attack, and a 100% chance to deal 5% increased Physical damage for 12 sec after being the victim of a critical strike.",
+    "Gives you a 30% chance to deal 4% increased Physical damage for 12 sec after being the victim of any damaging attack, and a 100% chance to deal 10% increased Physical damage for 12 sec after being the victim of a critical strike.",
+    "Gives you a 30% chance to deal 6% increased Physical damage for 12 sec after being the victim of any damaging attack, and a 100% chance to deal 15% increased Physical damage for 12 sec after being the victim of a critical strike.",
+    "Gives you a 30% chance to deal 8% increased Physical damage for 12 sec after being the victim of any damaging attack, and a 100% chance to deal 20% increased Physical damage for 12 sec after being the victim of a critical strike.",
+    "Gives you a 30% chance to deal 10% increased Physical damage for 12 sec after being the victim of any damaging attack, and a 100% chance to deal 25% increased Physical damage for 12 sec after being the victim of a critical strike."
+   ],
+   "new": [
+    "Gives you a 30% chance to deal 2% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 5% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+    "Gives you a 30% chance to deal 4% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 10% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+    "Gives you a 30% chance to deal 6% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 15% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+    "Gives you a 30% chance to deal 8% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 20% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+    "Gives you a 30% chance to deal 10% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 25% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec."
+   ]
+  }
+ ]
+}

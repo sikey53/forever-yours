@@ -1,4 +1,118 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "class": "mage",
+   "kind": "talent",
+   "name": "Winter's Chill",
+   "why": "game text changed",
+   "summary": [
+    "Frostbolt and empowered Ice Lance make Cone of Cold {2}% stronger"
+   ],
+   "text": [
+    "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 20% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
+    "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 40% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
+    "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 60% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
+    "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 80% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
+    "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 100% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times."
+   ]
+  },
+  {
+   "class": "paladin",
+   "kind": "talent",
+   "name": "Infusion of Light",
+   "why": "game text changed",
+   "summary": [
+    "Holy Shock and Flash crits make Holy Light {1} sec faster for {2} sec"
+   ],
+   "text": [
+    "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by 0.5 sec for 15 sec.",
+    "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by 1.0 sec for 15 sec."
+   ]
+  },
+  {
+   "class": "priest",
+   "kind": "talent",
+   "name": "Power Infusion",
+   "why": "game text changed",
+   "summary": [
+    "+{1}% spell damage and healing on a target and yourself for {2} sec"
+   ],
+   "text": [
+    "Infuses the Priest and their target with power, increasing their spell damage and healing done by 20% for 15 sec."
+   ]
+  },
+  {
+   "class": "shaman",
+   "kind": "talent",
+   "name": "Purification",
+   "why": "game text changed",
+   "summary": [
+    "Heals {1}% stronger, Healing Wave and Chain Heal {2} sec faster"
+   ],
+   "text": [
+    "Increases the effectiveness of your healing spells by 2% and reduces the cast time of Healing Wave and Chain Heal by 0.1 sec.",
+    "Increases the effectiveness of your healing spells by 4% and reduces the cast time of Healing Wave and Chain Heal by 0.2 sec.",
+    "Increases the effectiveness of your healing spells by 6% and reduces the cast time of Healing Wave and Chain Heal by 0.3 sec.",
+    "Increases the effectiveness of your healing spells by 8% and reduces the cast time of Healing Wave and Chain Heal by 0.4 sec.",
+    "Increases the effectiveness of your healing spells by 10% and reduces the cast time of Healing Wave and Chain Heal by 0.5 sec."
+   ]
+  },
+  {
+   "class": "warrior",
+   "kind": "talent",
+   "name": "Spearing Strike",
+   "why": "game text changed",
+   "summary": [
+    "{1}% weapon hit that gives {2} Rage, double against Giants, Dragonkin, mounts and shielded targets"
+   ],
+   "text": [
+    "A brutal attack that generates 15 Rage and deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted."
+   ]
+  },
+  {
+   "class": "warrior",
+   "kind": "talent",
+   "name": "Mortal Strike",
+   "why": "game text changed",
+   "summary": [
+    "Big hit that halves the target's healing for {3} sec"
+   ],
+   "text": [
+    "A vicious strike that deals 150% weapon damage plus 127 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec."
+   ]
+  },
+  {
+   "class": "warrior",
+   "kind": "talent",
+   "name": "Enrage",
+   "why": "game text changed",
+   "summary": [
+    "{1}% chance for +{2}% damage for {3} sec when hit, +{5}% after any crit taken"
+   ],
+   "text": [
+    "Gives you a 30% chance to deal 2% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 5% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+    "Gives you a 30% chance to deal 4% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 10% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+    "Gives you a 30% chance to deal 6% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 15% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+    "Gives you a 30% chance to deal 8% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 20% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+    "Gives you a 30% chance to deal 10% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 25% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec."
+   ]
+  },
+  {
+   "class": "warrior",
+   "kind": "talent",
+   "name": "Bastion",
+   "why": "game text changed",
+   "summary": [
+    "+{1}% damage with a shield"
+   ],
+   "text": [
+    "Increases all Physical damage you deal by 2% while a shield is equipped.",
+    "Increases all Physical damage you deal by 4% while a shield is equipped.",
+    "Increases all Physical damage you deal by 6% while a shield is equipped.",
+    "Increases all Physical damage you deal by 8% while a shield is equipped.",
+    "Increases all Physical damage you deal by 10% while a shield is equipped."
+   ]
+  }
+ ],
  "problems": []
 }
