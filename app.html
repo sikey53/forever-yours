@@ -1104,7 +1104,7 @@ const MY_CLASS = window.FY_CLASS || 'druid';
 const CLASS_COLORS = {general:'#c9bfa8', druid:'#FF7C0A', hunter:'#AAD372', mage:'#3FC7EB', paladin:'#F48CBA', priest:'#F2F2F2', rogue:'#FFF468', shaman:'#2E8BFF', warlock:'#8788EE', warrior:'#C69B6D'};
 const TYPE_COLORS = {XP:'var(--spam)', Fix:'var(--caster)', Issue:'var(--long)', Launch:'var(--gold)', News:'var(--muted)', Event:'var(--cat)'};
 const NEWS = {
-  checked: '2026-12-23',
+  checked: '2026-12-24',
   milestones: [
     {name:'Launch', date:'2026-11-04', detail:'Forever went live in all regions.', source:'https://www.warcrafttavern.com/forever/news/world-of-warcraft-forever-is-now-live/', items:[
       [null,'Everyone starts at level 1. Beta characters were wiped.'],
@@ -1125,6 +1125,8 @@ const NEWS = {
       [null,'Level 60 titles: the Undying, or the Lone Survivor for Self-Found. 12 Hardcore-only Legacy points.']]}
   ],
   announced: [
+    ['Dec 22','News','Blizzard repeats that Forever has no plans for the WoW Token or character boosts. Token files found in the game data come from the shared code base, not from plans to add it.','https://massivelyop.com/2026/12/22/world-of-warcraft-forever-assuages-worries-over-frequency-of-changes-and-the-return-of-the-wow-token/'],
+    ['Dec 23','Fix','New hotfixes: Hunter pets, the Summon Hawk hawk and Warlock demons share your bonus attack power (and for demons spell damage) against a creature type, Warrior Reckless Swings uses a 1.5 sec global cooldown. December 22: Volley and Blizzard need line of sight from their center, Sniper Shot ranks share a cooldown, mana food 25% stronger.','https://foreverchanges.pro/patch-notes'],
     ['Dec 22','Fix','Mage tuning arrives with the December 22 weekly maintenance: Fire and Arcane damage up, Arcane Wrath +19%, Arcane Blast +14%, Fireball and Arcane Missiles +13%, Scorch +12%, Pyroblast +11%, Fire Blast +9%. Blizzard expects more class changes in January.','https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1'],
     ['Dec 18','News','A letter from the Forever team: the big, frequent changes of the first weeks were meant for the early days while most players level and gear up, and will not be the norm going forward. Blizzard plans to share more about future content and systems in the new year.','https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660'],
     ['Dec 18','Fix','New hotfixes: camping buffs pause instead of vanishing under a similar buff, Warrior Iron Will fear and stun reduction fixed, Barrow Deeps Seat of the Raven combat bug and Cache of the Wardens loot fixed, free Apprentice Riding for Paladins and Warlocks who missed it, Winter Wonderform works again.','https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026'],
@@ -1182,6 +1184,8 @@ const NEWS = {
   /* rows: [date, text, planned?] newest first */
   changes: {
     general:[
+      ['Dec 21','Dreamless Sleep Potion heals 1500 while asleep (was 1200) and Greater Dreamless Sleep 2624 (was 2100), Lily Root heals 1000 (was 800), Blessed Sunfruit heals 25% more. New epic drops in The Barrow Deeps, including Armplates of Dominion (item level 75).'],
+      ['Dec 22','Mana food and drink restore 25% more: Blessed Sunfruit Juice, Bottled Alterac Spring Water, Enriched Manna Biscuit and battleground Enriched Rations 919 mana (was 735), Morning Glory Dew 611 (was 489), Iron Ration 689 (was 551). Dragonbreath Chili, Shadow Oil, Frost Oil, Arcane Infused Gem and Venomhide Poison no longer scale with spell power. Arcanum of Rapidity gives 1% Haste (was 1% attack speed), Felblood Soul Bag holds 36 Soul Shards (was 30).'],
       ['Dec 18','Camping buffs no longer vanish when you get a similar buff: they drop to 0 while the other buff (for example Blessing of Wisdom over Mana Well) is active and come back when it ends. The Barrow Deeps: no more getting stuck in combat in the Seat of the Raven after Sonya Darkhallow, and the Cache of the Wardens is unlocked and lootable by everyone in the fight. The Reliquary of Tyr quest item in Blackmaw Hold and Maraudon Shadowshard Fragments drop for the whole group, player spells behave normally in Gadgetzan, creature-specific Attack Power set bonuses now also raise Ranged Attack Power, and the Winter Wonderform works again.'],
       ['Dec 17','Herbs: nodes give 100% more herbs on average (not scarce or quest herbs), Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage and Marefoil have a 1-3% chance to hold a bonus Black Lotus. Enemies drop mana potions twice as often and food a bit less. Eight level 50+ cooking dishes (Savory Turtle Stew, Clam Linguine and others) sell for 5 silver and are no longer Bind on Pickup, as is Formula: Enchant Bracer - Agility. Darkmoon Card: Heroism no longer gets its bonus proc chance in cities at all times. Venomhide Ravasaur no longer needs Raptor Riding, 3 sec cast.'],
       ['Dec 17','Raids: a Fallen Warden ghost near the Winterspring entrance of The Barrow Deeps teleports dead players to the Mount Hyjal entrance. Conqueror of the Deeps credit fixed for Del\'lynar Songwood and Sonya Darkhallow (the Legacy Point comes on your next clear). Hyjal: The Wild King health cut is 40%, not the 60% first written. Nythus Crushing Brambles damage change reverted. Elder Minderel starts when Ala\'ro is healed, Council of Thorns and Anara Chillwind reset when you leave their area. Red and Green Winter Hats are now Cosmetic for every class.'],
@@ -1251,6 +1255,8 @@ const NEWS = {
       ['Nov 2','Starfire about 40% stronger. Swiftmend needs your own HoT. Berserk removed.']
     ],
     hunter:[
+      ['Dec 22','Volley only hits enemies in line of sight of its center. The three Sniper Shot ranks now share one 15 sec cooldown (each had its own).'],
+      ['Dec 23','Pets and the Summon Hawk hawk now share your bonus attack power against a creature type (for example from Slaying gear or set bonuses).'],
       ['Dec 10','Explosive Trap hits its targets reliably and now triggers Entrapment. Explosive Trap and Frost Trap from several Hunters no longer stack on the same target.'],
       ['Dec 8','Pets have 25% more base health and health from Stamina but deal 20% less auto attack damage, Mend Pet heals 25% more. Pets now use your ranged hit chance (they had too much hit), and Summon Hawk damage was raised back after being lowered too far.'],
       ['Dec 7','Early development Hunter talents removed from the game, with the points spent on them refunded.'],
@@ -1265,6 +1271,7 @@ const NEWS = {
       ['Nov 2','Aspect of the Hawk, Trueshot Aura, Barrage and Lightning Reflexes buffed.']
     ],
     mage:[
+      ['Dec 22','Blizzard only hits enemies in line of sight of its center.'],
       ['Dec 22','Fire and Arcane damage up with weekly maintenance: Arcane Wrath base damage +19%, Arcane Blast +14%, Fireball and Arcane Missiles +13%, Scorch +12%, Pyroblast +11%, Fire Blast +9% (Fireball and Pyroblast impact only, not their burn).'],
       ['Dec 17','Arcane: Arcane Wrath now benefits from Arcane Subtlety and the Gnome racial Eureka!, and Counterspell from Arcane Subtlety.'],
       ['Dec 14','Frost: Winter\'s Chill chance from Frostbolt now scales with its cast time, for example 40% on a 1 sec Frostbolt with Improved Frostbolt or 50% on a 1.5 sec one without.'],
@@ -1345,6 +1352,7 @@ const NEWS = {
       ['Nov 2','Riptide 40% cheaper, 12 sec cooldown, no instant heal. Lava Burst replaced by Call of Thunder.']
     ],
     warlock:[
+      ['Dec 23','Demons now share your bonus attack power and spell damage against a creature type.'],
       ['Dec 18','Warlocks who missed Apprentice Riding after the level 40 mount quest can learn it free from Ursula Deline (Slaughtered Lamb, Stormwind) or Zevrost (Cleft of Shadow, Orgrimmar).'],
       ['Dec 17','Rain of Fire channel is no longer sped up by Haste.'],
       ['Dec 11','Drain Life stronger at low ranks for leveling: ranks 1-4 +20%, rank 5 +9%. Rank 6 unchanged.'],
@@ -1364,6 +1372,7 @@ const NEWS = {
       ['Nov 2','Drain Soul gives shards much less often. Spellstones only boost Shadow. Training cheaper.']
     ],
     warrior:[
+      ['Dec 23','Fury: Reckless Swings now triggers the 1.5 sec global cooldown (was 1 sec).'],
       ['Dec 23','Game data now shows Arms Mortal Strike at 150% weapon damage plus 127 (was plus 85), and Protection Bastion adds 10% to Physical damage only with a shield (was all damage).'],
       ['Dec 18','Iron Will now really shortens fear and stun durations (bug fix).'],
       ['Dec 16','Fury: Enrage now gives the correct damage increase after being hit by a critical strike (bug fix).'],
