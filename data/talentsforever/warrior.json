@@ -1,6 +1,6 @@
 {
  "_readme": "talentsforever.com data export for the Warrior. Fan-made WoW Forever talent calculator; talents, racials, Legacy perks and the class spellbooks come from the WoW Forever client's own data files (the site began as frame-by-frame reads of the BlizzCon 2026 demo), so numbers can lag live tuning. A class can carry the server's hotfixes over the build it was read from, where the client's files do not have them: that class's talents.source line says so and names the days, and a spell rank a hotfix changed names it in its src. talents: per class, trees with talents (row/col are 1-based grid positions, max is the rank cap, desc lists the tooltip text of each rank, rank 1 first, as the client's files give it at level 60, or in the game's own words where a rank was read in game; confirmed lists the ranks whose text is real and not an estimate, which is every rank for trees from the beta client; classic compares the talent with Classic Era: status same, moved, changed or new, Classic's tree, row, col, rank count and rank 1 text, and renamed, note or replaces where they apply). spellbooks: per class, every trainer spell to level 60 with every rank (levels = the level each rank is learned at; checked = that class's city trainer was read in game, the rest are from the files only; the General tab is kept by hand from the demo and in-game reads). spell_desc: tooltip text keyed class|spell|rank, s=beta means the beta client's text at level 60 with no gear, s=demo means read off the BlizzCon demo footage, or read in game where src begins Read in game, s=classic means Wowhead Classic fallback, nt=1, 2, 3 or 4 means the class trainer does not sell that rank (1 portal trainer, 2 tome, quest or drop, 3 comes with the talent: taking the talent puts it in the book, 4 not sold by the class trainer, checked in game, and where it is learned is not known yet), ns=quest means a class quest teaches it (Wowhead Forever and Blizzard's notes), not a trainer read. racials and legacy: racial abilities and the Legacy perk trees. License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). You may copy, adapt and republish this data, including commercially, as long as you credit talentsforever.com with a link. Game names, icons and tooltip text belong to Blizzard Entertainment.",
- "generated": "2026-12-21",
+ "generated": "2026-12-25",
  "class": "Warrior",
  "talents": {
   "icon": "class_warrior",
@@ -30,7 +30,7 @@
       ],
       "src": "beta",
       "classic": {
-       "status": "changed",
+       "status": "same",
        "tree": "Arms",
        "row": 1,
        "col": 1,
@@ -116,7 +116,7 @@
       ],
       "src": "beta",
       "classic": {
-       "status": "changed",
+       "status": "same",
        "tree": "Arms",
        "row": 2,
        "col": 1,
@@ -198,7 +198,7 @@
       "src": "beta",
       "req": "Improved Tactical Mastery",
       "classic": {
-       "status": "changed",
+       "status": "same",
        "tree": "Arms",
        "row": 3,
        "col": 2,
@@ -232,7 +232,8 @@
        "row": 3,
        "col": 3,
        "max": 3,
-       "text": "Your critical strikes cause the opponent to bleed, dealing 20% of your melee weapon's average damage over 12 sec."
+       "text": "Your critical strikes cause the opponent to bleed, dealing 20% of your melee weapon's average damage over 12 sec.",
+       "note": "now adds the damage left in the old Bleed when you crit again"
       }
      },
      {
@@ -304,7 +305,7 @@
       "src": "beta",
       "req": "Deep Wounds",
       "classic": {
-       "status": "changed",
+       "status": "same",
        "tree": "Arms",
        "row": 4,
        "col": 3,
@@ -565,7 +566,7 @@
       ],
       "src": "beta",
       "classic": {
-       "status": "changed",
+       "status": "same",
        "tree": "Fury",
        "row": 1,
        "col": 3,
@@ -672,7 +673,7 @@
       "src": "beta",
       "cost": "10 Rage | Instant",
       "classic": {
-       "status": "changed",
+       "status": "same",
        "tree": "Fury",
        "row": 3,
        "col": 2,
@@ -1339,7 +1340,7 @@
       ],
       "src": "beta",
       "classic": {
-       "status": "changed",
+       "status": "same",
        "tree": "Protection",
        "row": 4,
        "col": 1,
@@ -1441,7 +1442,8 @@
        "row": 5,
        "col": 2,
        "max": 1,
-       "text": "Stuns the opponent for 5 sec."
+       "text": "Stuns the opponent for 5 sec.",
+       "note": "now costs 10 Rage where Classic's cost 15"
       }
      },
      {
@@ -2421,7 +2423,7 @@
    "r": "",
    "lv": "",
    "id": 1293712,
-   "fx": "Plate Mail joins the list at level 40, per the beta client's files."
+   "fx": "Plate Mail joins the list at level 40."
   },
   "Warrior|Block|Passive": {
    "l": [
@@ -2658,7 +2660,9 @@
    "lv": "Learned at level 1",
    "id": 78,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Queueing it no longer raises your off-hand hit chance. In Classic it did."
   },
   "Warrior|Heroic Strike|Rank 2": {
    "l": [
@@ -2678,7 +2682,9 @@
    "lv": "Learned at level 8",
    "id": 284,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Queueing it no longer raises your off-hand hit chance. In Classic it did."
   },
   "Warrior|Heroic Strike|Rank 3": {
    "l": [
@@ -2698,7 +2704,9 @@
    "lv": "Learned at level 16",
    "id": 285,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Queueing it no longer raises your off-hand hit chance. In Classic it did."
   },
   "Warrior|Heroic Strike|Rank 4": {
    "l": [
@@ -2718,7 +2726,9 @@
    "lv": "Learned at level 24",
    "id": 1608,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Queueing it no longer raises your off-hand hit chance. In Classic it did."
   },
   "Warrior|Heroic Strike|Rank 5": {
    "l": [
@@ -2738,7 +2748,9 @@
    "lv": "Learned at level 32",
    "id": 11564,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Queueing it no longer raises your off-hand hit chance. In Classic it did."
   },
   "Warrior|Heroic Strike|Rank 6": {
    "l": [
@@ -2758,7 +2770,9 @@
    "lv": "Learned at level 40",
    "id": 11565,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Queueing it no longer raises your off-hand hit chance. In Classic it did."
   },
   "Warrior|Heroic Strike|Rank 7": {
    "l": [
@@ -2778,7 +2792,9 @@
    "lv": "Learned at level 48",
    "id": 11566,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Queueing it no longer raises your off-hand hit chance. In Classic it did."
   },
   "Warrior|Heroic Strike|Rank 8": {
    "l": [
@@ -2798,7 +2814,9 @@
    "lv": "Learned at level 56",
    "id": 11567,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Queueing it no longer raises your off-hand hit chance. In Classic it did."
   },
   "Warrior|Heroic Strike|Rank 9": {
    "l": [
@@ -2818,7 +2836,11 @@
    "lv": "Learned at level 60",
    "id": 25286,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Queueing it no longer raises your off-hand hit chance. In Classic it did.",
+   "nt": 2,
+   "ns": "book"
   },
   "Warrior|Mocking Blow|Rank 1": {
    "l": [
@@ -3147,7 +3169,9 @@
    "lv": "Learned at level 4",
    "id": 772,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your Attack Power now, and the bleed can crit. In Classic it did neither."
   },
   "Warrior|Rend|Rank 2": {
    "l": [
@@ -3171,7 +3195,9 @@
    "lv": "Learned at level 10",
    "id": 6546,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your Attack Power now, and the bleed can crit. In Classic it did neither."
   },
   "Warrior|Rend|Rank 3": {
    "l": [
@@ -3195,7 +3221,9 @@
    "lv": "Learned at level 20",
    "id": 6547,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your Attack Power now, and the bleed can crit. In Classic it did neither."
   },
   "Warrior|Rend|Rank 4": {
    "l": [
@@ -3219,7 +3247,9 @@
    "lv": "Learned at level 30",
    "id": 6548,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your Attack Power now, and the bleed can crit. In Classic it did neither."
   },
   "Warrior|Rend|Rank 5": {
    "l": [
@@ -3243,7 +3273,9 @@
    "lv": "Learned at level 40",
    "id": 11572,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your Attack Power now, and the bleed can crit. In Classic it did neither."
   },
   "Warrior|Rend|Rank 6": {
    "l": [
@@ -3267,7 +3299,9 @@
    "lv": "Learned at level 50",
    "id": 11573,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your Attack Power now, and the bleed can crit. In Classic it did neither."
   },
   "Warrior|Rend|Rank 7": {
    "l": [
@@ -3291,7 +3325,9 @@
    "lv": "Learned at level 60",
    "id": 11574,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your Attack Power now, and the bleed can crit. In Classic it did neither."
   },
   "Warrior|Retaliation|": {
    "l": [
@@ -3803,7 +3839,9 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "r",
-   "cd": "The warrior shouts, increasing the melee attack power of all party members within 20 yards by 232. Lasts 2 min."
+   "cd": "The warrior shouts, increasing the melee attack power of all party members within 20 yards by 232. Lasts 2 min.",
+   "nt": 2,
+   "ns": "book"
   },
   "Warrior|Berserker Rage|": {
    "l": [
@@ -3846,9 +3884,10 @@
    "lv": "Learned at level 30",
    "id": 2458,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "An aggressive stance. Critical hit chance is increased by 3% and all damage taken is increased by 10%."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's.",
+   "nt": 2,
+   "ns": "quest"
   },
   "Warrior|Bloodthirst|Rank 1": {
    "l": [
@@ -3957,9 +3996,8 @@
    "lv": "Learned at level 26",
    "id": 1161,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Forces all nearby enemies to focus attacks on you for 6 sec."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warrior|Cleave|Rank 1": {
    "l": [
@@ -3979,9 +4017,8 @@
    "lv": "Learned at level 20",
    "id": 845,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "A sweeping attack that does your weapon damage plus 5 to the target and his nearest ally."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warrior|Cleave|Rank 2": {
    "l": [
@@ -4001,9 +4038,8 @@
    "lv": "Learned at level 30",
    "id": 7369,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "A sweeping attack that does your weapon damage plus 10 to the target and his nearest ally."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warrior|Cleave|Rank 3": {
    "l": [
@@ -4023,9 +4059,8 @@
    "lv": "Learned at level 40",
    "id": 11608,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "A sweeping attack that does your weapon damage plus 18 to the target and his nearest ally."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warrior|Cleave|Rank 4": {
    "l": [
@@ -4045,9 +4080,8 @@
    "lv": "Learned at level 50",
    "id": 11609,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "A sweeping attack that does your weapon damage plus 32 to the target and his nearest ally."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warrior|Cleave|Rank 5": {
    "l": [
@@ -4067,9 +4101,8 @@
    "lv": "Learned at level 60",
    "id": 20569,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "A sweeping attack that does your weapon damage plus 50 to the target and his nearest ally."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warrior|Death Wish|": {
    "l": [
@@ -4346,7 +4379,9 @@
    "lv": "Learned at level 30",
    "id": 20252,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Warrior|Intercept|Rank 2": {
    "l": [
@@ -4414,9 +4449,8 @@
    "lv": "Learned at level 22",
    "id": 5246,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "The warrior shouts, causing the targeted enemy to cower in fear. Up to 5 total nearby enemies will flee in fear. Lasts 8 sec."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warrior|Piercing Howl|": {
    "l": [
@@ -4437,9 +4471,8 @@
    "id": 12323,
    "sc": "Physical",
    "nt": 3,
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Causes all enemies near the warrior to be dazed, reducing movement speed by 50% for 6 sec."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warrior|Pummel|Rank 1": {
    "l": [
@@ -4713,9 +4746,8 @@
    "lv": "Learned at level 10",
    "id": 2687,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Generates 10 rage at the cost of health, and then generates an additional 10 rage over 10 sec. The warrior is considered in combat for the duration."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warrior|Concussion Blow|": {
    "l": [
@@ -4766,7 +4798,9 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "r",
-   "cd": "A defensive combat stance. Decreases damage taken by 10% and damage caused by 10%. Increases threat generated."
+   "cd": "A defensive combat stance. Decreases damage taken by 10% and damage caused by 10%. Increases threat generated.",
+   "nt": 2,
+   "ns": "quest"
   },
   "Warrior|Disarm|": {
    "l": [
@@ -4971,7 +5005,9 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "r",
-   "cd": "Instantly counterattack an enemy for 81 to 99 damage and a high amount of threat. Revenge must follow a block, dodge or parry."
+   "cd": "Instantly counterattack an enemy for 81 to 99 damage and a high amount of threat. Revenge must follow a block, dodge or parry.",
+   "nt": 2,
+   "ns": "book"
   },
   "Warrior|Shield Bash|Rank 1": {
    "l": [
@@ -5246,7 +5282,11 @@
    "lv": "Learned at level 10",
    "id": 7386,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its threat grows with your Attack Power now. In Classic it did not.",
+   "nt": 2,
+   "ns": "quest"
   },
   "Warrior|Sunder Armor|Rank 2": {
    "l": [
@@ -5266,7 +5306,9 @@
    "lv": "Learned at level 22",
    "id": 7405,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its threat grows with your Attack Power now. In Classic it did not."
   },
   "Warrior|Sunder Armor|Rank 3": {
    "l": [
@@ -5286,7 +5328,9 @@
    "lv": "Learned at level 34",
    "id": 8380,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its threat grows with your Attack Power now. In Classic it did not."
   },
   "Warrior|Sunder Armor|Rank 4": {
    "l": [
@@ -5306,7 +5350,9 @@
    "lv": "Learned at level 46",
    "id": 11596,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its threat grows with your Attack Power now. In Classic it did not."
   },
   "Warrior|Sunder Armor|Rank 5": {
    "l": [
@@ -5326,7 +5372,9 @@
    "lv": "Learned at level 58",
    "id": 11597,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its threat grows with your Attack Power now. In Classic it did not."
   },
   "Warrior|Taunt|": {
    "l": [
@@ -5365,7 +5413,9 @@
      "Requires Defensive Stance",
      ""
     ]
-   ]
+   ],
+   "nt": 2,
+   "ns": "quest"
   }
  },
  "races": {
@@ -5476,7 +5526,7 @@
      ],
      [
       "Cultivation",
-      "Instant. Cultivate a nearby herb, growing a duplicate you can harvest without requiring Herbalism skill. Each herb may only be cultivated once. In play it goes on a 15 min cooldown, though its tooltip shows none.",
+      "Instant, 15 min cooldown. Cultivate a nearby herb, growing a duplicate you can harvest without requiring Herbalism skill. Each herb may only be cultivated once.",
       "inv_misc_flower_01"
      ],
      [
@@ -5539,7 +5589,7 @@
      ],
      [
       "Skysight",
-      "0.5 sec cast, 2 min cooldown. Increases your movement speed by 15% for 15 sec. Used at an elemental convergence it also grants Charged for 1 hour, which raises the bonus to 30%. Charged persists through death and ends when you enter a raid.",
+      "0.5 sec cast, 2 min cooldown. Increases your movement and mounted movement speed by 15% for 30 sec. Used at an elemental convergence it also grants Charged for 1 hour, which raises the bonus to 30%. Charged persists through death and ends when you enter a raid.",
       "ability_skyreach_lens_flare"
      ],
      [
@@ -5616,7 +5666,7 @@
      [
       "Artisan's Precision",
       "Increases hit chance with spells and attacks by 1%.",
-      "ability_marksmanship"
+      "inv_hammer_09"
      ],
      [
       "Big Game Hunter",
@@ -5686,7 +5736,7 @@
      ],
      [
       "Eureka!",
-      "Instant, 2 min cooldown. For 8 sec, your non-periodic damaging abilities cost 10% less (Mana, Rage or Energy) and deal 10% more damage. For Priests, your non-periodic damaging or healing abilities cost 10% less Mana and do 10% more damage or healing. Periodic effects get nothing from it; a channeled spell is not periodic. The Mage's own tooltip is the one that leaves out non-periodic.",
+      "Instant, 2 min cooldown. For 8 sec, your non-periodic damaging abilities cost 10% less (Mana, Rage or Energy) and deal 10% more damage. For Priests, your non-periodic damaging or healing abilities cost 10% less Mana and do 10% more damage or healing. Periodic effects get nothing from it; a channeled spell is not periodic.",
       "inv_gnometoy"
      ]
     ]
@@ -5730,17 +5780,17 @@
  "class_abilities": [
   [
    "Rage",
-   "From damage taken and your swings. Slower weapons give more Rage a swing, so it comes in at a steady rate. Out of combat you lose 1.25 Rage a second. From the Rage tooltip and Blizzard's Class Highlights video (0:23).",
+   "From damage taken and your swings. Slower weapons give more Rage a swing, so it comes in at a steady rate. Out of combat you lose 1.25 Rage a second.",
    "ability_warrior_endlessrage"
   ],
   [
    "Victory Rush",
-   "Baseline, Arms tab. Instant, 30 sec cooldown: a melee hit that heals 10% of your max health, within 20 sec of a non-trivial kill. Read off Soda's stream via a reader.",
+   "Baseline, Arms tab. Instant, 30 sec cooldown: a melee hit that heals 10% of your max health, within 20 sec of a non-trivial kill.",
    "ability_warrior_devastate"
   ],
   [
    "Tactical Mastery",
-   "A passive in the Arms tab now, not a talent: keep up to 10 Rage when you change stances, and Improved Tactical Mastery adds up to 15 more. From Soda's Warrior video via a reader.",
+   "A passive in the Arms tab now, not a talent: keep up to 10 Rage when you change stances, and Improved Tactical Mastery adds up to 15 more.",
    "spell_nature_enchantarmor"
   ],
   [
@@ -5750,12 +5800,12 @@
   ],
   [
    "Slam",
-   "A new rank 1 at 20; Classic's four ranks follow at 30, 38, 46 and 54, one rank number higher. 15 sec cooldown now, down from 18 in Blizzard's 2 Nov notes (Classic had none).",
+   "A new rank 1 at 20; Classic's four ranks follow at 30, 38, 46 and 54, one rank number higher. It has a 15 sec cooldown now (Classic had none).",
    "ability_warrior_decisivestrike"
   ],
   [
    "Thunder Clap",
-   "Works in Battle or Defensive Stance. Rank 4 slows attacks 20% for 22 sec on up to 4 targets (Classic 10%). Xaryu's stream via a reader; the Classic number from the files.",
+   "Works in Battle or Defensive Stance. It slows the attacks of up to 4 targets by 20% (Classic 10%), for 10 sec at rank 1 up to 30 at rank 6.",
    "spell_nature_thunderclap"
   ],
   [
@@ -5765,12 +5815,12 @@
   ],
   [
    "Shield Wall",
-   "Changed: 15 min cooldown, 60% less damage for 12 sec (Classic 30 min, 75% for 10 sec). No shared cooldown with Retaliation and Recklessness any more: each has its own timer, and Blizzard's Class Highlights video (1:14) says so. Two readers flagged it first.",
+   "Changed: 15 min cooldown, 60% less damage for 12 sec (Classic 30 min, 75% for 10 sec). No shared cooldown with Retaliation and Recklessness any more: each has its own timer.",
    "ability_warrior_shieldwall"
   ],
   [
    "Shield Block",
-   "Changed: 2 charges and 7 sec (Classic 1 block for 5 sec). Still 10 Rage, 5 sec cooldown, Defensive Stance. From a Tyler1 spellbook screenshot a reader sent in.",
+   "Changed: 2 charges and 7 sec (Classic 1 block for 5 sec). Still 10 Rage, 5 sec cooldown, Defensive Stance.",
    "ability_defend"
   ]
  ],

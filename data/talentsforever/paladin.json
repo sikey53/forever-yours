@@ -1,6 +1,6 @@
 {
  "_readme": "talentsforever.com data export for the Paladin. Fan-made WoW Forever talent calculator; talents, racials, Legacy perks and the class spellbooks come from the WoW Forever client's own data files (the site began as frame-by-frame reads of the BlizzCon 2026 demo), so numbers can lag live tuning. A class can carry the server's hotfixes over the build it was read from, where the client's files do not have them: that class's talents.source line says so and names the days, and a spell rank a hotfix changed names it in its src. talents: per class, trees with talents (row/col are 1-based grid positions, max is the rank cap, desc lists the tooltip text of each rank, rank 1 first, as the client's files give it at level 60, or in the game's own words where a rank was read in game; confirmed lists the ranks whose text is real and not an estimate, which is every rank for trees from the beta client; classic compares the talent with Classic Era: status same, moved, changed or new, Classic's tree, row, col, rank count and rank 1 text, and renamed, note or replaces where they apply). spellbooks: per class, every trainer spell to level 60 with every rank (levels = the level each rank is learned at; checked = that class's city trainer was read in game, the rest are from the files only; the General tab is kept by hand from the demo and in-game reads). spell_desc: tooltip text keyed class|spell|rank, s=beta means the beta client's text at level 60 with no gear, s=demo means read off the BlizzCon demo footage, or read in game where src begins Read in game, s=classic means Wowhead Classic fallback, nt=1, 2, 3 or 4 means the class trainer does not sell that rank (1 portal trainer, 2 tome, quest or drop, 3 comes with the talent: taking the talent puts it in the book, 4 not sold by the class trainer, checked in game, and where it is learned is not known yet), ns=quest means a class quest teaches it (Wowhead Forever and Blizzard's notes), not a trainer read. racials and legacy: racial abilities and the Legacy perk trees. License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). You may copy, adapt and republish this data, including commercially, as long as you credit talentsforever.com with a link. Game names, icons and tooltip text belong to Blizzard Entertainment.",
- "generated": "2026-12-21",
+ "generated": "2026-12-25",
  "class": "Paladin",
  "talents": {
   "icon": "class_paladin",
@@ -865,7 +865,7 @@
        "max": 1,
        "text": "Increases chance to block by 30% for 10 sec, and deals 65 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
        "moved": true,
-       "note": "no longer requires Blessing of Sanctuary"
+       "note": "no longer requires Blessing of Sanctuary, Classic's rank 1 was a level 40 spell and dealt 65 a block; Forever's rank 2, at level 40, deals 90"
       }
      },
      {
@@ -1065,7 +1065,7 @@
       ],
       "src": "beta",
       "classic": {
-       "status": "changed",
+       "status": "same",
        "tree": "Retribution",
        "row": 2,
        "col": 1,
@@ -1197,12 +1197,13 @@
       "src": "beta",
       "cost": "65 Mana | Instant",
       "classic": {
-       "status": "same",
+       "status": "changed",
        "tree": "Retribution",
        "row": 3,
        "col": 3,
        "max": 1,
-       "text": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage. Only one Seal can be active on the Paladin at any one time. Lasts 30 sec. Unleashing this Seal's energy will judge an enemy, instantly causing 68 to 73 Holy damage, 137 to 145 if the target is stunned or incapacitated."
+       "text": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage. Only one Seal can be active on the Paladin at any one time. Lasts 30 sec. Unleashing this Seal's energy will judge an enemy, instantly causing 68 to 73 Holy damage, 137 to 145 if the target is stunned or incapacitated.",
+       "note": "now stays on you after you judge, where Classic's Judgement used it up"
       }
      },
      {
@@ -2467,7 +2468,7 @@
    "r": "",
    "lv": "",
    "id": 1293712,
-   "fx": "Plate Mail joins the list at level 40, per the beta client's files."
+   "fx": "Plate Mail joins the list at level 40."
   },
   "Paladin|Block|Passive": {
    "l": [
@@ -2656,7 +2657,9 @@
    "sc": "Holy",
    "cs": "changed",
    "ck": "r",
-   "cd": "Places a Blessing on the friendly target, restoring 33 mana every 5 seconds for 5 min. Players may only have one Blessing on them per Paladin at any one time."
+   "cd": "Places a Blessing on the friendly target, restoring 33 mana every 5 seconds for 5 min. Players may only have one Blessing on them per Paladin at any one time.",
+   "nt": 2,
+   "ns": "book"
   },
   "Paladin|Cleanse|": {
    "l": [
@@ -3412,7 +3415,9 @@
    "sc": "Holy",
    "cs": "changed",
    "ck": "n",
-   "cd": "Heals a friendly target for 1,590 to 1,770."
+   "cd": "Heals a friendly target for 1,590 to 1,770.",
+   "nt": 2,
+   "ns": "book"
   },
   "Paladin|Holy Shock|Rank 1": {
    "l": [
@@ -3817,7 +3822,9 @@
    "lv": "Learned at level 12",
    "id": 7328,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Paladin|Redemption|Rank 2": {
    "l": [
@@ -4298,7 +4305,9 @@
    "id": 5502,
    "sc": "Holy",
    "cs": "note",
-   "cn": "Classic's trainer taught it at level 20. In Forever it has no level: a Human or Dwarf Paladin can train it at any level, and an Undead Paladin knows it from the start."
+   "cn": "A Human or Dwarf Paladin learns it from the quest The Tome of Valor, from level 20. An Undead Paladin knows it from the start.",
+   "nt": 2,
+   "ns": "quest"
   },
   "Paladin|Turn Undead|Rank 1": {
    "l": [
@@ -4420,9 +4429,8 @@
    "lv": "Learned at level 10",
    "id": 1022,
    "sc": "Holy",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "A targeted party member is protected from all physical attacks for 6 sec, but during that time they cannot attack or use physical abilities. Players may only have one Blessing on them per Paladin at any one time. Once protected, the target cannot be made invulnerable by Divine Shield, Divine Protection or Blessing of Protection again for 1 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Paladin|Blessing of Protection|Rank 2": {
    "l": [
@@ -4442,9 +4450,8 @@
    "lv": "Learned at level 24",
    "id": 5599,
    "sc": "Holy",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "A targeted party member is protected from all physical attacks for 8 sec, but during that time they cannot attack or use physical abilities. Players may only have one Blessing on them per Paladin at any one time. Once protected, the target cannot be made invulnerable by Divine Shield, Divine Protection or Blessing of Protection again for 1 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Paladin|Blessing of Protection|Rank 3": {
    "l": [
@@ -4464,9 +4471,8 @@
    "lv": "Learned at level 38",
    "id": 10278,
    "sc": "Holy",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "A targeted party member is protected from all physical attacks for 10 sec, but during that time they cannot attack or use physical abilities. Players may only have one Blessing on them per Paladin at any one time. Once protected, the target cannot be made invulnerable by Divine Shield, Divine Protection or Blessing of Protection again for 1 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Paladin|Blessing of Sacrifice|Rank 1": {
    "l": [
@@ -4678,9 +4684,8 @@
    "lv": "Learned at level 6",
    "id": 498,
    "sc": "Holy",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "You are protected from all physical attacks and spells for 6 sec, but during that time you cannot attack or use physical abilities yourself. Once protected, the target cannot be made invulnerable by Divine Shield, Divine Protection or Blessing of Protection again for 1 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Paladin|Divine Protection|Rank 2": {
    "l": [
@@ -4700,9 +4705,8 @@
    "lv": "Learned at level 18",
    "id": 5573,
    "sc": "Holy",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "You are protected from all physical attacks and spells for 8 sec, but during that time you cannot attack or use physical abilities yourself. Once protected, the target cannot be made invulnerable by Divine Shield, Divine Protection or Blessing of Protection again for 1 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Paladin|Divine Shield|Rank 1": {
    "l": [
@@ -5093,8 +5097,8 @@
    "lv": "Learned at level 60",
    "id": 1239570,
    "sc": "Holy",
-   "cs": "note",
-   "cn": "A talent in Classic and in Forever. The first rank comes with the talent point, the trainer sells the rest."
+   "cs": "new",
+   "cn": "New in Forever. A new top rank: 181 Holy damage a block, where Classic's top rank had 130."
   },
   "Paladin|Righteous Fury|": {
    "l": [
@@ -5192,7 +5196,7 @@
      ""
     ]
    ],
-   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 16 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 67 to 73 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 16 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 71 to 77 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
    "s": "beta",
    "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
@@ -5213,7 +5217,7 @@
      ""
     ]
    ],
-   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 21 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 75 to 83 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 21 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 91 to 99 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
    "s": "beta",
    "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
@@ -5234,7 +5238,7 @@
      ""
     ]
    ],
-   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 26 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 97 to 105 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 26 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 115 to 123 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
    "s": "beta",
    "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
@@ -5255,7 +5259,7 @@
      ""
     ]
    ],
-   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 29 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 120 to 130 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 29 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 126 to 136 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
    "s": "beta",
    "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
@@ -5533,7 +5537,9 @@
    "sc": "Holy",
    "cs": "changed",
    "ck": "r",
-   "cd": "Places a Blessing on the friendly target, increasing melee attack power by 185 for 5 min. Players may only have one Blessing on them per Paladin at any one time."
+   "cd": "Places a Blessing on the friendly target, increasing melee attack power by 185 for 5 min. Players may only have one Blessing on them per Paladin at any one time.",
+   "nt": 2,
+   "ns": "book"
   },
   "Paladin|Greater Blessing of Might|Rank 1": {
    "l": [
@@ -5804,7 +5810,9 @@
    "lv": "Learned at level 16",
    "id": 7294,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your spell power now, by 6% of it. In Classic it did not."
   },
   "Paladin|Retribution Aura|Rank 2": {
    "l": [
@@ -5820,7 +5828,9 @@
    "lv": "Learned at level 26",
    "id": 10298,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your spell power now, by 6% of it. In Classic it did not."
   },
   "Paladin|Retribution Aura|Rank 3": {
    "l": [
@@ -5836,7 +5846,9 @@
    "lv": "Learned at level 36",
    "id": 10299,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your spell power now, by 6% of it. In Classic it did not."
   },
   "Paladin|Retribution Aura|Rank 4": {
    "l": [
@@ -5852,7 +5864,9 @@
    "lv": "Learned at level 46",
    "id": 10300,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your spell power now, by 6% of it. In Classic it did not."
   },
   "Paladin|Retribution Aura|Rank 5": {
    "l": [
@@ -5868,7 +5882,9 @@
    "lv": "Learned at level 56",
    "id": 10301,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your spell power now, by 6% of it. In Classic it did not."
   },
   "Paladin|Seal of Command|Rank 1": {
    "l": [
@@ -5890,7 +5906,9 @@
    "co": "42.9% of spell power (direct)",
    "sc": "Holy",
    "nt": 3,
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "It stays on you after you judge now. In Classic Judgement used it up."
   },
   "Paladin|Seal of Command|Rank 2": {
    "l": [
@@ -5911,7 +5929,9 @@
    "id": 20915,
    "co": "42.9% of spell power (direct)",
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "It stays on you after you judge now. In Classic Judgement used it up."
   },
   "Paladin|Seal of Command|Rank 3": {
    "l": [
@@ -5932,7 +5952,9 @@
    "id": 20918,
    "co": "42.9% of spell power (direct)",
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "It stays on you after you judge now. In Classic Judgement used it up."
   },
   "Paladin|Seal of Command|Rank 4": {
    "l": [
@@ -5953,7 +5975,9 @@
    "id": 20919,
    "co": "42.9% of spell power (direct)",
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "It stays on you after you judge now. In Classic Judgement used it up."
   },
   "Paladin|Seal of Command|Rank 5": {
    "l": [
@@ -5974,7 +5998,9 @@
    "id": 20920,
    "co": "42.9% of spell power (direct)",
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "It stays on you after you judge now. In Classic Judgement used it up."
   },
   "Paladin|Seal of the Crusader|Rank 1": {
    "l": [
@@ -6216,7 +6242,7 @@
      [
       "Artisan's Precision",
       "Increases hit chance with spells and attacks by 1%.",
-      "ability_marksmanship"
+      "inv_hammer_09"
      ],
      [
       "Big Game Hunter",
@@ -6231,12 +6257,12 @@
  "class_abilities": [
   [
    "Judgement",
-   "Changed: it no longer eats your seal. 10 yd range, 10 sec cooldown. Judging Seal of Fury taunts for 3 sec since the launch realms' hotfix of 30 Oct.",
+   "Changed: it no longer eats your seal. 10 yd range, 10 sec cooldown. Judging Seal of Fury taunts for 3 sec.",
    "spell_holy_righteousfury"
   ],
   [
    "Seal of Fury",
-   "The tank seal: every hit adds Holy damage, and with a shield up an absorb worth half of it. Level 10, ranks to 58.",
+   "The tank seal: every hit adds Holy damage, and with a shield up an absorb worth the same. Level 10, ranks to 58.",
    "spell_holy_retributionaura"
   ],
   [

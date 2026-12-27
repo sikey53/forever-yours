@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-27",
+ "changes": [
+  {
+   "class": "mage",
+   "kind": "spell",
+   "name": "Cone of Cold",
+   "what": "changed",
+   "field": "levels",
+   "old": [
+    26,
+    34,
+    42,
+    50
+   ],
+   "new": [
+    26,
+    34,
+    42,
+    50,
+    58
+   ]
+  },
+  {
+   "class": "mage",
+   "kind": "spell",
+   "name": "Scorch",
+   "what": "changed",
+   "field": "d",
+   "old": "Scorch the enemy for 38 to 46 Fire damage.",
+   "new": "Scorch the enemy for 43 to 51 Fire damage."
+  },
+  {
+   "class": "mage",
+   "kind": "spell",
+   "name": "Arcane Blast",
+   "what": "changed",
+   "field": "d",
+   "old": "Blasts the target with energy, dealing 34 to 38 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+   "new": "Blasts the target with energy, dealing 37 to 43 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application."
+  },
+  {
+   "class": "mage",
+   "kind": "spell",
+   "name": "Fireball",
+   "what": "changed",
+   "field": "d",
+   "old": "Hurls a fiery ball that causes 14 to 22 Fire damage and an additional 2 Fire damage over 4 sec.",
+   "new": "Hurls a fiery ball that causes 16 to 24 Fire damage and an additional 2 Fire damage over 4 sec."
+  },
+  {
+   "class": "mage",
+   "kind": "spell",
+   "name": "Pyroblast",
+   "what": "changed",
+   "field": "d",
+   "old": "Hurls an immense fiery boulder that causes 101 to 131 Fire damage and an additional 44 Fire damage over 12 sec.",
+   "new": "Hurls an immense fiery boulder that causes 111 to 145 Fire damage and an additional 44 Fire damage over 12 sec."
+  },
+  {
+   "class": "mage",
+   "kind": "spell",
+   "name": "Fire Blast",
+   "what": "changed",
+   "field": "d",
+   "old": "Blasts the enemy for 27 to 35 Fire damage.",
+   "new": "Blasts the enemy for 30 to 38 Fire damage."
+  },
+  {
+   "class": "mage",
+   "kind": "spell",
+   "name": "Arcane Wrath",
+   "what": "changed",
+   "field": "d",
+   "old": "Launches a projectile of pure Arcane energy at the enemy target, causing 122 to 146 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
+   "new": "Launches a projectile of pure Arcane energy at the enemy target, causing 146 to 174 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana."
+  },
+  {
+   "class": "mage",
+   "kind": "spell",
+   "name": "Arcane Missiles",
+   "what": "changed",
+   "field": "d",
+   "old": "Launches Arcane Missiles at the enemy, causing 24 Arcane damage each second for 3 sec.",
+   "new": "Launches Arcane Missiles at the enemy, causing 27 Arcane damage each second for 3 sec."
+  },
+  {
+   "class": "mage",
+   "kind": "talent",
+   "name": "Arcane Blast",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Blasts the target with energy, dealing 34 to 38 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application."
+   ],
+   "new": [
+    "Blasts the target with energy, dealing 37 to 43 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application."
+   ]
+  },
+  {
+   "class": "mage",
+   "kind": "talent",
+   "name": "Pyroblast",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Hurls an immense fiery boulder that causes 101 to 131 Fire damage and an additional 44 Fire damage over 12 sec."
+   ],
+   "new": [
+    "Hurls an immense fiery boulder that causes 111 to 145 Fire damage and an additional 44 Fire damage over 12 sec."
+   ]
+  },
+  {
+   "class": "mage",
+   "kind": "talent",
+   "name": "Arcane Wrath",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Launches a projectile of pure Arcane energy at the enemy target, causing 122 to 146 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana."
+   ],
+   "new": [
+    "Launches a projectile of pure Arcane energy at the enemy target, causing 146 to 174 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana."
+   ]
+  },
+  {
+   "class": "rogue",
+   "kind": "spell",
+   "name": "Death Mark",
+   "what": "changed",
+   "field": "d",
+   "old": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 165 damage cap\n 2 points: 24% stored, 267 damage cap\n 3 points: 36% stored, 369 damage cap\n 4 points: 48% stored, 471 damage cap\n 5 points: 60% stored, 573 damage cap",
+   "new": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 248 damage cap\n 2 points: 24% stored, 401 damage cap\n 3 points: 36% stored, 554 damage cap\n 4 points: 48% stored, 707 damage cap\n 5 points: 60% stored, 860 damage cap"
+  },
+  {
+   "class": "rogue",
+   "kind": "spell",
+   "name": "Deadly Poison",
+   "what": "changed",
+   "field": "d",
+   "old": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 24 Nature damage over 12 sec. Stacks up to 5 times on a single target. 90 charges.",
+   "new": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 32 Nature damage over 12 sec. Stacks up to 5 times on a single target. 90 charges."
+  },
+  {
+   "class": "rogue",
+   "kind": "spell",
+   "name": "Instant Poison",
+   "what": "changed",
+   "field": "d",
+   "old": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 13 to 17 Nature damage. 60 charges.",
+   "new": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 16 to 20 Nature damage. 60 charges."
+  },
+  {
+   "class": "rogue",
+   "kind": "talent",
+   "name": "Death Mark",
+   "what": "changed",
+   "field": "ranks",
+   "old": [
+    "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 165 damage cap\n 2 points: 24% stored, 267 damage cap\n 3 points: 36% stored, 369 damage cap\n 4 points: 48% stored, 471 damage cap\n 5 points: 60% stored, 573 damage cap"
+   ],
+   "new": [
+    "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 248 damage cap\n 2 points: 24% stored, 401 damage cap\n 3 points: 36% stored, 554 damage cap\n 4 points: 48% stored, 707 damage cap\n 5 points: 60% stored, 860 damage cap"
+   ]
+  }
+ ]
+}

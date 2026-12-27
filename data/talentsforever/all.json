@@ -2,7 +2,7 @@
  "_readme": "talentsforever.com data export. Fan-made WoW Forever talent calculator; talents, racials, Legacy perks and the class spellbooks come from the WoW Forever client's own data files (the site began as frame-by-frame reads of the BlizzCon 2026 demo), so numbers can lag live tuning. A class can carry the server's hotfixes over the build it was read from, where the client's files do not have them: that class's talents.source line says so and names the days, and a spell rank a hotfix changed names it in its src. talents: per class, trees with talents (row/col are 1-based grid positions, max is the rank cap, desc lists the tooltip text of each rank, rank 1 first, as the client's files give it at level 60, or in the game's own words where a rank was read in game; confirmed lists the ranks whose text is real and not an estimate, which is every rank for trees from the beta client; classic compares the talent with Classic Era: status same, moved, changed or new, Classic's tree, row, col, rank count and rank 1 text, and renamed, note or replaces where they apply). spellbooks: per class, every trainer spell to level 60 with every rank (levels = the level each rank is learned at; checked = that class's city trainer was read in game, the rest are from the files only; the General tab is kept by hand from the demo and in-game reads). spell_desc: tooltip text keyed class|spell|rank, s=beta means the beta client's text at level 60 with no gear, s=demo means read off the BlizzCon demo footage, or read in game where src begins Read in game, s=classic means Wowhead Classic fallback, nt=1, 2, 3 or 4 means the class trainer does not sell that rank (1 portal trainer, 2 tome, quest or drop, 3 comes with the talent: taking the talent puts it in the book, 4 not sold by the class trainer, checked in game, and where it is learned is not known yet), ns=quest means a class quest teaches it (Wowhead Forever and Blizzard's notes), not a trainer read. racials and legacy: racial abilities and the Legacy perk trees. changelog: what changed on the site, newest first. License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). You may copy, adapt and republish this data, including commercially, as long as you credit talentsforever.com with a link. Game names, icons and tooltip text belong to Blizzard Entertainment.",
  "license": "CC-BY-4.0",
  "attribution": "Data from talentsforever.com (https://talentsforever.com)",
- "generated": "2026-12-21",
+ "generated": "2026-12-25",
  "talents": {
   "Warrior": {
    "icon": "class_warrior",
@@ -32,7 +32,7 @@
        ],
        "src": "beta",
        "classic": {
-        "status": "changed",
+        "status": "same",
         "tree": "Arms",
         "row": 1,
         "col": 1,
@@ -118,7 +118,7 @@
        ],
        "src": "beta",
        "classic": {
-        "status": "changed",
+        "status": "same",
         "tree": "Arms",
         "row": 2,
         "col": 1,
@@ -200,7 +200,7 @@
        "src": "beta",
        "req": "Improved Tactical Mastery",
        "classic": {
-        "status": "changed",
+        "status": "same",
         "tree": "Arms",
         "row": 3,
         "col": 2,
@@ -234,7 +234,8 @@
         "row": 3,
         "col": 3,
         "max": 3,
-        "text": "Your critical strikes cause the opponent to bleed, dealing 20% of your melee weapon's average damage over 12 sec."
+        "text": "Your critical strikes cause the opponent to bleed, dealing 20% of your melee weapon's average damage over 12 sec.",
+        "note": "now adds the damage left in the old Bleed when you crit again"
        }
       },
       {
@@ -306,7 +307,7 @@
        "src": "beta",
        "req": "Deep Wounds",
        "classic": {
-        "status": "changed",
+        "status": "same",
         "tree": "Arms",
         "row": 4,
         "col": 3,
@@ -567,7 +568,7 @@
        ],
        "src": "beta",
        "classic": {
-        "status": "changed",
+        "status": "same",
         "tree": "Fury",
         "row": 1,
         "col": 3,
@@ -674,7 +675,7 @@
        "src": "beta",
        "cost": "10 Rage | Instant",
        "classic": {
-        "status": "changed",
+        "status": "same",
         "tree": "Fury",
         "row": 3,
         "col": 2,
@@ -1341,7 +1342,7 @@
        ],
        "src": "beta",
        "classic": {
-        "status": "changed",
+        "status": "same",
         "tree": "Protection",
         "row": 4,
         "col": 1,
@@ -1443,7 +1444,8 @@
         "row": 5,
         "col": 2,
         "max": 1,
-        "text": "Stuns the opponent for 5 sec."
+        "text": "Stuns the opponent for 5 sec.",
+        "note": "now costs 10 Rage where Classic's cost 15"
        }
       },
       {
@@ -2418,7 +2420,7 @@
         "max": 1,
         "text": "Increases chance to block by 30% for 10 sec, and deals 65 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
         "moved": true,
-        "note": "no longer requires Blessing of Sanctuary"
+        "note": "no longer requires Blessing of Sanctuary, Classic's rank 1 was a level 40 spell and dealt 65 a block; Forever's rank 2, at level 40, deals 90"
        }
       },
       {
@@ -2618,7 +2620,7 @@
        ],
        "src": "beta",
        "classic": {
-        "status": "changed",
+        "status": "same",
         "tree": "Retribution",
         "row": 2,
         "col": 1,
@@ -2750,12 +2752,13 @@
        "src": "beta",
        "cost": "65 Mana | Instant",
        "classic": {
-        "status": "same",
+        "status": "changed",
         "tree": "Retribution",
         "row": 3,
         "col": 3,
         "max": 1,
-        "text": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage. Only one Seal can be active on the Paladin at any one time. Lasts 30 sec. Unleashing this Seal's energy will judge an enemy, instantly causing 68 to 73 Holy damage, 137 to 145 if the target is stunned or incapacitated."
+        "text": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage. Only one Seal can be active on the Paladin at any one time. Lasts 30 sec. Unleashing this Seal's energy will judge an enemy, instantly causing 68 to 73 Holy damage, 137 to 145 if the target is stunned or incapacitated.",
+        "note": "now stays on you after you judge, where Classic's Judgement used it up"
        }
       },
       {
@@ -3091,7 +3094,8 @@
         "row": 1,
         "col": 3,
         "max": 5,
-        "text": "Increases the Health of your pets by 3%."
+        "text": "Increases the Health of your pets by 3%.",
+        "note": "takes in Classic's Thick Hide too, the pets' Armor"
        }
       },
       {
@@ -3775,7 +3779,7 @@
         "max": 1,
         "text": "Increases the attack power of party members within 45 yards by 50. Lasts 30 min.",
         "moved": true,
-        "note": "no longer requires Barrage"
+        "note": "no longer requires Barrage, Classic's rank 1 was a level 40 spell, which is Forever's rank 3 (45 Ranged Attack Power); ranks 1 and 2 are new and lower"
        }
       },
       {
@@ -4116,7 +4120,7 @@
        ],
        "src": "beta",
        "classic": {
-        "status": "changed",
+        "status": "moved",
         "tree": "Survival",
         "row": 3,
         "col": 2,
@@ -4252,9 +4256,14 @@
        ],
        "src": "beta",
        "classic": {
-        "status": "new",
+        "status": "changed",
+        "tree": "Survival",
+        "row": 4,
+        "col": 1,
+        "max": 2,
+        "text": "Decreases the chance enemies will resist trap effects by 5%.",
+        "renamed": "Trap Mastery",
         "replaces": [
-         "Trap Mastery",
          "Improved Feign Death"
         ]
        }
@@ -4310,7 +4319,8 @@
         "col": 3,
         "max": 1,
         "text": "A strike that becomes active after parrying an opponent's attack. This attack deals 40 damage and immobilizes the target for 5 sec. Counterattack cannot be blocked, dodged, or parried.",
-        "moved": true
+        "moved": true,
+        "note": "Classic's rank 1 was a level 30 spell, which is Forever's rank 2 (50% weapon damage plus 20); the rank 1 this talent teaches at level 25 is new and lower"
        }
       },
       {
@@ -4522,7 +4532,7 @@
        ],
        "src": "beta",
        "classic": {
-        "status": "changed",
+        "status": "moved",
         "tree": "Combat",
         "row": 1,
         "col": 1,
@@ -5099,7 +5109,13 @@
        ],
        "src": "beta",
        "classic": {
-        "status": "new"
+        "status": "changed",
+        "tree": "Combat",
+        "row": 2,
+        "col": 1,
+        "max": 3,
+        "text": "Increases the critical strike chance of your Backstab ability by 10%.",
+        "renamed": "Improved Backstab"
        }
       },
       {
@@ -5412,7 +5428,7 @@
        "src": "beta",
        "cost": "25 Energy | Instant | 2 min cooldown",
        "classic": {
-        "status": "changed",
+        "status": "same",
         "tree": "Combat",
         "row": 5,
         "col": 2,
@@ -5517,12 +5533,6 @@
      ],
      "removed": [
       {
-       "name": "Improved Backstab",
-       "max": 3,
-       "text": "Increases the critical strike chance of your Backstab ability by 10%.",
-       "row": 2
-      },
-      {
        "name": "Dagger Specialization",
        "max": 5,
        "text": "Increases your chance to get a critical strike with Daggers by 1%.",
@@ -5532,6 +5542,12 @@
        "name": "Mace Specialization",
        "max": 5,
        "text": "Increases your skill with Maces by 1, and gives you a 1% chance to stun your target for 3 sec with a mace.",
+       "row": 5
+      },
+      {
+       "name": "Sword Specialization",
+       "max": 5,
+       "text": "Gives you a 1% chance to get an extra attack on the same target after dealing damage with your Sword.",
        "row": 5
       },
       {
@@ -5745,7 +5761,14 @@
        "src": "beta",
        "hotfix": "2026-11-03",
        "classic": {
-        "status": "new"
+        "status": "changed",
+        "tree": "Subtlety",
+        "row": 4,
+        "col": 2,
+        "max": 3,
+        "text": "Gives you a 30% chance to return to stealth mode after using your Sap ability.",
+        "moved": true,
+        "renamed": "Improved Sap"
        }
       },
       {
@@ -5988,7 +6011,7 @@
         "row": 5,
         "col": 4,
         "max": 1,
-        "text": "An instant strike that damages the opponent and causes the target to hemorrhage, increasing any Physical damage dealt to the target by up to 3. Lasts 30 charges or 15 sec. Awards 1 combo point.",
+        "text": "An instant strike that damages the opponent and causes the target to hemorrhage, increasing any Physical damage dealt to the target by up to 7. Lasts 30 charges or 15 sec. Awards 1 combo point.",
         "moved": true
        }
       },
@@ -6028,14 +6051,14 @@
        "passive": false,
        "icon": "ability_creature_cursed_02",
        "desc": [
-        "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 165 damage cap\n 2 points: 24% stored, 267 damage cap\n 3 points: 36% stored, 369 damage cap\n 4 points: 48% stored, 471 damage cap\n 5 points: 60% stored, 573 damage cap"
+        "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 248 damage cap\n 2 points: 24% stored, 401 damage cap\n 3 points: 36% stored, 554 damage cap\n 4 points: 48% stored, 707 damage cap\n 5 points: 60% stored, 860 damage cap"
        ],
        "complete": true,
        "confirmed": [
         1
        ],
        "src": "beta",
-       "hotfix": "2026-11-03",
+       "hotfix": "2026-12-04",
        "req": "Preparation",
        "cost": "25 Energy | 1 to 5 Combo Points | 20 yd range | Instant | 10 sec cooldown",
        "classic": {
@@ -6049,12 +6072,6 @@
        "max": 2,
        "text": "Reduces the chance you are critically hit by melee and ranged attacks by 1% and increases the threat reduction of your Feint ability by 10%.",
        "row": 2
-      },
-      {
-       "name": "Improved Sap",
-       "max": 3,
-       "text": "Gives you a 30% chance to return to stealth mode after using your Sap ability.",
-       "row": 4
       },
       {
        "name": "Deadliness",
@@ -6313,7 +6330,7 @@
        "src": "beta",
        "cost": "Instant | 3 min cooldown",
        "classic": {
-        "status": "changed",
+        "status": "same",
         "tree": "Discipline",
         "row": 3,
         "col": 2,
@@ -6669,12 +6686,13 @@
        ],
        "src": "beta",
        "classic": {
-        "status": "same",
+        "status": "changed",
         "tree": "Holy",
         "row": 1,
         "col": 3,
         "max": 5,
-        "text": "Increases the critical effect chance of your Holy spells by 1%."
+        "text": "Increases the critical effect chance of your Holy spells by 1%.",
+        "note": "now counts for Renew too, which can crit now"
        }
       },
       {
@@ -7515,7 +7533,7 @@
        ],
        "src": "beta",
        "classic": {
-        "status": "changed",
+        "status": "same",
         "tree": "Shadow",
         "row": 6,
         "col": 3,
@@ -8927,7 +8945,7 @@
         "max": 1,
         "text": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 170 mana every 3 seconds to group members within 20 yards.",
         "moved": true,
-        "note": "no longer requires Restorative Totems"
+        "note": "no longer requires Restorative Totems, Classic's rank 1 was a level 40 spell; Forever's rank 2, at level 38, restores 166 mana every 3 sec"
        }
       },
       {
@@ -9234,12 +9252,13 @@
        ],
        "src": "beta",
        "classic": {
-        "status": "same",
+        "status": "changed",
         "tree": "Arcane",
         "row": 2,
         "col": 3,
         "max": 5,
-        "text": "Gives you a 2% chance of entering a Clearcasting state after any damage spell hits a target. The Clearcasting state reduces the mana cost of your next damage spell by 100%."
+        "text": "Gives you a 2% chance of entering a Clearcasting state after any damage spell hits a target. The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
+        "note": "now works less often from low ranks of Blizzard, those learned more than 12 levels below yours"
        }
       },
       {
@@ -9322,13 +9341,14 @@
        "passive": false,
        "icon": "spell_arcane_blast",
        "desc": [
-        "Blasts the target with energy, dealing 34 to 38 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application."
+        "Blasts the target with energy, dealing 37 to 43 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application."
        ],
        "complete": true,
        "confirmed": [
         1
        ],
        "src": "beta",
+       "hotfix": "2026-12-22",
        "cost": "15% of base mana | 30 yd range | 1.5 sec cast",
        "classic": {
         "status": "new"
@@ -9426,13 +9446,14 @@
        "passive": false,
        "icon": "ability_mage_netherwindpresence",
        "desc": [
-        "Launches a projectile of pure Arcane energy at the enemy target, causing 122 to 146 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana."
+        "Launches a projectile of pure Arcane energy at the enemy target, causing 146 to 174 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana."
        ],
        "complete": true,
        "confirmed": [
         1
        ],
        "src": "beta",
+       "hotfix": "2026-12-22",
        "req": "Arcane Blast",
        "cost": "140 Mana | 30 yd range | 3.5 sec cast | 6 sec cooldown",
        "classic": {
@@ -9667,12 +9688,13 @@
        ],
        "src": "beta",
        "classic": {
-        "status": "same",
+        "status": "changed",
         "tree": "Fire",
         "row": 2,
         "col": 1,
         "max": 5,
-        "text": "Your critical strikes from Fire damage spells cause the target to burn for an additional 8% of your spell's damage over 4 sec."
+        "text": "Your critical strikes from Fire damage spells cause the target to burn for an additional 8% of your spell's damage over 4 sec.",
+        "note": "now burns once for each Mage, where all Mages shared one Ignite on a target in Classic"
        }
       },
       {
@@ -9795,13 +9817,14 @@
        "passive": false,
        "icon": "spell_fire_fireball02",
        "desc": [
-        "Hurls an immense fiery boulder that causes 101 to 131 Fire damage and an additional 44 Fire damage over 12 sec."
+        "Hurls an immense fiery boulder that causes 111 to 145 Fire damage and an additional 44 Fire damage over 12 sec."
        ],
        "complete": true,
        "confirmed": [
         1
        ],
        "src": "beta",
+       "hotfix": "2026-12-22",
        "cost": "125 Mana | 35 yd range | 6 sec cast",
        "classic": {
         "status": "changed",
@@ -9933,7 +9956,7 @@
        ],
        "src": "beta",
        "classic": {
-        "status": "changed",
+        "status": "same",
         "tree": "Fire",
         "row": 4,
         "col": 4,
@@ -10197,12 +10220,13 @@
        ],
        "src": "beta",
        "classic": {
-        "status": "same",
+        "status": "changed",
         "tree": "Frost",
         "row": 2,
         "col": 2,
         "max": 3,
-        "text": "Gives your Chill effects a 5% chance to freeze the target for 5 sec."
+        "text": "Gives your Chill effects a 5% chance to freeze the target for 5 sec.",
+        "note": "now works less often from low ranks of Blizzard, those learned more than 12 levels below yours"
        }
       },
       {
@@ -10466,7 +10490,7 @@
        "src": "beta",
        "cost": "Instant | 10 min cooldown",
        "classic": {
-        "status": "changed",
+        "status": "moved",
         "tree": "Frost",
         "row": 3,
         "col": 2,
@@ -10569,7 +10593,7 @@
      ]
     }
    ],
-   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. Some Mage numbers follow Blizzard's development notes of 2 Nov 2026, ahead of any game data. The Mage trees carry the server's hotfixes of 3 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Mage trees carry the server's hotfixes of 11 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Mage trees carry the server's hotfixes of 14 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files.",
+   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. Some Mage numbers follow Blizzard's development notes of 2 Nov 2026, ahead of any game data. The Mage trees carry the server's hotfixes of 3 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Mage trees carry the server's hotfixes of 11 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Mage trees carry the server's hotfixes of 14 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Mage trees carry the server's hotfixes of 22 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files.",
    "classic_total": 49
   },
   "Warlock": {
@@ -10716,7 +10740,13 @@
        ],
        "src": "beta",
        "classic": {
-        "status": "new"
+        "status": "changed",
+        "tree": "Affliction",
+        "row": 2,
+        "col": 2,
+        "max": 2,
+        "text": "Gives you a 50% chance to get a 100% increase to your Mana regeneration for 10 sec if the target is killed by you while you drain its soul. In addition your Mana may continue to regenerate while casting at 50% of normal.",
+        "renamed": "Improved Drain Soul"
        }
       },
       {
@@ -10814,7 +10844,7 @@
        "src": "beta",
        "cost": "Instant | 3 min cooldown",
        "classic": {
-        "status": "changed",
+        "status": "same",
         "tree": "Affliction",
         "row": 3,
         "col": 3,
@@ -11043,12 +11073,6 @@
        "name": "Improved Curse of Weakness",
        "max": 3,
        "text": "Increases the effect of your Curse of Weakness by 6%.",
-       "row": 2
-      },
-      {
-       "name": "Improved Drain Soul",
-       "max": 2,
-       "text": "Gives you a 50% chance to get a 100% increase to your Mana regeneration for 10 sec if the target is killed by you while you drain its soul. In addition your Mana may continue to regenerate while casting at 50% of normal.",
        "row": 2
       },
       {
@@ -11495,7 +11519,7 @@
        "req": "Demonic Sacrifice",
        "cost": "20% of base mana | 100 yd range | Instant",
        "classic": {
-        "status": "changed",
+        "status": "moved",
         "tree": "Demonology",
         "row": 7,
         "col": 2,
@@ -11941,7 +11965,7 @@
         "max": 1,
         "text": "Ignites a target that is already afflicted by Immolate, dealing 249 to 315 Fire damage and consuming the Immolate spell.",
         "moved": true,
-        "note": "no longer requires Improved Immolate"
+        "note": "no longer requires Improved Immolate, Classic's rank 1 was a level 40 spell, which is Forever's rank 3 (134 to 170 Fire damage); ranks 1 and 2 are new and lower"
        }
       },
       {
@@ -11963,7 +11987,7 @@
        "src": "beta",
        "req": "Intensity",
        "classic": {
-        "status": "changed",
+        "status": "same",
         "tree": "Destruction",
         "row": 5,
         "col": 1,
@@ -12889,7 +12913,7 @@
        ],
        "src": "beta",
        "classic": {
-        "status": "changed",
+        "status": "moved",
         "tree": "Feral Combat",
         "row": 4,
         "col": 2,
@@ -13120,6 +13144,12 @@
        "max": 5,
        "text": "Increases the Attack Power reduction of your Demoralizing Roar by 8% and the damage caused by your Ferocious Bite by 3%.",
        "row": 1
+      },
+      {
+       "name": "Primal Fury",
+       "max": 2,
+       "text": "Gives you a 50% chance to gain an additional 5 Rage anytime you get a critical strike while in Bear and Dire Bear Form.",
+       "row": 4
       },
       {
        "name": "Faerie Fire (Feral)",
@@ -20268,7 +20298,8 @@
     "Totemic Call": "ability_shaman_totemrelocation"
    },
    "gone": [
-    "Fire Nova Totem"
+    "Fire Nova Totem",
+    "Tranquil Air Totem"
    ]
   },
   "Mage": {
@@ -20941,6 +20972,10 @@
        "Rank 4"
       ],
       [
+       "Cone of Cold",
+       "Rank 5"
+      ],
+      [
        "Frost Armor",
        "Rank 1"
       ],
@@ -21241,7 +21276,8 @@
      26,
      34,
      42,
-     50
+     50,
+     58
     ],
     "Blast Wave": [
      30,
@@ -24207,7 +24243,7 @@
    "r": "",
    "lv": "",
    "id": 1293712,
-   "fx": "Plate Mail joins the list at level 40, per the beta client's files."
+   "fx": "Plate Mail joins the list at level 40."
   },
   "Warrior|Block|Passive": {
    "l": [
@@ -24444,7 +24480,9 @@
    "lv": "Learned at level 1",
    "id": 78,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Queueing it no longer raises your off-hand hit chance. In Classic it did."
   },
   "Warrior|Heroic Strike|Rank 2": {
    "l": [
@@ -24464,7 +24502,9 @@
    "lv": "Learned at level 8",
    "id": 284,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Queueing it no longer raises your off-hand hit chance. In Classic it did."
   },
   "Warrior|Heroic Strike|Rank 3": {
    "l": [
@@ -24484,7 +24524,9 @@
    "lv": "Learned at level 16",
    "id": 285,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Queueing it no longer raises your off-hand hit chance. In Classic it did."
   },
   "Warrior|Heroic Strike|Rank 4": {
    "l": [
@@ -24504,7 +24546,9 @@
    "lv": "Learned at level 24",
    "id": 1608,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Queueing it no longer raises your off-hand hit chance. In Classic it did."
   },
   "Warrior|Heroic Strike|Rank 5": {
    "l": [
@@ -24524,7 +24568,9 @@
    "lv": "Learned at level 32",
    "id": 11564,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Queueing it no longer raises your off-hand hit chance. In Classic it did."
   },
   "Warrior|Heroic Strike|Rank 6": {
    "l": [
@@ -24544,7 +24590,9 @@
    "lv": "Learned at level 40",
    "id": 11565,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Queueing it no longer raises your off-hand hit chance. In Classic it did."
   },
   "Warrior|Heroic Strike|Rank 7": {
    "l": [
@@ -24564,7 +24612,9 @@
    "lv": "Learned at level 48",
    "id": 11566,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Queueing it no longer raises your off-hand hit chance. In Classic it did."
   },
   "Warrior|Heroic Strike|Rank 8": {
    "l": [
@@ -24584,7 +24634,9 @@
    "lv": "Learned at level 56",
    "id": 11567,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Queueing it no longer raises your off-hand hit chance. In Classic it did."
   },
   "Warrior|Heroic Strike|Rank 9": {
    "l": [
@@ -24604,7 +24656,11 @@
    "lv": "Learned at level 60",
    "id": 25286,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Queueing it no longer raises your off-hand hit chance. In Classic it did.",
+   "nt": 2,
+   "ns": "book"
   },
   "Warrior|Mocking Blow|Rank 1": {
    "l": [
@@ -24933,7 +24989,9 @@
    "lv": "Learned at level 4",
    "id": 772,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your Attack Power now, and the bleed can crit. In Classic it did neither."
   },
   "Warrior|Rend|Rank 2": {
    "l": [
@@ -24957,7 +25015,9 @@
    "lv": "Learned at level 10",
    "id": 6546,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your Attack Power now, and the bleed can crit. In Classic it did neither."
   },
   "Warrior|Rend|Rank 3": {
    "l": [
@@ -24981,7 +25041,9 @@
    "lv": "Learned at level 20",
    "id": 6547,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your Attack Power now, and the bleed can crit. In Classic it did neither."
   },
   "Warrior|Rend|Rank 4": {
    "l": [
@@ -25005,7 +25067,9 @@
    "lv": "Learned at level 30",
    "id": 6548,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your Attack Power now, and the bleed can crit. In Classic it did neither."
   },
   "Warrior|Rend|Rank 5": {
    "l": [
@@ -25029,7 +25093,9 @@
    "lv": "Learned at level 40",
    "id": 11572,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your Attack Power now, and the bleed can crit. In Classic it did neither."
   },
   "Warrior|Rend|Rank 6": {
    "l": [
@@ -25053,7 +25119,9 @@
    "lv": "Learned at level 50",
    "id": 11573,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your Attack Power now, and the bleed can crit. In Classic it did neither."
   },
   "Warrior|Rend|Rank 7": {
    "l": [
@@ -25077,7 +25145,9 @@
    "lv": "Learned at level 60",
    "id": 11574,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your Attack Power now, and the bleed can crit. In Classic it did neither."
   },
   "Warrior|Retaliation|": {
    "l": [
@@ -25589,7 +25659,9 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "r",
-   "cd": "The warrior shouts, increasing the melee attack power of all party members within 20 yards by 232. Lasts 2 min."
+   "cd": "The warrior shouts, increasing the melee attack power of all party members within 20 yards by 232. Lasts 2 min.",
+   "nt": 2,
+   "ns": "book"
   },
   "Warrior|Berserker Rage|": {
    "l": [
@@ -25632,9 +25704,10 @@
    "lv": "Learned at level 30",
    "id": 2458,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "An aggressive stance. Critical hit chance is increased by 3% and all damage taken is increased by 10%."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's.",
+   "nt": 2,
+   "ns": "quest"
   },
   "Warrior|Bloodthirst|Rank 1": {
    "l": [
@@ -25743,9 +25816,8 @@
    "lv": "Learned at level 26",
    "id": 1161,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Forces all nearby enemies to focus attacks on you for 6 sec."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warrior|Cleave|Rank 1": {
    "l": [
@@ -25765,9 +25837,8 @@
    "lv": "Learned at level 20",
    "id": 845,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "A sweeping attack that does your weapon damage plus 5 to the target and his nearest ally."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warrior|Cleave|Rank 2": {
    "l": [
@@ -25787,9 +25858,8 @@
    "lv": "Learned at level 30",
    "id": 7369,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "A sweeping attack that does your weapon damage plus 10 to the target and his nearest ally."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warrior|Cleave|Rank 3": {
    "l": [
@@ -25809,9 +25879,8 @@
    "lv": "Learned at level 40",
    "id": 11608,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "A sweeping attack that does your weapon damage plus 18 to the target and his nearest ally."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warrior|Cleave|Rank 4": {
    "l": [
@@ -25831,9 +25900,8 @@
    "lv": "Learned at level 50",
    "id": 11609,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "A sweeping attack that does your weapon damage plus 32 to the target and his nearest ally."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warrior|Cleave|Rank 5": {
    "l": [
@@ -25853,9 +25921,8 @@
    "lv": "Learned at level 60",
    "id": 20569,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "A sweeping attack that does your weapon damage plus 50 to the target and his nearest ally."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warrior|Death Wish|": {
    "l": [
@@ -26132,7 +26199,9 @@
    "lv": "Learned at level 30",
    "id": 20252,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Warrior|Intercept|Rank 2": {
    "l": [
@@ -26200,9 +26269,8 @@
    "lv": "Learned at level 22",
    "id": 5246,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "The warrior shouts, causing the targeted enemy to cower in fear. Up to 5 total nearby enemies will flee in fear. Lasts 8 sec."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warrior|Piercing Howl|": {
    "l": [
@@ -26223,9 +26291,8 @@
    "id": 12323,
    "sc": "Physical",
    "nt": 3,
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Causes all enemies near the warrior to be dazed, reducing movement speed by 50% for 6 sec."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warrior|Pummel|Rank 1": {
    "l": [
@@ -26499,9 +26566,8 @@
    "lv": "Learned at level 10",
    "id": 2687,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Generates 10 rage at the cost of health, and then generates an additional 10 rage over 10 sec. The warrior is considered in combat for the duration."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warrior|Concussion Blow|": {
    "l": [
@@ -26552,7 +26618,9 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "r",
-   "cd": "A defensive combat stance. Decreases damage taken by 10% and damage caused by 10%. Increases threat generated."
+   "cd": "A defensive combat stance. Decreases damage taken by 10% and damage caused by 10%. Increases threat generated.",
+   "nt": 2,
+   "ns": "quest"
   },
   "Warrior|Disarm|": {
    "l": [
@@ -26757,7 +26825,9 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "r",
-   "cd": "Instantly counterattack an enemy for 81 to 99 damage and a high amount of threat. Revenge must follow a block, dodge or parry."
+   "cd": "Instantly counterattack an enemy for 81 to 99 damage and a high amount of threat. Revenge must follow a block, dodge or parry.",
+   "nt": 2,
+   "ns": "book"
   },
   "Warrior|Shield Bash|Rank 1": {
    "l": [
@@ -27032,7 +27102,11 @@
    "lv": "Learned at level 10",
    "id": 7386,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its threat grows with your Attack Power now. In Classic it did not.",
+   "nt": 2,
+   "ns": "quest"
   },
   "Warrior|Sunder Armor|Rank 2": {
    "l": [
@@ -27052,7 +27126,9 @@
    "lv": "Learned at level 22",
    "id": 7405,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its threat grows with your Attack Power now. In Classic it did not."
   },
   "Warrior|Sunder Armor|Rank 3": {
    "l": [
@@ -27072,7 +27148,9 @@
    "lv": "Learned at level 34",
    "id": 8380,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its threat grows with your Attack Power now. In Classic it did not."
   },
   "Warrior|Sunder Armor|Rank 4": {
    "l": [
@@ -27092,7 +27170,9 @@
    "lv": "Learned at level 46",
    "id": 11596,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its threat grows with your Attack Power now. In Classic it did not."
   },
   "Warrior|Sunder Armor|Rank 5": {
    "l": [
@@ -27112,7 +27192,9 @@
    "lv": "Learned at level 58",
    "id": 11597,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its threat grows with your Attack Power now. In Classic it did not."
   },
   "Warrior|Taunt|": {
    "l": [
@@ -27151,7 +27233,9 @@
      "Requires Defensive Stance",
      ""
     ]
-   ]
+   ],
+   "nt": 2,
+   "ns": "quest"
   },
   "Paladin|Attack|": {
    "l": [],
@@ -27175,7 +27259,7 @@
    "r": "",
    "lv": "",
    "id": 1293712,
-   "fx": "Plate Mail joins the list at level 40, per the beta client's files."
+   "fx": "Plate Mail joins the list at level 40."
   },
   "Paladin|Block|Passive": {
    "l": [
@@ -27364,7 +27448,9 @@
    "sc": "Holy",
    "cs": "changed",
    "ck": "r",
-   "cd": "Places a Blessing on the friendly target, restoring 33 mana every 5 seconds for 5 min. Players may only have one Blessing on them per Paladin at any one time."
+   "cd": "Places a Blessing on the friendly target, restoring 33 mana every 5 seconds for 5 min. Players may only have one Blessing on them per Paladin at any one time.",
+   "nt": 2,
+   "ns": "book"
   },
   "Paladin|Cleanse|": {
    "l": [
@@ -28120,7 +28206,9 @@
    "sc": "Holy",
    "cs": "changed",
    "ck": "n",
-   "cd": "Heals a friendly target for 1,590 to 1,770."
+   "cd": "Heals a friendly target for 1,590 to 1,770.",
+   "nt": 2,
+   "ns": "book"
   },
   "Paladin|Holy Shock|Rank 1": {
    "l": [
@@ -28525,7 +28613,9 @@
    "lv": "Learned at level 12",
    "id": 7328,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Paladin|Redemption|Rank 2": {
    "l": [
@@ -29006,7 +29096,9 @@
    "id": 5502,
    "sc": "Holy",
    "cs": "note",
-   "cn": "Classic's trainer taught it at level 20. In Forever it has no level: a Human or Dwarf Paladin can train it at any level, and an Undead Paladin knows it from the start."
+   "cn": "A Human or Dwarf Paladin learns it from the quest The Tome of Valor, from level 20. An Undead Paladin knows it from the start.",
+   "nt": 2,
+   "ns": "quest"
   },
   "Paladin|Turn Undead|Rank 1": {
    "l": [
@@ -29128,9 +29220,8 @@
    "lv": "Learned at level 10",
    "id": 1022,
    "sc": "Holy",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "A targeted party member is protected from all physical attacks for 6 sec, but during that time they cannot attack or use physical abilities. Players may only have one Blessing on them per Paladin at any one time. Once protected, the target cannot be made invulnerable by Divine Shield, Divine Protection or Blessing of Protection again for 1 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Paladin|Blessing of Protection|Rank 2": {
    "l": [
@@ -29150,9 +29241,8 @@
    "lv": "Learned at level 24",
    "id": 5599,
    "sc": "Holy",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "A targeted party member is protected from all physical attacks for 8 sec, but during that time they cannot attack or use physical abilities. Players may only have one Blessing on them per Paladin at any one time. Once protected, the target cannot be made invulnerable by Divine Shield, Divine Protection or Blessing of Protection again for 1 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Paladin|Blessing of Protection|Rank 3": {
    "l": [
@@ -29172,9 +29262,8 @@
    "lv": "Learned at level 38",
    "id": 10278,
    "sc": "Holy",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "A targeted party member is protected from all physical attacks for 10 sec, but during that time they cannot attack or use physical abilities. Players may only have one Blessing on them per Paladin at any one time. Once protected, the target cannot be made invulnerable by Divine Shield, Divine Protection or Blessing of Protection again for 1 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Paladin|Blessing of Sacrifice|Rank 1": {
    "l": [
@@ -29386,9 +29475,8 @@
    "lv": "Learned at level 6",
    "id": 498,
    "sc": "Holy",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "You are protected from all physical attacks and spells for 6 sec, but during that time you cannot attack or use physical abilities yourself. Once protected, the target cannot be made invulnerable by Divine Shield, Divine Protection or Blessing of Protection again for 1 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Paladin|Divine Protection|Rank 2": {
    "l": [
@@ -29408,9 +29496,8 @@
    "lv": "Learned at level 18",
    "id": 5573,
    "sc": "Holy",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "You are protected from all physical attacks and spells for 8 sec, but during that time you cannot attack or use physical abilities yourself. Once protected, the target cannot be made invulnerable by Divine Shield, Divine Protection or Blessing of Protection again for 1 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Paladin|Divine Shield|Rank 1": {
    "l": [
@@ -29801,8 +29888,8 @@
    "lv": "Learned at level 60",
    "id": 1239570,
    "sc": "Holy",
-   "cs": "note",
-   "cn": "A talent in Classic and in Forever. The first rank comes with the talent point, the trainer sells the rest."
+   "cs": "new",
+   "cn": "New in Forever. A new top rank: 181 Holy damage a block, where Classic's top rank had 130."
   },
   "Paladin|Righteous Fury|": {
    "l": [
@@ -29900,7 +29987,7 @@
      ""
     ]
    ],
-   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 16 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 67 to 73 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 16 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 71 to 77 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
    "s": "beta",
    "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
@@ -29921,7 +30008,7 @@
      ""
     ]
    ],
-   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 21 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 75 to 83 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 21 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 91 to 99 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
    "s": "beta",
    "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
@@ -29942,7 +30029,7 @@
      ""
     ]
    ],
-   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 26 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 97 to 105 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 26 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 115 to 123 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
    "s": "beta",
    "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
@@ -29963,7 +30050,7 @@
      ""
     ]
    ],
-   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 29 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 120 to 130 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 29 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 126 to 136 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
    "s": "beta",
    "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
@@ -30241,7 +30328,9 @@
    "sc": "Holy",
    "cs": "changed",
    "ck": "r",
-   "cd": "Places a Blessing on the friendly target, increasing melee attack power by 185 for 5 min. Players may only have one Blessing on them per Paladin at any one time."
+   "cd": "Places a Blessing on the friendly target, increasing melee attack power by 185 for 5 min. Players may only have one Blessing on them per Paladin at any one time.",
+   "nt": 2,
+   "ns": "book"
   },
   "Paladin|Greater Blessing of Might|Rank 1": {
    "l": [
@@ -30512,7 +30601,9 @@
    "lv": "Learned at level 16",
    "id": 7294,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your spell power now, by 6% of it. In Classic it did not."
   },
   "Paladin|Retribution Aura|Rank 2": {
    "l": [
@@ -30528,7 +30619,9 @@
    "lv": "Learned at level 26",
    "id": 10298,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your spell power now, by 6% of it. In Classic it did not."
   },
   "Paladin|Retribution Aura|Rank 3": {
    "l": [
@@ -30544,7 +30637,9 @@
    "lv": "Learned at level 36",
    "id": 10299,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your spell power now, by 6% of it. In Classic it did not."
   },
   "Paladin|Retribution Aura|Rank 4": {
    "l": [
@@ -30560,7 +30655,9 @@
    "lv": "Learned at level 46",
    "id": 10300,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your spell power now, by 6% of it. In Classic it did not."
   },
   "Paladin|Retribution Aura|Rank 5": {
    "l": [
@@ -30576,7 +30673,9 @@
    "lv": "Learned at level 56",
    "id": 10301,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Its damage grows with your spell power now, by 6% of it. In Classic it did not."
   },
   "Paladin|Seal of Command|Rank 1": {
    "l": [
@@ -30598,7 +30697,9 @@
    "co": "42.9% of spell power (direct)",
    "sc": "Holy",
    "nt": 3,
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "It stays on you after you judge now. In Classic Judgement used it up."
   },
   "Paladin|Seal of Command|Rank 2": {
    "l": [
@@ -30619,7 +30720,9 @@
    "id": 20915,
    "co": "42.9% of spell power (direct)",
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "It stays on you after you judge now. In Classic Judgement used it up."
   },
   "Paladin|Seal of Command|Rank 3": {
    "l": [
@@ -30640,7 +30743,9 @@
    "id": 20918,
    "co": "42.9% of spell power (direct)",
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "It stays on you after you judge now. In Classic Judgement used it up."
   },
   "Paladin|Seal of Command|Rank 4": {
    "l": [
@@ -30661,7 +30766,9 @@
    "id": 20919,
    "co": "42.9% of spell power (direct)",
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "It stays on you after you judge now. In Classic Judgement used it up."
   },
   "Paladin|Seal of Command|Rank 5": {
    "l": [
@@ -30682,7 +30789,9 @@
    "id": 20920,
    "co": "42.9% of spell power (direct)",
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "It stays on you after you judge now. In Classic Judgement used it up."
   },
   "Paladin|Seal of the Crusader|Rank 1": {
    "l": [
@@ -30856,9 +30965,8 @@
    "r": "",
    "lv": "",
    "id": null,
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Lets the Hunter train his pet with various abilities that he has learned."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Hunter|Dual Wield|Passive": {
    "l": [
@@ -30887,7 +30995,7 @@
    "r": "",
    "lv": "",
    "id": 1293712,
-   "fx": "Mail joins the list at level 40, per the beta client's files."
+   "fx": "Mail joins the list at level 40."
   },
   "Hunter|Dodge|Passive": {
    "l": [
@@ -31172,7 +31280,9 @@
    "lv": "Learned at level 60",
    "id": 25296,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "book"
   },
   "Hunter|Aspect of the Monkey|": {
    "l": [
@@ -31192,18 +31302,8 @@
    "lv": "Learned at level 4",
    "id": 13163,
    "sc": "Nature",
-   "cs": "changed",
-   "ck": "r",
-   "cl": [
-    [
-     "20 Mana",
-     ""
-    ],
-    [
-     "Instant",
-     ""
-    ]
-   ]
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Hunter|Aspect of the Pack|": {
    "l": [
@@ -31324,7 +31424,9 @@
    "lv": "Learned at level 10",
    "id": 883,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Hunter|Dismiss Pet|": {
    "l": [
@@ -31344,7 +31446,9 @@
    "lv": "Learned at level 10",
    "id": 2641,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Hunter|Eagle Eye|": {
    "l": [
@@ -31406,7 +31510,9 @@
    "lv": "Learned at level 10",
    "id": 6991,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Hunter|Intimidation|": {
    "l": [
@@ -31659,7 +31765,9 @@
    "lv": "Learned at level 10",
    "id": 982,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Hunter|Scare Beast|Rank 1": {
    "l": [
@@ -31820,7 +31928,9 @@
    "lv": "Learned at level 10",
    "id": 1515,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Hunter|Tranquilizing Shot|": {
    "l": [
@@ -31840,7 +31950,9 @@
    "lv": "Learned at level 60",
    "id": 19801,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "book"
   },
   "Hunter|Aimed Shot|Rank 1": {
    "l": [
@@ -32052,7 +32164,7 @@
    "lv": "Learned at level 6",
    "id": 3044,
    "sc": "Arcane",
-   "fx": "Blizzard's 2 Nov notes raise its attack power share from 0.1 to 0.15, a number the tooltip does not show.",
+   "fx": "Blizzard's 2 Nov notes raised its attack power share from 0.1 to 0.15, before the 4 Dec cut of about 30%. The tooltip does not show the share.",
    "cs": "changed",
    "ck": "r",
    "cd": "An instant shot that causes 13 Arcane damage.",
@@ -32085,7 +32197,7 @@
    "lv": "Learned at level 12",
    "id": 14281,
    "sc": "Arcane",
-   "fx": "Blizzard's 2 Nov notes raise its attack power share from 0.1 to 0.15, a number the tooltip does not show.",
+   "fx": "Blizzard's 2 Nov notes raised its attack power share from 0.1 to 0.15, before the 4 Dec cut of about 30%. The tooltip does not show the share.",
    "cs": "changed",
    "ck": "r",
    "cd": "An instant shot that causes 21 Arcane damage.",
@@ -32118,7 +32230,7 @@
    "lv": "Learned at level 20",
    "id": 14282,
    "sc": "Arcane",
-   "fx": "Blizzard's 2 Nov notes raise its attack power share from 0.1 to 0.15, a number the tooltip does not show.",
+   "fx": "Blizzard's 2 Nov notes raised its attack power share from 0.1 to 0.15, before the 4 Dec cut of about 30%. The tooltip does not show the share.",
    "cs": "changed",
    "ck": "r",
    "cd": "An instant shot that causes 33 Arcane damage.",
@@ -32151,7 +32263,7 @@
    "lv": "Learned at level 28",
    "id": 14283,
    "sc": "Arcane",
-   "fx": "Blizzard's 2 Nov notes raise its attack power share from 0.1 to 0.15, a number the tooltip does not show.",
+   "fx": "Blizzard's 2 Nov notes raised its attack power share from 0.1 to 0.15, before the 4 Dec cut of about 30%. The tooltip does not show the share.",
    "cs": "changed",
    "ck": "r",
    "cd": "An instant shot that causes 59 Arcane damage.",
@@ -32184,7 +32296,7 @@
    "lv": "Learned at level 36",
    "id": 14284,
    "sc": "Arcane",
-   "fx": "Blizzard's 2 Nov notes raise its attack power share from 0.1 to 0.15, a number the tooltip does not show.",
+   "fx": "Blizzard's 2 Nov notes raised its attack power share from 0.1 to 0.15, before the 4 Dec cut of about 30%. The tooltip does not show the share.",
    "cs": "changed",
    "ck": "r",
    "cd": "An instant shot that causes 83 Arcane damage.",
@@ -32217,7 +32329,7 @@
    "lv": "Learned at level 44",
    "id": 14285,
    "sc": "Arcane",
-   "fx": "Blizzard's 2 Nov notes raise its attack power share from 0.1 to 0.15, a number the tooltip does not show.",
+   "fx": "Blizzard's 2 Nov notes raised its attack power share from 0.1 to 0.15, before the 4 Dec cut of about 30%. The tooltip does not show the share.",
    "cs": "changed",
    "ck": "r",
    "cd": "An instant shot that causes 115 Arcane damage.",
@@ -32250,7 +32362,7 @@
    "lv": "Learned at level 52",
    "id": 14286,
    "sc": "Arcane",
-   "fx": "Blizzard's 2 Nov notes raise its attack power share from 0.1 to 0.15, a number the tooltip does not show.",
+   "fx": "Blizzard's 2 Nov notes raised its attack power share from 0.1 to 0.15, before the 4 Dec cut of about 30%. The tooltip does not show the share.",
    "cs": "changed",
    "ck": "r",
    "cd": "An instant shot that causes 145 Arcane damage.",
@@ -32283,7 +32395,7 @@
    "lv": "Learned at level 60",
    "id": 14287,
    "sc": "Arcane",
-   "fx": "Blizzard's 2 Nov notes raise its attack power share from 0.1 to 0.15, a number the tooltip does not show.",
+   "fx": "Blizzard's 2 Nov notes raised its attack power share from 0.1 to 0.15, before the 4 Dec cut of about 30%. The tooltip does not show the share.",
    "cs": "changed",
    "ck": "r",
    "cd": "An instant shot that causes 183 Arcane damage.",
@@ -32316,7 +32428,7 @@
    "lv": "Learned at level 1",
    "id": 75,
    "sc": "Physical",
-   "fx": "Since build 70425 you stand still for 0.5 sec before it shoots, as in early World of Warcraft (Blizzard's 15 Oct notes).",
+   "fx": "You stand still for 0.5 sec before it shoots, as in early World of Warcraft (Blizzard's 15 Oct notes).",
    "cs": "same"
   },
   "Hunter|Concussive Shot|": {
@@ -32587,10 +32699,11 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "r",
-   "cd": "Fires several missiles, hitting 3 targets.",
+   "cd": "Fires several missiles, hitting 3 targets for an additional 150 damage.",
+   "cx": "Classic's had 5 ranks. The Classic numbers here are its last rank's, learned at level 60.",
    "cl": [
     [
-     "100 Mana",
+     "230 Mana",
      "8-35 yd range"
     ],
     [
@@ -32662,10 +32775,11 @@
    "sc": "Nature",
    "cs": "changed",
    "ck": "r",
-   "cd": "Stings the target, reducing Strength and Agility by 20 for 20 sec. Only one Sting per Hunter can be active on any one target.",
+   "cd": "Stings the target, reducing Strength and Agility by 68 for 20 sec. Only one Sting per Hunter can be active on any one target.",
+   "cx": "Classic's had 4 ranks. The Classic numbers here are its last rank's, learned at level 52.",
    "cl": [
     [
-     "70 Mana",
+     "165 Mana",
      "8-35 yd range"
     ],
     [
@@ -32877,7 +32991,9 @@
    "fx": "Blizzard's 2 Nov notes raise its attack power share per tick from 3% to 5%, a number the tooltip does not show.",
    "cs": "changed",
    "ck": "n",
-   "cd": "Stings the target, causing 555 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target."
+   "cd": "Stings the target, causing 555 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target.",
+   "nt": 2,
+   "ns": "book"
   },
   "Hunter|Sniper Shot|Rank 1": {
    "l": [
@@ -33256,21 +33372,10 @@
    "lv": "Learned at level 25",
    "id": 19306,
    "sc": "Physical",
-   "fx": "Row 4 of Survival opens at level 25 (20 with the Legacy perk Talented at 5/5), so that is when the talent can give it. The game files still put the spell itself at level 30.",
+   "fx": "You can take it at level 25, when row 4 of Survival opens (20 with the Legacy perk Talented at 5/5).",
    "nt": 3,
-   "cs": "changed",
-   "ck": "r",
-   "cd": "A strike that becomes active after parrying an opponent's attack. This attack deals 40 damage and immobilizes the target for 5 sec. Counterattack cannot be blocked, dodged, or parried.",
-   "cl": [
-    [
-     "45 Mana",
-     "Melee Range"
-    ],
-    [
-     "Instant",
-     "5 sec cooldown"
-    ]
-   ]
+   "cs": "new",
+   "cn": "New in Forever. A new low rank. Classic's Counterattack began at level 30, which is Forever's rank 2."
   },
   "Hunter|Counterattack|Rank 2": {
    "l": [
@@ -33290,8 +33395,9 @@
    "lv": "Learned at level 30",
    "id": 1242634,
    "sc": "Physical",
-   "cs": "new",
-   "cn": "New in Forever. A new rank between Classic's first and second. Classic's ranks are Forever's 1, 3 and 4."
+   "cs": "changed",
+   "ck": "r",
+   "cd": "A strike that becomes active after parrying an opponent's attack. This attack deals 40 damage and immobilizes the target for 5 sec. Counterattack cannot be blocked, dodged, or parried."
   },
   "Hunter|Counterattack|Rank 3": {
    "l": [
@@ -33537,9 +33643,8 @@
    "lv": "Learned at level 30",
    "id": 5384,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Feign death which may trick enemies into ignoring you. Lasts up to 6 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Hunter|Freezing Trap|Rank 1": {
    "l": [
@@ -35317,7 +35422,7 @@
      "15 sec cooldown"
     ],
     [
-     "Pet: Crocilisk",
+     "Pet: Crocolisk",
      ""
     ]
    ],
@@ -35341,7 +35446,7 @@
      "15 sec cooldown"
     ],
     [
-     "Pet: Crocilisk",
+     "Pet: Crocolisk",
      ""
     ]
    ],
@@ -35365,7 +35470,7 @@
      "15 sec cooldown"
     ],
     [
-     "Pet: Crocilisk",
+     "Pet: Crocolisk",
      ""
     ]
    ],
@@ -35389,7 +35494,7 @@
      "15 sec cooldown"
     ],
     [
-     "Pet: Crocilisk",
+     "Pet: Crocolisk",
      ""
     ]
    ],
@@ -35413,7 +35518,7 @@
      "15 sec cooldown"
     ],
     [
-     "Pet: Crocilisk",
+     "Pet: Crocolisk",
      ""
     ]
    ],
@@ -38234,7 +38339,7 @@
    "cs": "changed",
    "ck": "n",
    "cd": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 93-137 damage 2 points: 164-208 damage 3 points: 235-279 damage 4 points: 306-350 damage 5 points: 377-421 damage",
-   "cx": "Classic Era's own tooltip for rank 6 says 99-143 damage at 1 point to 407-451 at 5, numbers its spell row does not give: the row is 93-137 to 377-421, the same as Forever's."
+   "cx": "Classic's tooltip for rank 6 said 99-143 damage at 1 point to 407-451 at 5. It really did 93-137 to 377-421."
   },
   "Rogue|Eviscerate|Rank 7": {
    "l": [
@@ -38312,7 +38417,9 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "n",
-   "cd": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 224-332 damage 2 points: 394-502 damage 3 points: 564-672 damage 4 points: 734-842 damage 5 points: 904-1012 damage"
+   "cd": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 224-332 damage 2 points: 394-502 damage 3 points: 564-672 damage 4 points: 734-842 damage 5 points: 904-1012 damage",
+   "nt": 2,
+   "ns": "book"
   },
   "Rogue|Expose Armor|Rank 1": {
    "l": [
@@ -38622,7 +38729,9 @@
    "lv": "Learned at level 30",
    "id": 408,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "A miss, dodge or parry gives back 80% of its Energy now. In Classic it gave back nothing."
   },
   "Rogue|Kidney Shot|Rank 2": {
    "l": [
@@ -38646,7 +38755,9 @@
    "lv": "Learned at level 50",
    "id": 8643,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "A miss, dodge or parry gives back 80% of its Energy now. In Classic it gave back nothing."
   },
   "Rogue|Mutilate|Rank 1": {
    "l": [
@@ -39155,7 +39266,9 @@
    "lv": "Learned at level 60",
    "id": 25300,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "book"
   },
   "Rogue|Blade Flurry|": {
    "l": [
@@ -39176,9 +39289,8 @@
    "id": 13877,
    "sc": "Physical",
    "nt": 3,
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Increases your attack speed by 20%. In addition, attacks strike an additional nearby opponent. Lasts 15 sec."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Rogue|Evasion|": {
    "l": [
@@ -39216,7 +39328,7 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "n",
-   "cx": "The tooltip names no number, but in the game files the threat Feint drops is five times Classic's: 750, 1,200, 1,950, 3,000 and 4,000 at ranks 1 to 5 where Classic had 150, 240, 390, 600 and 800, and 5 more a level where Classic had 1. Blizzard's 7 Oct deep dive says \"Threat reduction doubled.\""
+   "cx": "The tooltip names no number, but the threat Feint drops is five times Classic's: 750, 1,200, 1,950, 3,000 and 4,000 at ranks 1 to 5 where Classic had 150, 240, 390, 600 and 800, and 5 more a level where Classic had 1."
   },
   "Rogue|Feint|Rank 2": {
    "l": [
@@ -39238,7 +39350,7 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "n",
-   "cx": "The tooltip names no number, but in the game files the threat Feint drops is five times Classic's: 750, 1,200, 1,950, 3,000 and 4,000 at ranks 1 to 5 where Classic had 150, 240, 390, 600 and 800, and 5 more a level where Classic had 1. Blizzard's 7 Oct deep dive says \"Threat reduction doubled.\""
+   "cx": "The tooltip names no number, but the threat Feint drops is five times Classic's: 750, 1,200, 1,950, 3,000 and 4,000 at ranks 1 to 5 where Classic had 150, 240, 390, 600 and 800, and 5 more a level where Classic had 1."
   },
   "Rogue|Feint|Rank 3": {
    "l": [
@@ -39260,7 +39372,7 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "n",
-   "cx": "The tooltip names no number, but in the game files the threat Feint drops is five times Classic's: 750, 1,200, 1,950, 3,000 and 4,000 at ranks 1 to 5 where Classic had 150, 240, 390, 600 and 800, and 5 more a level where Classic had 1. Blizzard's 7 Oct deep dive says \"Threat reduction doubled.\""
+   "cx": "The tooltip names no number, but the threat Feint drops is five times Classic's: 750, 1,200, 1,950, 3,000 and 4,000 at ranks 1 to 5 where Classic had 150, 240, 390, 600 and 800, and 5 more a level where Classic had 1."
   },
   "Rogue|Feint|Rank 4": {
    "l": [
@@ -39282,7 +39394,7 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "n",
-   "cx": "The tooltip names no number, but in the game files the threat Feint drops is five times Classic's: 750, 1,200, 1,950, 3,000 and 4,000 at ranks 1 to 5 where Classic had 150, 240, 390, 600 and 800, and 5 more a level where Classic had 1. Blizzard's 7 Oct deep dive says \"Threat reduction doubled.\""
+   "cx": "The tooltip names no number, but the threat Feint drops is five times Classic's: 750, 1,200, 1,950, 3,000 and 4,000 at ranks 1 to 5 where Classic had 150, 240, 390, 600 and 800, and 5 more a level where Classic had 1."
   },
   "Rogue|Feint|Rank 5": {
    "l": [
@@ -39304,7 +39416,9 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "n",
-   "cx": "The tooltip names no number, but in the game files the threat Feint drops is five times Classic's: 750, 1,200, 1,950, 3,000 and 4,000 at ranks 1 to 5 where Classic had 150, 240, 390, 600 and 800, and 5 more a level where Classic had 1. Blizzard's 7 Oct deep dive says \"Threat reduction doubled.\""
+   "cx": "The tooltip names no number, but the threat Feint drops is five times Classic's: 750, 1,200, 1,950, 3,000 and 4,000 at ranks 1 to 5 where Classic had 150, 240, 390, 600 and 800, and 5 more a level where Classic had 1.",
+   "nt": 2,
+   "ns": "book"
   },
   "Rogue|Gouge|Rank 1": {
    "l": [
@@ -39324,9 +39438,8 @@
    "lv": "Learned at level 6",
    "id": 1776,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Causes 10 damage, incapacitating the opponent for 4 sec, and turns off your attack. Target must be facing you. Any damage caused will revive the target. Awards 1 combo point."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Rogue|Gouge|Rank 2": {
    "l": [
@@ -39346,9 +39459,8 @@
    "lv": "Learned at level 18",
    "id": 1777,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Causes 20 damage, incapacitating the opponent for 4 sec, and turns off your attack. Target must be facing you. Any damage caused will revive the target. Awards 1 combo point."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Rogue|Gouge|Rank 3": {
    "l": [
@@ -39368,9 +39480,8 @@
    "lv": "Learned at level 32",
    "id": 8629,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Causes 32 damage, incapacitating the opponent for 4 sec, and turns off your attack. Target must be facing you. Any damage caused will revive the target. Awards 1 combo point."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Rogue|Gouge|Rank 4": {
    "l": [
@@ -39390,9 +39501,8 @@
    "lv": "Learned at level 46",
    "id": 11285,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Causes 55 damage, incapacitating the opponent for 4 sec, and turns off your attack. Target must be facing you. Any damage caused will revive the target. Awards 1 combo point."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Rogue|Gouge|Rank 5": {
    "l": [
@@ -39412,9 +39522,8 @@
    "lv": "Learned at level 60",
    "id": 11286,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Causes 75 damage, incapacitating the opponent for 4 sec, and turns off your attack. Target must be facing you. Any damage caused will revive the target. Awards 1 combo point."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Rogue|Kick|Rank 1": {
    "l": [
@@ -39804,9 +39913,9 @@
      "10 sec cooldown"
     ]
    ],
-   "d": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 165 damage cap\n 2 points: 24% stored, 267 damage cap\n 3 points: 36% stored, 369 damage cap\n 4 points: 48% stored, 471 damage cap\n 5 points: 60% stored, 573 damage cap",
+   "d": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 248 damage cap\n 2 points: 24% stored, 401 damage cap\n 3 points: 36% stored, 554 damage cap\n 4 points: 48% stored, 707 damage cap\n 5 points: 60% stored, 860 damage cap",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 40",
    "id": 1316709,
@@ -39829,9 +39938,9 @@
      "10 sec cooldown"
     ]
    ],
-   "d": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 256 damage cap\n 2 points: 24% stored, 414 damage cap\n 3 points: 36% stored, 572 damage cap\n 4 points: 48% stored, 730 damage cap\n 5 points: 60% stored, 888 damage cap",
+   "d": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 384 damage cap\n 2 points: 24% stored, 621 damage cap\n 3 points: 36% stored, 858 damage cap\n 4 points: 48% stored, 1095 damage cap\n 5 points: 60% stored, 1332 damage cap",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 48",
    "id": 1325756,
@@ -39853,9 +39962,9 @@
      "10 sec cooldown"
     ]
    ],
-   "d": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 355 damage cap\n 2 points: 24% stored, 572 damage cap\n 3 points: 36% stored, 789 damage cap\n 4 points: 48% stored, 1006 damage cap\n 5 points: 60% stored, 1223 damage cap",
+   "d": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 533 damage cap\n 2 points: 24% stored, 858 damage cap\n 3 points: 36% stored, 1184 damage cap\n 4 points: 48% stored, 1509 damage cap\n 5 points: 60% stored, 1835 damage cap",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 56",
    "id": 1325757,
@@ -39877,9 +39986,9 @@
      "10 sec cooldown"
     ]
    ],
-   "d": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 401 damage cap\n 2 points: 24% stored, 646 damage cap\n 3 points: 36% stored, 891 damage cap\n 4 points: 48% stored, 1136 damage cap\n 5 points: 60% stored, 1381 damage cap",
+   "d": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 602 damage cap\n 2 points: 24% stored, 969 damage cap\n 3 points: 36% stored, 1337 damage cap\n 4 points: 48% stored, 1704 damage cap\n 5 points: 60% stored, 2072 damage cap",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 60",
    "id": 1325758,
@@ -39962,7 +40071,6 @@
    "id": 14278,
    "sc": "Physical",
    "nt": 3,
-   "fx": "Blizzard's 2 Nov notes fix this dealing much more damage than intended with a Dagger and give no new number, so the Dagger percent here is the game files' until the game data shows the fix.",
    "cs": "changed",
    "ck": "r",
    "cd": "A strike that deals 125% weapon damage and increases your chance to dodge by 15% for 7 sec. Awards 1 combo point."
@@ -39986,10 +40094,10 @@
    "id": 16511,
    "sc": "Physical",
    "nt": 3,
-   "fx": "Blizzard's 2 Nov notes fix this dealing much more damage than intended with a Dagger and give no new number, so the Dagger percent here is the game files' until the game data shows the fix.",
    "cs": "changed",
    "ck": "r",
-   "cd": "An instant strike that damages the opponent and causes the target to hemorrhage, increasing any Physical damage dealt to the target by up to 3. Lasts 30 charges or 15 sec. Awards 1 combo point."
+   "cd": "An instant strike that damages the opponent and causes the target to hemorrhage, increasing any Physical damage dealt to the target by up to 7. Lasts 30 charges or 15 sec. Awards 1 combo point.",
+   "cx": "Classic's had 3 ranks. The Classic numbers here are its last rank's, learned at level 58."
   },
   "Rogue|Pick Pocket|": {
    "l": [
@@ -40293,7 +40401,9 @@
    "r": "",
    "lv": "Learned at level 20",
    "id": 3420,
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "A sharpening stone can go on the same weapon now. In Classic it was one or the other."
   },
   "Rogue|Crippling Poison|Rank 2": {
    "l": [
@@ -40316,7 +40426,9 @@
    "r": "",
    "lv": "Learned at level 50",
    "id": 3421,
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "A sharpening stone can go on the same weapon now. In Classic it was one or the other."
   },
   "Rogue|Instant Poison|Rank 1": {
    "l": [
@@ -40333,9 +40445,9 @@
      ""
     ]
    ],
-   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 13 to 17 Nature damage. 60 charges.",
+   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 16 to 20 Nature damage. 60 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 20",
    "id": 8681,
@@ -40343,7 +40455,9 @@
    "fx": "Blizzard's 2 Nov notes double its attack power share to 0.01 (was 0.005), a number the tooltip does not show.",
    "cs": "changed",
    "ck": "n",
-   "cd": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 19 to 25 Nature damage. 40 charges."
+   "cd": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 19 to 25 Nature damage. 40 charges.",
+   "nt": 2,
+   "ns": "quest"
   },
   "Rogue|Instant Poison|Rank 2": {
    "l": [
@@ -40360,9 +40474,9 @@
      ""
     ]
    ],
-   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 20 to 26 Nature damage. 85 charges.",
+   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 25 to 31 Nature damage. 85 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 28",
    "id": 8687,
@@ -40387,9 +40501,9 @@
      ""
     ]
    ],
-   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 29 to 37 Nature damage. 105 charges.",
+   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 35 to 45 Nature damage. 105 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 36",
    "id": 8691,
@@ -40414,14 +40528,14 @@
      ""
     ]
    ],
-   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 45 to 57 Nature damage. 130 charges.",
+   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 54 to 68 Nature damage. 130 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 44",
    "id": 11341,
    "sc": "Nature",
-   "fx": "The beta's own tooltip reads 1,800 charges here. That is the 30 minute duration in seconds, a slip in the game's text; the recipe's data says 130. Blizzard's 2 Nov notes double its attack power share to 0.01 (was 0.005), a number the tooltip does not show.",
+   "fx": "The game's own text says 1,800 charges by mistake; it has 130. Blizzard's 2 Nov notes double its attack power share to 0.01 (was 0.005), a number the tooltip does not show.",
    "cs": "changed",
    "ck": "n",
    "cd": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 67 to 85 Nature damage. 85 charges."
@@ -40441,9 +40555,9 @@
      ""
     ]
    ],
-   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 62 to 80 Nature damage. 150 charges.",
+   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 74 to 96 Nature damage. 150 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 52",
    "id": 11342,
@@ -40468,9 +40582,9 @@
      ""
     ]
    ],
-   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 76 to 100 Nature damage. 250 charges.",
+   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 91 to 121 Nature damage. 250 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 60",
    "id": 11343,
@@ -40570,9 +40684,9 @@
      ""
     ]
    ],
-   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 24 Nature damage over 12 sec. Stacks up to 5 times on a single target. 90 charges.",
+   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 32 Nature damage over 12 sec. Stacks up to 5 times on a single target. 90 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 30",
    "id": 2835,
@@ -40597,9 +40711,9 @@
      ""
     ]
    ],
-   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 36 Nature damage over 12 sec. Stacks up to 5 times on a single target. 115 charges.",
+   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 48 Nature damage over 12 sec. Stacks up to 5 times on a single target. 115 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 38",
    "id": 2837,
@@ -40624,9 +40738,9 @@
      ""
     ]
    ],
-   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 56 Nature damage over 12 sec. Stacks up to 5 times on a single target. 135 charges.",
+   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 76 Nature damage over 12 sec. Stacks up to 5 times on a single target. 135 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 46",
    "id": 11357,
@@ -40651,9 +40765,9 @@
      ""
     ]
    ],
-   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 72 Nature damage over 12 sec. Stacks up to 5 times on a single target. 240 charges.",
+   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 96 Nature damage over 12 sec. Stacks up to 5 times on a single target. 240 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 54",
    "id": 11358,
@@ -40678,9 +40792,9 @@
      ""
     ]
    ],
-   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 92 Nature damage over 12 sec. Stacks up to 5 times on a single target. 240 charges.",
+   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 124 Nature damage over 12 sec. Stacks up to 5 times on a single target. 240 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 60",
    "id": 25347,
@@ -40689,7 +40803,9 @@
    "cs": "changed",
    "ck": "n",
    "cd": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 136 Nature damage over 12 sec. Stacks up to 5 times on a single target. 120 charges.",
-   "cx": "Classic Era's recipe text for Deadly Poison V says 105 charges, a slip: its coat spell's text and enchant row say 120."
+   "cx": "Classic's tooltip for Deadly Poison V said 105 charges, but it had 120.",
+   "nt": 2,
+   "ns": "book"
   },
   "Rogue|Wound Poison|Rank 1": {
    "l": [
@@ -40715,7 +40831,7 @@
    "cs": "changed",
    "ck": "n",
    "cd": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy, reducing all healing effects used on them by 55 for 15 sec. Stacks up to 5 times on a single target. 60 charges.",
-   "cx": "Classic Era's recipe text left out the stacking and the charges, but Classic's Wound Poison already stacked up to 5 times and had 60, 75, 90 and 105 charges at ranks 1 to 4 (its coat spells' text and enchant rows say so)."
+   "cx": "Classic's Wound Poison stacked up to 5 times too, with 60, 75, 90 and 105 charges at ranks 1 to 4. Its tooltip just left that out."
   },
   "Rogue|Wound Poison|Rank 2": {
    "l": [
@@ -40741,7 +40857,7 @@
    "cs": "changed",
    "ck": "n",
    "cd": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy, reducing all healing effects used on them by 75 for 15 sec. Stacks up to 5 times on a single target. 75 charges.",
-   "cx": "Classic Era's recipe text left out the stacking and the charges, but Classic's Wound Poison already stacked up to 5 times and had 60, 75, 90 and 105 charges at ranks 1 to 4 (its coat spells' text and enchant rows say so)."
+   "cx": "Classic's Wound Poison stacked up to 5 times too, with 60, 75, 90 and 105 charges at ranks 1 to 4. Its tooltip just left that out."
   },
   "Rogue|Wound Poison|Rank 3": {
    "l": [
@@ -40767,7 +40883,7 @@
    "cs": "changed",
    "ck": "n",
    "cd": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy, reducing all healing effects used on them by 105 for 15 sec. Stacks up to 5 times on a single target. 90 charges.",
-   "cx": "Classic Era's recipe text left out the stacking and the charges, but Classic's Wound Poison already stacked up to 5 times and had 60, 75, 90 and 105 charges at ranks 1 to 4 (its coat spells' text and enchant rows say so)."
+   "cx": "Classic's Wound Poison stacked up to 5 times too, with 60, 75, 90 and 105 charges at ranks 1 to 4. Its tooltip just left that out."
   },
   "Rogue|Wound Poison|Rank 4": {
    "l": [
@@ -40793,7 +40909,7 @@
    "cs": "changed",
    "ck": "n",
    "cd": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy, reducing all healing effects used on them by 135 for 15 sec. Stacks up to 5 times on a single target. 105 charges.",
-   "cx": "Classic Era's recipe text left out the stacking and the charges, but Classic's Wound Poison already stacked up to 5 times and had 60, 75, 90 and 105 charges at ranks 1 to 4 (its coat spells' text and enchant rows say so)."
+   "cx": "Classic's Wound Poison stacked up to 5 times too, with 60, 75, 90 and 105 charges at ranks 1 to 4. Its tooltip just left that out."
   },
   "Rogue|Blinding Powder|": {
    "l": [
@@ -40848,7 +40964,7 @@
    "r": "",
    "lv": "",
    "id": 5019,
-   "fx": "With a wand equipped, the game shows the wand's speed as a cooldown and no Requires Wands line. Since build 70425 you stand still for 0.5 sec before it shoots (Blizzard's 15 Oct notes)."
+   "fx": "With a wand on, the game shows the wand's speed as a cooldown. You stand still for 0.5 sec before it shoots (Blizzard's 15 Oct notes)."
   },
   "Priest|Armor Proficiency|Passive": {
    "l": [
@@ -40911,7 +41027,9 @@
    "lv": "Learned at level 10",
    "id": 1277455,
    "sc": "Holy",
-   "cs": "new"
+   "cs": "new",
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Contingency Plan|Rank 1": {
    "l": [
@@ -40932,7 +41050,9 @@
    "id": 1277462,
    "co": "20% of spell power (per tick)",
    "sc": "Holy",
-   "cs": "new"
+   "cs": "new",
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Contingency Plan|Rank 2": {
    "l": [
@@ -41077,7 +41197,7 @@
    "id": 14752,
    "sc": "Holy",
    "cs": "note",
-   "cn": "Baseline now. In Classic this was a Discipline talent."
+   "cn": "Trained now. In Classic this was a Discipline talent."
   },
   "Priest|Divine Spirit|Rank 2": {
    "l": [
@@ -41165,17 +41285,20 @@
    "sc": "Holy",
    "cs": "changed",
    "ck": "r",
-   "cd": "Reduces ranged damage taken by 21 and increases chance to dodge by 10% for 15 sec.",
+   "cd": "Reduces ranged damage taken by 95 and increases chance to dodge by 10% for 15 sec.",
+   "cx": "Classic's had 5 ranks. The Classic numbers here are its last rank's, learned at level 60.",
    "cl": [
     [
-     "60 Mana",
+     "240 Mana",
      ""
     ],
     [
      "Instant",
      "5 min cooldown"
     ]
-   ]
+   ],
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Feedback|Rank 1": {
    "l": [
@@ -41206,7 +41329,9 @@
      "Instant",
      "3 min cooldown"
     ]
-   ]
+   ],
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Feedback|Rank 2": {
    "l": [
@@ -41467,9 +41592,8 @@
    "id": 14751,
    "sc": "Physical",
    "nt": 3,
-   "cs": "changed",
-   "ck": "r",
-   "cd": "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is capable of a critical effect."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Priest|Levitate|": {
    "l": [
@@ -41493,9 +41617,8 @@
    "lv": "Learned at level 34",
    "id": 1706,
    "sc": "Holy",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Allows the caster to levitate, floating a few feet above the ground. While levitating, you will fall at a reduced speed and travel over water-like surfaces. Any damage will cancel the effect. Lasts 2 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Priest|Mana Burn|Rank 1": {
    "l": [
@@ -42097,7 +42220,9 @@
    "sc": "Holy",
    "cs": "changed",
    "ck": "r",
-   "cd": "Power infuses the target's party, increasing their Stamina by 43 for 1 hour."
+   "cd": "Power infuses the target's party, increasing their Stamina by 43 for 1 hour.",
+   "nt": 2,
+   "ns": "book"
   },
   "Priest|Prayer of Fortitude|Rank 2": {
    "l": [
@@ -42123,7 +42248,9 @@
    "sc": "Holy",
    "cs": "changed",
    "ck": "r",
-   "cd": "Power infuses the target's party, increasing their Stamina by 54 for 1 hour."
+   "cd": "Power infuses the target's party, increasing their Stamina by 54 for 1 hour.",
+   "nt": 2,
+   "ns": "book"
   },
   "Priest|Prayer of Spirit|Rank 1": {
    "l": [
@@ -42247,7 +42374,9 @@
      ""
     ]
    ],
-   "cc": "10.4% of spell power (per tick)"
+   "cc": "10.4% of spell power (per tick)",
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Starshards|Rank 2": {
    "l": [
@@ -42470,7 +42599,9 @@
    "lv": "Learned at level 32",
    "id": 552,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Shadowform now. In Classic you could not."
   },
   "Priest|Chastise|Rank 1": {
    "l": [
@@ -42491,7 +42622,9 @@
    "id": 1277331,
    "co": "14.3% of spell power (direct)",
    "sc": "Holy",
-   "cs": "new"
+   "cs": "new",
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Chastise|Rank 2": {
    "l": [
@@ -42595,7 +42728,9 @@
    "lv": "Learned at level 14",
    "id": 528,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Shadowform now. In Classic you could not."
   },
   "Priest|Desperate Prayer|Rank 1": {
    "l": [
@@ -42621,7 +42756,9 @@
      "scales with 26.8% of spell power (heal)",
      ""
     ]
-   ]
+   ],
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Desperate Prayer|Rank 2": {
    "l": [
@@ -42763,7 +42900,9 @@
    "id": 1277370,
    "co": "42.9% of spell power (heal)",
    "sc": "Holy",
-   "cs": "new"
+   "cs": "new",
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Divine Grace|Rank 2": {
    "l": [
@@ -43197,7 +43336,9 @@
    "sc": "Holy",
    "cs": "changed",
    "ck": "n",
-   "cd": "A slow casting spell that heals a single target for 1,966 to 2,194."
+   "cd": "A slow casting spell that heals a single target for 1,966 to 2,194.",
+   "nt": 2,
+   "ns": "book"
   },
   "Priest|Heal|Rank 1": {
    "l": [
@@ -43874,7 +44015,9 @@
      "3 sec cast",
      ""
     ]
-   ]
+   ],
+   "nt": 2,
+   "ns": "book"
   },
   "Priest|Prayer of Mending|Rank 1": {
    "l": [
@@ -44178,7 +44321,9 @@
    "sc": "Holy",
    "cs": "changed",
    "ck": "n",
-   "cd": "Heals the target of 970 damage over 15 sec."
+   "cd": "Heals the target of 970 damage over 15 sec.",
+   "nt": 2,
+   "ns": "book"
   },
   "Priest|Resurrection|Rank 1": {
    "l": [
@@ -44198,7 +44343,9 @@
    "lv": "Learned at level 10",
    "id": 2006,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Shadowform now. In Classic you could not."
   },
   "Priest|Resurrection|Rank 2": {
    "l": [
@@ -44218,7 +44365,9 @@
    "lv": "Learned at level 22",
    "id": 2010,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Shadowform now. In Classic you could not."
   },
   "Priest|Resurrection|Rank 3": {
    "l": [
@@ -44238,7 +44387,9 @@
    "lv": "Learned at level 34",
    "id": 10880,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Shadowform now. In Classic you could not."
   },
   "Priest|Resurrection|Rank 4": {
    "l": [
@@ -44258,7 +44409,9 @@
    "lv": "Learned at level 46",
    "id": 10881,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Shadowform now. In Classic you could not."
   },
   "Priest|Resurrection|Rank 5": {
    "l": [
@@ -44278,7 +44431,9 @@
    "lv": "Learned at level 58",
    "id": 20770,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Shadowform now. In Classic you could not."
   },
   "Priest|Smite|Rank 1": {
    "l": [
@@ -44499,7 +44654,9 @@
    "lv": "Learned at level 20",
    "id": 1277324,
    "sc": "Shadow",
-   "cs": "new"
+   "cs": "new",
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Dark Sacrifice|Rank 2": {
    "l": [
@@ -44811,7 +44968,9 @@
    "lv": "Learned at level 8",
    "id": 586,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it takes five times as much off your threat as in Classic: 275, 775, 1,425, 2,200, 3,100 and 4,100 at ranks 1 to 6, in Classic 55, 155, 285, 440, 620 and 820."
   },
   "Priest|Fade|Rank 2": {
    "l": [
@@ -44831,7 +44990,9 @@
    "lv": "Learned at level 20",
    "id": 9578,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it takes five times as much off your threat as in Classic: 275, 775, 1,425, 2,200, 3,100 and 4,100 at ranks 1 to 6, in Classic 55, 155, 285, 440, 620 and 820."
   },
   "Priest|Fade|Rank 3": {
    "l": [
@@ -44851,7 +45012,9 @@
    "lv": "Learned at level 30",
    "id": 9579,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it takes five times as much off your threat as in Classic: 275, 775, 1,425, 2,200, 3,100 and 4,100 at ranks 1 to 6, in Classic 55, 155, 285, 440, 620 and 820."
   },
   "Priest|Fade|Rank 4": {
    "l": [
@@ -44871,7 +45034,9 @@
    "lv": "Learned at level 40",
    "id": 9592,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it takes five times as much off your threat as in Classic: 275, 775, 1,425, 2,200, 3,100 and 4,100 at ranks 1 to 6, in Classic 55, 155, 285, 440, 620 and 820."
   },
   "Priest|Fade|Rank 5": {
    "l": [
@@ -44891,7 +45056,9 @@
    "lv": "Learned at level 50",
    "id": 10941,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it takes five times as much off your threat as in Classic: 275, 775, 1,425, 2,200, 3,100 and 4,100 at ranks 1 to 6, in Classic 55, 155, 285, 440, 620 and 820."
   },
   "Priest|Fade|Rank 6": {
    "l": [
@@ -44911,7 +45078,9 @@
    "lv": "Learned at level 60",
    "id": 10942,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it takes five times as much off your threat as in Classic: 275, 775, 1,425, 2,200, 3,100 and 4,100 at ranks 1 to 6, in Classic 55, 155, 285, 440, 620 and 820."
   },
   "Priest|Hex of Weakness|Rank 1": {
    "l": [
@@ -44933,7 +45102,9 @@
    "sc": "Shadow",
    "cs": "changed",
    "ck": "r",
-   "cd": "Weakens the target enemy, reducing damage caused by 2 and reducing the effectiveness of any healing by 20%. Lasts 2 min."
+   "cd": "Weakens the target enemy, reducing damage caused by 2 and reducing the effectiveness of any healing by 20%. Lasts 2 min.",
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Hex of Weakness|Rank 2": {
    "l": [
@@ -45631,7 +45802,9 @@
    "sc": "Holy",
    "cs": "changed",
    "ck": "r",
-   "cd": "Power infuses the target's party, increasing their Shadow resistance by 60 for 20 min."
+   "cd": "Power infuses the target's party, increasing their Shadow resistance by 60 for 20 min.",
+   "nt": 2,
+   "ns": "book"
   },
   "Priest|Psychic Scream|Rank 1": {
    "l": [
@@ -46140,7 +46313,9 @@
    "sc": "Shadow",
    "cs": "changed",
    "ck": "n",
-   "cd": "The caster is surrounded by shadows. When a spell, melee or ranged attack hits the caster, the attacker will be struck for 20 Shadow damage. Attackers can only be damaged once every few seconds. This damage causes no threat. 3 charges. Lasts 10 min."
+   "cd": "The caster is surrounded by shadows. When a spell, melee or ranged attack hits the caster, the attacker will be struck for 20 Shadow damage. Attackers can only be damaged once every few seconds. This damage causes no threat. 3 charges. Lasts 10 min.",
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Shadowguard|Rank 2": {
    "l": [
@@ -46308,7 +46483,9 @@
      "scales with 6.7% of spell power (direct)",
      ""
     ]
-   ]
+   ],
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Touch of Weakness|Rank 2": {
    "l": [
@@ -46443,7 +46620,7 @@
    "lv": "Learned at level 25",
    "id": 15286,
    "sc": "Shadow",
-   "fx": "Row 4 of Shadow opens at level 25 (20 with the Legacy perk Talented at 5/5), so that is when the talent can give it. The game files still put the spell itself at level 30.",
+   "fx": "You can take it at level 25, when row 4 of Shadow opens (20 with the Legacy perk Talented at 5/5).",
    "nt": 3,
    "cs": "changed",
    "ck": "r",
@@ -46481,7 +46658,7 @@
    "r": "",
    "lv": "",
    "id": 1293712,
-   "fx": "Mail joins the list at level 40, per the beta client's files."
+   "fx": "Mail joins the list at level 40."
   },
   "Shaman|Block|Passive": {
    "l": [
@@ -46910,7 +47087,9 @@
    "lv": "Learned at level 6",
    "id": 2484,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "Its global cooldown is 1 sec now, in Classic 1.5 sec."
   },
   "Shaman|Fire Nova|Rank 1": {
    "l": [
@@ -47165,7 +47344,9 @@
    "id": 29228,
    "co": "21.4% of spell power (direct), 10% of spell power (per tick)",
    "sc": "Fire",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "book"
   },
   "Shaman|Frost Shock|Rank 1": {
    "l": [
@@ -47818,7 +47999,9 @@
      "scales with 5.2% of spell power (direct)",
      ""
     ]
-   ]
+   ],
+   "nt": 2,
+   "ns": "quest"
   },
   "Shaman|Searing Totem|Rank 2": {
    "l": [
@@ -48007,7 +48190,9 @@
    "lv": "Learned at level 8",
    "id": 5730,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "Its global cooldown is 1 sec now, in Classic 1.5 sec."
   },
   "Shaman|Stoneclaw Totem|Rank 2": {
    "l": [
@@ -48031,7 +48216,9 @@
    "lv": "Learned at level 18",
    "id": 6390,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "Its global cooldown is 1 sec now, in Classic 1.5 sec."
   },
   "Shaman|Stoneclaw Totem|Rank 3": {
    "l": [
@@ -48055,7 +48242,9 @@
    "lv": "Learned at level 28",
    "id": 6391,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "Its global cooldown is 1 sec now, in Classic 1.5 sec."
   },
   "Shaman|Stoneclaw Totem|Rank 4": {
    "l": [
@@ -48079,7 +48268,9 @@
    "lv": "Learned at level 38",
    "id": 6392,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "Its global cooldown is 1 sec now, in Classic 1.5 sec."
   },
   "Shaman|Stoneclaw Totem|Rank 5": {
    "l": [
@@ -48103,7 +48294,9 @@
    "lv": "Learned at level 48",
    "id": 10427,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "Its global cooldown is 1 sec now, in Classic 1.5 sec."
   },
   "Shaman|Stoneclaw Totem|Rank 6": {
    "l": [
@@ -48127,7 +48320,9 @@
    "lv": "Learned at level 58",
    "id": 10428,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "Its global cooldown is 1 sec now, in Classic 1.5 sec."
   },
   "Shaman|Totemic Recall|": {
    "l": [
@@ -48795,7 +48990,9 @@
    "sc": "Nature",
    "cs": "changed",
    "ck": "r",
-   "cd": "Summons a Grace of Air Totem with 5 health at the feet of the caster. The totem increases the agility of party members within 20 yards by 77. Lasts 2 min."
+   "cd": "Summons a Grace of Air Totem with 5 health at the feet of the caster. The totem increases the agility of party members within 20 yards by 77. Lasts 2 min.",
+   "nt": 2,
+   "ns": "book"
   },
   "Shaman|Grounding Totem|": {
    "l": [
@@ -48819,7 +49016,9 @@
    "lv": "Learned at level 30",
    "id": 8177,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "It covers party members within 30 yards now, in Classic within 20. Its global cooldown is 1 sec, in Classic 1.5 sec."
   },
   "Shaman|Lightning Shield|Rank 1": {
    "l": [
@@ -49266,7 +49465,9 @@
    "lv": "Learned at level 34",
    "id": 6495,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "Its global cooldown is 1 sec now, in Classic 1.5 sec."
   },
   "Shaman|Stoneskin Totem|Rank 1": {
    "l": [
@@ -49292,7 +49493,9 @@
    "sc": "Nature",
    "cs": "changed",
    "ck": "r",
-   "cd": "Summons a Stoneskin Totem with 5 health at the feet of the caster. The totem protects party members within 20 yards, reducing melee damage taken by 4. Lasts 2 min."
+   "cd": "Summons a Stoneskin Totem with 5 health at the feet of the caster. The totem protects party members within 20 yards, reducing melee damage taken by 4. Lasts 2 min.",
+   "nt": 2,
+   "ns": "quest"
   },
   "Shaman|Stoneskin Totem|Rank 2": {
    "l": [
@@ -49442,7 +49645,7 @@
    "lv": "Learned at level 25",
    "id": 17364,
    "sc": "Physical",
-   "fx": "Row 4 of Enhancement opens at level 25 (20 with the Legacy perk Talented at 5/5), so that is when the talent can give it. The game files still put the spell itself at level 40.",
+   "fx": "You can take it at level 25, when row 4 of Enhancement opens (20 with the Legacy perk Talented at 5/5).",
    "nt": 3,
    "cs": "changed",
    "ck": "r",
@@ -49586,7 +49789,9 @@
    "sc": "Nature",
    "cs": "changed",
    "ck": "r",
-   "cd": "Summons a Strength of Earth Totem with 5 health at the feet of the caster. The totem increases the strength of party members within 20 yards by 77. Lasts 2 min."
+   "cd": "Summons a Strength of Earth Totem with 5 health at the feet of the caster. The totem increases the strength of party members within 20 yards by 77. Lasts 2 min.",
+   "nt": 2,
+   "ns": "book"
   },
   "Shaman|Totemic Call|": {
    "l": [
@@ -50159,7 +50364,9 @@
    "sc": "Frost",
    "cs": "changed",
    "ck": "n",
-   "cd": "Summons a Healing Stream Totem with 5 health at the feet of the caster for 1 min that heals group members within 20 yards for 6 every 2 seconds."
+   "cd": "Summons a Healing Stream Totem with 5 health at the feet of the caster for 1 min that heals group members within 20 yards for 6 every 2 seconds.",
+   "nt": 2,
+   "ns": "quest"
   },
   "Shaman|Healing Stream Totem|Rank 2": {
    "l": [
@@ -50519,7 +50726,9 @@
    "sc": "Nature",
    "cs": "changed",
    "ck": "n",
-   "cd": "Heals a friendly target for 1,620 to 1,850."
+   "cd": "Heals a friendly target for 1,620 to 1,850.",
+   "nt": 2,
+   "ns": "book"
   },
   "Shaman|Lesser Healing Wave|Rank 1": {
    "l": [
@@ -50906,8 +51115,8 @@
    "lv": "Learned at level 58",
    "id": 1325256,
    "sc": "Frost",
-   "cs": "note",
-   "cn": "Rank 4 is a new spell id since build 70425, with Classic's top rank numbers: level 58, 290 mana every 3 seconds, 60 Mana. Its reach is 30 yards, where Classic's was 20."
+   "cs": "new",
+   "cn": "New in Forever. A new top rank: 363 mana every 3 sec within 30 yards, where Classic's top rank had 290 within 20 yards."
   },
   "Shaman|Nature's Swiftness|": {
    "l": [
@@ -51109,7 +51318,7 @@
    "r": "",
    "lv": "",
    "id": 5019,
-   "fx": "With a wand equipped, the game shows the wand's speed as a cooldown and no Requires Wands line. Since build 70425 you stand still for 0.5 sec before it shoots (Blizzard's 15 Oct notes)."
+   "fx": "With a wand on, the game shows the wand's speed as a cooldown. You stand still for 0.5 sec before it shoots (Blizzard's 15 Oct notes)."
   },
   "Mage|Comprehend Scroll|": {
    "l": [
@@ -51272,9 +51481,9 @@
      ""
     ]
    ],
-   "d": "Blasts the target with energy, dealing 34 to 38 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+   "d": "Blasts the target with energy, dealing 37 to 43 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 20",
    "id": 400574,
@@ -51294,9 +51503,9 @@
      ""
     ]
    ],
-   "d": "Blasts the target with energy, dealing 78 to 90 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+   "d": "Blasts the target with energy, dealing 89 to 103 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 30",
    "id": 1239696,
@@ -51315,9 +51524,9 @@
      ""
     ]
    ],
-   "d": "Blasts the target with energy, dealing 101 to 117 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+   "d": "Blasts the target with energy, dealing 114 to 132 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 40",
    "id": 1239697,
@@ -51336,9 +51545,9 @@
      ""
     ]
    ],
-   "d": "Blasts the target with energy, dealing 165 to 191 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+   "d": "Blasts the target with energy, dealing 190 to 218 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 50",
    "id": 1239699,
@@ -51357,9 +51566,9 @@
      ""
     ]
    ],
-   "d": "Blasts the target with energy, dealing 218 to 254 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+   "d": "Blasts the target with energy, dealing 249 to 289 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 60",
    "id": 1239700,
@@ -51661,9 +51870,9 @@
      ""
     ]
    ],
-   "d": "Launches Arcane Missiles at the enemy, causing 24 Arcane damage each second for 3 sec.",
+   "d": "Launches Arcane Missiles at the enemy, causing 27 Arcane damage each second for 3 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 8",
    "id": 5143,
@@ -51691,9 +51900,9 @@
      ""
     ]
    ],
-   "d": "Launches Arcane Missiles at the enemy, causing 35 Arcane damage each second for 4 sec.",
+   "d": "Launches Arcane Missiles at the enemy, causing 39 Arcane damage each second for 4 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 16",
    "id": 5144,
@@ -51721,9 +51930,9 @@
      ""
     ]
    ],
-   "d": "Launches Arcane Missiles at the enemy, causing 48 Arcane damage each second for 5 sec.",
+   "d": "Launches Arcane Missiles at the enemy, causing 55 Arcane damage each second for 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 24",
    "id": 5145,
@@ -51751,9 +51960,9 @@
      ""
     ]
    ],
-   "d": "Launches Arcane Missiles at the enemy, causing 68 Arcane damage each second for 5 sec.",
+   "d": "Launches Arcane Missiles at the enemy, causing 77 Arcane damage each second for 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 32",
    "id": 8416,
@@ -51781,9 +51990,9 @@
      ""
     ]
    ],
-   "d": "Launches Arcane Missiles at the enemy, causing 97 Arcane damage each second for 5 sec.",
+   "d": "Launches Arcane Missiles at the enemy, causing 110 Arcane damage each second for 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 40",
    "id": 8417,
@@ -51811,9 +52020,9 @@
      ""
     ]
    ],
-   "d": "Launches Arcane Missiles at the enemy, causing 133 Arcane damage each second for 5 sec.",
+   "d": "Launches Arcane Missiles at the enemy, causing 150 Arcane damage each second for 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 48",
    "id": 10211,
@@ -51841,9 +52050,9 @@
      ""
     ]
    ],
-   "d": "Launches Arcane Missiles at the enemy, causing 174 Arcane damage each second for 5 sec.",
+   "d": "Launches Arcane Missiles at the enemy, causing 197 Arcane damage each second for 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 56",
    "id": 10212,
@@ -51871,9 +52080,9 @@
      ""
     ]
    ],
-   "d": "Launches Arcane Missiles at the enemy, causing 209 Arcane damage each second for 5 sec.",
+   "d": "Launches Arcane Missiles at the enemy, causing 236 Arcane damage each second for 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 56",
    "id": 25345,
@@ -51906,9 +52115,8 @@
    "id": 12042,
    "sc": "Arcane",
    "nt": 3,
-   "cs": "changed",
-   "ck": "r",
-   "cd": "When activated, your spells deal 30% more damage while costing 30% more mana to cast. This effect lasts 15 sec."
+   "cs": "same",
+   "cx": "Its talent needs Presence of Mind now, in Classic Arcane Instability, and it raises the cost of Arcane Missiles too now."
   },
   "Mage|Arcane Wrath|Rank 1": {
    "l": [
@@ -51921,9 +52129,9 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "Launches a projectile of pure Arcane energy at the enemy target, causing 122 to 146 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
+   "d": "Launches a projectile of pure Arcane energy at the enemy target, causing 146 to 174 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 25",
    "id": 1326079,
@@ -51943,9 +52151,9 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "Launches a projectile of pure Arcane energy at the enemy target, causing 193 to 231 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
+   "d": "Launches a projectile of pure Arcane energy at the enemy target, causing 230 to 274 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 36",
    "id": 1326080,
@@ -51964,9 +52172,9 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "Launches a projectile of pure Arcane energy at the enemy target, causing 296 to 356 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
+   "d": "Launches a projectile of pure Arcane energy at the enemy target, causing 352 to 424 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 48",
    "id": 1326081,
@@ -51985,9 +52193,9 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "Launches a projectile of pure Arcane energy at the enemy target, causing 406 to 496 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
+   "d": "Launches a projectile of pure Arcane energy at the enemy target, causing 483 to 591 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 60",
    "id": 1326082,
@@ -52013,9 +52221,8 @@
    "lv": "Learned at level 20",
    "id": 1953,
    "sc": "Arcane",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Teleports the caster 20 yards forward, unless something is in the way. Also frees the caster from stuns and bonds."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Mage|Conjure Food|Rank 1": {
    "l": [
@@ -53080,7 +53287,7 @@
    "lv": "Learned at level 50",
    "id": 1297659,
    "sc": "Arcane",
-   "fx": "The game files give this one to Alliance races only, the same list as Teleport: Stormwind. Not yet checked on a Horde character.",
+   "fx": "For Alliance Mages only, like Teleport: Stormwind.",
    "nt": 4,
    "cs": "new"
   },
@@ -53380,9 +53587,9 @@
      "8 sec cooldown"
     ]
    ],
-   "d": "Blasts the enemy for 27 to 35 Fire damage.",
+   "d": "Blasts the enemy for 30 to 38 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 6",
    "id": 2136,
@@ -53391,6 +53598,7 @@
    "fx": "Blizzard's 2 Nov notes: its 8 sec cooldown is shared with Ice Lance.",
    "cs": "changed",
    "ck": "n",
+   "cd": "Blasts the enemy for 27 to 35 Fire damage.",
    "cc": "20.4% of spell power (direct)",
    "cl": [
     [
@@ -53410,9 +53618,9 @@
      "8 sec cooldown"
     ]
    ],
-   "d": "Blasts the enemy for 57 to 69 Fire damage.",
+   "d": "Blasts the enemy for 61 to 75 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 14",
    "id": 2137,
@@ -53441,9 +53649,9 @@
      "8 sec cooldown"
     ]
    ],
-   "d": "Blasts the enemy for 97 to 117 Fire damage.",
+   "d": "Blasts the enemy for 105 to 127 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 22",
    "id": 2138,
@@ -53465,9 +53673,9 @@
      "8 sec cooldown"
     ]
    ],
-   "d": "Blasts the enemy for 157 to 187 Fire damage.",
+   "d": "Blasts the enemy for 172 to 204 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 30",
    "id": 8412,
@@ -53489,9 +53697,9 @@
      "8 sec cooldown"
     ]
    ],
-   "d": "Blasts the enemy for 226 to 268 Fire damage.",
+   "d": "Blasts the enemy for 246 to 292 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 38",
    "id": 8413,
@@ -53513,9 +53721,9 @@
      "8 sec cooldown"
     ]
    ],
-   "d": "Blasts the enemy for 316 to 372 Fire damage.",
+   "d": "Blasts the enemy for 344 to 406 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 46",
    "id": 10197,
@@ -53537,9 +53745,9 @@
      "8 sec cooldown"
     ]
    ],
-   "d": "Blasts the enemy for 417 to 489 Fire damage.",
+   "d": "Blasts the enemy for 453 to 533 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 54",
    "id": 10199,
@@ -53671,9 +53879,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 14 to 22 Fire damage and an additional 2 Fire damage over 4 sec.",
+   "d": "Hurls a fiery ball that causes 16 to 24 Fire damage and an additional 2 Fire damage over 4 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 1",
    "id": 133,
@@ -53681,7 +53889,6 @@
    "sc": "Fire",
    "cs": "changed",
    "ck": "n",
-   "cd": "Hurls a fiery ball that causes 16 to 24 Fire damage and an additional 2 Fire damage over 4 sec.",
    "cc": "12.3% of spell power (direct)",
    "cl": [
     [
@@ -53701,9 +53908,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 27 to 39 Fire damage and an additional 3 Fire damage over 6 sec.",
+   "d": "Hurls a fiery ball that causes 30 to 44 Fire damage and an additional 3 Fire damage over 6 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 6",
    "id": 143,
@@ -53731,9 +53938,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 45 to 61 Fire damage and an additional 6 Fire damage over 6 sec.",
+   "d": "Hurls a fiery ball that causes 51 to 69 Fire damage and an additional 6 Fire damage over 6 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 12",
    "id": 145,
@@ -53761,9 +53968,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 68 to 92 Fire damage and an additional 12 Fire damage over 8 sec.",
+   "d": "Hurls a fiery ball that causes 77 to 105 Fire damage and an additional 12 Fire damage over 8 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 18",
    "id": 3140,
@@ -53791,9 +53998,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 107 to 143 Fire damage and an additional 16 Fire damage over 8 sec.",
+   "d": "Hurls a fiery ball that causes 122 to 162 Fire damage and an additional 16 Fire damage over 8 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 24",
    "id": 8400,
@@ -53814,9 +54021,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 138 to 182 Fire damage and an additional 24 Fire damage over 8 sec.",
+   "d": "Hurls a fiery ball that causes 156 to 206 Fire damage and an additional 24 Fire damage over 8 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 30",
    "id": 8401,
@@ -53837,9 +54044,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 171 to 221 Fire damage and an additional 24 Fire damage over 8 sec.",
+   "d": "Hurls a fiery ball that causes 192 to 250 Fire damage and an additional 24 Fire damage over 8 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 36",
    "id": 8402,
@@ -53860,9 +54067,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 212 to 274 Fire damage and an additional 32 Fire damage over 8 sec.",
+   "d": "Hurls a fiery ball that causes 241 to 311 Fire damage and an additional 32 Fire damage over 8 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 42",
    "id": 10148,
@@ -53883,9 +54090,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 271 to 347 Fire damage and an additional 40 Fire damage over 8 sec.",
+   "d": "Hurls a fiery ball that causes 306 to 392 Fire damage and an additional 40 Fire damage over 8 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 48",
    "id": 10149,
@@ -53906,9 +54113,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 338 to 430 Fire damage and an additional 48 Fire damage over 8 sec.",
+   "d": "Hurls a fiery ball that causes 383 to 487 Fire damage and an additional 48 Fire damage over 8 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 54",
    "id": 10150,
@@ -53929,9 +54136,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 397 to 505 Fire damage and an additional 56 Fire damage over 8 sec.",
+   "d": "Hurls a fiery ball that causes 448 to 572 Fire damage and an additional 56 Fire damage over 8 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 60",
    "id": 10151,
@@ -53952,9 +54159,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 425 to 541 Fire damage and an additional 60 Fire damage over 8 sec.",
+   "d": "Hurls a fiery ball that causes 480 to 612 Fire damage and an additional 60 Fire damage over 8 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 60",
    "id": 25306,
@@ -54219,9 +54426,9 @@
      ""
     ]
    ],
-   "d": "Hurls an immense fiery boulder that causes 101 to 131 Fire damage and an additional 44 Fire damage over 12 sec.",
+   "d": "Hurls an immense fiery boulder that causes 111 to 145 Fire damage and an additional 44 Fire damage over 12 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 20",
    "id": 11366,
@@ -54243,9 +54450,9 @@
      ""
     ]
    ],
-   "d": "Hurls an immense fiery boulder that causes 126 to 162 Fire damage and an additional 56 Fire damage over 12 sec.",
+   "d": "Hurls an immense fiery boulder that causes 140 to 180 Fire damage and an additional 56 Fire damage over 12 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 24",
    "id": 12505,
@@ -54266,9 +54473,9 @@
      ""
     ]
    ],
-   "d": "Hurls an immense fiery boulder that causes 179 to 227 Fire damage and an additional 76 Fire damage over 12 sec.",
+   "d": "Hurls an immense fiery boulder that causes 199 to 251 Fire damage and an additional 76 Fire damage over 12 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 30",
    "id": 12522,
@@ -54289,9 +54496,9 @@
      ""
     ]
    ],
-   "d": "Hurls an immense fiery boulder that causes 230 to 288 Fire damage and an additional 100 Fire damage over 12 sec.",
+   "d": "Hurls an immense fiery boulder that causes 255 to 321 Fire damage and an additional 100 Fire damage over 12 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 36",
    "id": 12523,
@@ -54312,9 +54519,9 @@
      ""
     ]
    ],
-   "d": "Hurls an immense fiery boulder that causes 291 to 363 Fire damage and an additional 124 Fire damage over 12 sec.",
+   "d": "Hurls an immense fiery boulder that causes 323 to 403 Fire damage and an additional 124 Fire damage over 12 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 42",
    "id": 12524,
@@ -54335,9 +54542,9 @@
      ""
     ]
    ],
-   "d": "Hurls an immense fiery boulder that causes 368 to 456 Fire damage and an additional 152 Fire damage over 12 sec.",
+   "d": "Hurls an immense fiery boulder that causes 407 to 505 Fire damage and an additional 152 Fire damage over 12 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 48",
    "id": 12525,
@@ -54358,9 +54565,9 @@
      ""
     ]
    ],
-   "d": "Hurls an immense fiery boulder that causes 448 to 554 Fire damage and an additional 184 Fire damage over 12 sec.",
+   "d": "Hurls an immense fiery boulder that causes 497 to 615 Fire damage and an additional 184 Fire damage over 12 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 54",
    "id": 12526,
@@ -54381,9 +54588,9 @@
      ""
     ]
    ],
-   "d": "Hurls an immense fiery boulder that causes 520 to 646 Fire damage and an additional 212 Fire damage over 12 sec.",
+   "d": "Hurls an immense fiery boulder that causes 577 to 717 Fire damage and an additional 212 Fire damage over 12 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 60",
    "id": 18809,
@@ -54404,9 +54611,9 @@
      ""
     ]
    ],
-   "d": "Scorch the enemy for 38 to 46 Fire damage.",
+   "d": "Scorch the enemy for 43 to 51 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 22",
    "id": 2948,
@@ -54427,9 +54634,9 @@
      ""
     ]
    ],
-   "d": "Scorch the enemy for 54 to 64 Fire damage.",
+   "d": "Scorch the enemy for 60 to 72 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 28",
    "id": 8444,
@@ -54450,9 +54657,9 @@
      ""
     ]
    ],
-   "d": "Scorch the enemy for 67 to 79 Fire damage.",
+   "d": "Scorch the enemy for 74 to 88 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 34",
    "id": 8445,
@@ -54473,9 +54680,9 @@
      ""
     ]
    ],
-   "d": "Scorch the enemy for 89 to 105 Fire damage.",
+   "d": "Scorch the enemy for 100 to 118 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 40",
    "id": 8446,
@@ -54496,9 +54703,9 @@
      ""
     ]
    ],
-   "d": "Scorch the enemy for 111 to 131 Fire damage.",
+   "d": "Scorch the enemy for 125 to 147 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 46",
    "id": 10205,
@@ -54519,9 +54726,9 @@
      ""
     ]
    ],
-   "d": "Scorch the enemy for 143 to 169 Fire damage.",
+   "d": "Scorch the enemy for 159 to 189 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 52",
    "id": 10206,
@@ -54542,9 +54749,9 @@
      ""
     ]
    ],
-   "d": "Scorch the enemy for 166 to 196 Fire damage.",
+   "d": "Scorch the enemy for 186 to 218 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 58",
    "id": 10207,
@@ -54707,9 +54914,8 @@
    "id": 12472,
    "sc": "Physical",
    "nt": 3,
-   "cs": "changed",
-   "ck": "r",
-   "cd": "When activated, this spell finishes the cooldown on all of your Frost spells."
+   "cs": "same",
+   "cx": "The spell does the same. Its talent is in Frost row 5 now, in Classic row 3."
   },
   "Mage|Cone of Cold|Rank 1": {
    "l": [
@@ -54802,6 +55008,29 @@
    "cs": "changed",
    "ck": "r",
    "cd": "Targets in a cone in front of the caster take 270 to 296 Frost damage and are slowed by 50% for 8 sec."
+  },
+  "Mage|Cone of Cold|Rank 5": {
+   "l": [
+    [
+     "555 Mana",
+     ""
+    ],
+    [
+     "Instant",
+     "10 sec cooldown"
+    ]
+   ],
+   "d": "Targets in a cone in front of the caster take 328 to 358 Frost damage and are slowed by 40% for 6 sec. The first 4 targets hit by this cone are slowed by an additional 10% for an additional 3 sec.",
+   "s": "beta",
+   "src": "game client 1.60.1.71619",
+   "r": "",
+   "lv": "Learned at level 58",
+   "id": 10161,
+   "co": "12.9% of spell power (direct)",
+   "sc": "Frost",
+   "cs": "changed",
+   "ck": "r",
+   "cd": "Targets in a cone in front of the caster take 338 to 368 Frost damage and are slowed by 50% for 8 sec."
   },
   "Mage|Frost Armor|Rank 1": {
    "l": [
@@ -55694,7 +55923,7 @@
    "r": "",
    "lv": "",
    "id": 5019,
-   "fx": "With a wand equipped, the game shows the wand's speed as a cooldown and no Requires Wands line. Since build 70425 you stand still for 0.5 sec before it shoots (Blizzard's 15 Oct notes)."
+   "fx": "With a wand on, the game shows the wand's speed as a cooldown. You stand still for 0.5 sec before it shoots (Blizzard's 15 Oct notes)."
   },
   "Warlock|Armor Proficiency|Passive": {
    "l": [
@@ -55754,9 +55983,8 @@
    "id": 18288,
    "sc": "Shadow",
    "nt": 3,
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Increases the effect of your next Curse of Weakness or Curse of Agony by 50%, or your next Curse of Exhaustion by 20%. Lasts 30 sec."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Bane of Agony|Rank 1": {
    "l": [
@@ -56182,7 +56410,9 @@
      "scales with 16.7% of spell power (per tick)",
      ""
     ]
-   ]
+   ],
+   "nt": 2,
+   "ns": "book"
   },
   "Warlock|Curse of Exhaustion|": {
    "l": [
@@ -56314,7 +56544,7 @@
    "id": 440892,
    "sc": "Shadow",
    "cs": "new",
-   "cn": "New in Forever. A new low rank. Classic's Curse of the Elements began at level 32, which is Forever's rank 2."
+   "cn": "New in Forever. A new low rank. Classic's Curse of the Elements began at level 32. That rank is Forever's rank 2, at level 30."
   },
   "Warlock|Curse of the Elements|Rank 2": {
    "l": [
@@ -56400,9 +56630,8 @@
    "lv": "Learned at level 26",
    "id": 1714,
    "sc": "Shadow",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Forces the target to speak in Demonic, slowing the casting time of all spells by 50%. Only one Curse per Warlock can be active on any one target. Lasts 30 sec."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Curse of Tongues|Rank 2": {
    "l": [
@@ -56422,9 +56651,8 @@
    "lv": "Learned at level 50",
    "id": 11719,
    "sc": "Shadow",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Forces the target to speak in Demonic, slowing the casting time of all spells by 60%. Only one Curse per Warlock can be active on any one target. Lasts 30 sec."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Curse of Weakness|Rank 1": {
    "l": [
@@ -57804,9 +58032,8 @@
    "lv": "Learned at level 20",
    "id": 706,
    "sc": "Shadow",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Protects the caster, increasing armor by 210, Shadow resistance by 3 and restores 7 health every 5 sec. for 30 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Demon Armor|Rank 2": {
    "l": [
@@ -57826,9 +58053,8 @@
    "lv": "Learned at level 30",
    "id": 1086,
    "sc": "Shadow",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Protects the caster, increasing armor by 300, Shadow resistance by 6 and restores 9 health every 5 sec. for 30 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Demon Armor|Rank 3": {
    "l": [
@@ -57848,9 +58074,8 @@
    "lv": "Learned at level 40",
    "id": 11733,
    "sc": "Shadow",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Protects the caster, increasing armor by 390, Shadow resistance by 9 and restores 11 health every 5 sec. for 30 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Demon Armor|Rank 4": {
    "l": [
@@ -57870,9 +58095,8 @@
    "lv": "Learned at level 50",
    "id": 11734,
    "sc": "Shadow",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Protects the caster, increasing armor by 480, Shadow resistance by 12 and restores 13 health every 5 sec. for 30 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Demon Armor|Rank 5": {
    "l": [
@@ -57892,9 +58116,8 @@
    "lv": "Learned at level 60",
    "id": 11735,
    "sc": "Shadow",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Protects the caster, increasing armor by 570, Shadow resistance by 15 and restores 15 health every 5 sec. for 30 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Demon Skin|Rank 1": {
    "l": [
@@ -57914,9 +58137,8 @@
    "lv": "Learned at level 1",
    "id": 687,
    "sc": "Shadow",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Protects the caster, increasing armor by 40 and restores 3 Health per 5 sec. for 30 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Demon Skin|Rank 2": {
    "l": [
@@ -57936,9 +58158,8 @@
    "lv": "Learned at level 10",
    "id": 696,
    "sc": "Shadow",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Protects the caster, increasing armor by 120 and restores 5 Health per 5 sec. for 30 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Demonic Sacrifice|": {
    "l": [
@@ -58286,7 +58507,9 @@
    "id": 1122,
    "co": "100% of spell power (direct)",
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Warlock|Ritual of Doom|": {
    "l": [
@@ -58310,7 +58533,9 @@
    "lv": "Learned at level 60",
    "id": 18540,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Warlock|Ritual of Summoning|": {
    "l": [
@@ -58430,7 +58655,9 @@
    "lv": "Learned at level 60",
    "id": 28610,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "book"
   },
   "Warlock|Soul Link|": {
    "l": [
@@ -58451,9 +58678,8 @@
    "id": 19028,
    "sc": "Shadow",
    "nt": 3,
-   "cs": "changed",
-   "ck": "r",
-   "cd": "When active, 30% of all damage taken by the caster is taken by your Imp, Voidwalker, Succubus, Incubus, or Felhunter demon instead. In addition, both the demon and master will inflict 3% more damage. Lasts as long as the demon is active."
+   "cs": "same",
+   "cx": "The spell does the same. Its talent is in Demonology row 5 now, in Classic row 7."
   },
   "Warlock|Subjugate Demon|Rank 1": {
    "l": [
@@ -58549,7 +58775,9 @@
    "lv": "Learned at level 30",
    "id": 691,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Warlock|Summon Imp|Summon": {
    "l": [
@@ -58593,7 +58821,9 @@
    "lv": "Learned at level 20",
    "id": 713,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Warlock|Summon Succubus|Summon": {
    "l": [
@@ -58617,7 +58847,9 @@
    "lv": "Learned at level 20",
    "id": 712,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Warlock|Summon Voidwalker|Summon": {
    "l": [
@@ -58641,7 +58873,9 @@
    "lv": "Learned at level 10",
    "id": 697,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Warlock|Unending Breath|": {
    "l": [
@@ -59086,7 +59320,9 @@
    "sc": "Fire",
    "cs": "changed",
    "ck": "n",
-   "cd": "Burns the enemy for 279 Fire damage and then an additional 510 Fire damage over 15 sec."
+   "cd": "Burns the enemy for 279 Fire damage and then an additional 510 Fire damage over 15 sec.",
+   "nt": 2,
+   "ns": "book"
   },
   "Warlock|Incinerate|Rank 1": {
    "l": [
@@ -59638,7 +59874,9 @@
    "sc": "Shadow",
    "cs": "changed",
    "ck": "n",
-   "cd": "Sends a shadowy bolt at the enemy, causing 482 to 538 Shadow damage."
+   "cd": "Sends a shadowy bolt at the enemy, causing 482 to 538 Shadow damage.",
+   "nt": 2,
+   "ns": "book"
   },
   "Warlock|Shadowburn|Rank 1": {
    "l": [
@@ -60329,9 +60567,8 @@
    "lv": "Learned at level 14",
    "id": 2947,
    "sc": "Fire",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Surrounds the target in a shield of fire. Every strike against the target causes 5 Fire damage to the attacker. Lasts 3 min. The caster cannot cast Fire Shield on himself."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Fire Shield|Rank 2": {
    "l": [
@@ -60355,9 +60592,8 @@
    "lv": "Learned at level 24",
    "id": 8316,
    "sc": "Fire",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Surrounds the target in a shield of fire. Every strike against the target causes 7 Fire damage to the attacker. Lasts 3 min. The caster cannot cast Fire Shield on himself."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Fire Shield|Rank 3": {
    "l": [
@@ -60381,9 +60617,8 @@
    "lv": "Learned at level 34",
    "id": 8317,
    "sc": "Fire",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Surrounds the target in a shield of fire. Every strike against the target causes 9 Fire damage to the attacker. Lasts 3 min. The caster cannot cast Fire Shield on himself."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Fire Shield|Rank 4": {
    "l": [
@@ -60407,9 +60642,8 @@
    "lv": "Learned at level 44",
    "id": 11770,
    "sc": "Fire",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Surrounds the target in a shield of fire. Every strike against the target causes 11 Fire damage to the attacker. Lasts 3 min. The caster cannot cast Fire Shield on himself."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Fire Shield|Rank 5": {
    "l": [
@@ -60433,9 +60667,8 @@
    "lv": "Learned at level 54",
    "id": 11771,
    "sc": "Fire",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Surrounds the target in a shield of fire. Every strike against the target causes 13 Fire damage to the attacker. Lasts 3 min. The caster cannot cast Fire Shield on himself."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Firebolt|Rank 1": {
    "l": [
@@ -60830,9 +61063,8 @@
    "lv": "Learned at level 42",
    "id": 19480,
    "sc": "Shadow",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Increases the stealth detection of all party members within 30 yds of the Felhunter."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Phase Shift|": {
    "l": [
@@ -61380,7 +61612,9 @@
    "lv": "Learned at level 10",
    "id": 3716,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it makes about half again as much threat as in Classic: 70, 115, 190, 320, 450 and 600 at ranks 1 to 6, in Classic 45, 75, 125, 215, 300 and 395."
   },
   "Warlock|Torment|Rank 2": {
    "l": [
@@ -61404,7 +61638,9 @@
    "lv": "Learned at level 20",
    "id": 7809,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it makes about half again as much threat as in Classic: 70, 115, 190, 320, 450 and 600 at ranks 1 to 6, in Classic 45, 75, 125, 215, 300 and 395."
   },
   "Warlock|Torment|Rank 3": {
    "l": [
@@ -61428,7 +61664,9 @@
    "lv": "Learned at level 30",
    "id": 7810,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it makes about half again as much threat as in Classic: 70, 115, 190, 320, 450 and 600 at ranks 1 to 6, in Classic 45, 75, 125, 215, 300 and 395."
   },
   "Warlock|Torment|Rank 4": {
    "l": [
@@ -61452,7 +61690,9 @@
    "lv": "Learned at level 40",
    "id": 7811,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it makes about half again as much threat as in Classic: 70, 115, 190, 320, 450 and 600 at ranks 1 to 6, in Classic 45, 75, 125, 215, 300 and 395."
   },
   "Warlock|Torment|Rank 5": {
    "l": [
@@ -61476,7 +61716,9 @@
    "lv": "Learned at level 50",
    "id": 11774,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it makes about half again as much threat as in Classic: 70, 115, 190, 320, 450 and 600 at ranks 1 to 6, in Classic 45, 75, 125, 215, 300 and 395."
   },
   "Warlock|Torment|Rank 6": {
    "l": [
@@ -61500,7 +61742,9 @@
    "lv": "Learned at level 60",
    "id": 11775,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it makes about half again as much threat as in Classic: 70, 115, 190, 320, 450 and 600 at ranks 1 to 6, in Classic 45, 75, 125, 215, 300 and 395."
   },
   "Druid|Attack|": {
    "l": [],
@@ -62821,7 +63065,9 @@
    "sc": "Arcane",
    "cs": "changed",
    "ck": "n",
-   "cd": "Causes 496 to 584 Arcane damage to the target."
+   "cd": "Causes 496 to 584 Arcane damage to the target.",
+   "nt": 2,
+   "ns": "book"
   },
   "Druid|Teleport: Moonglade|": {
    "l": [
@@ -62841,7 +63087,9 @@
    "lv": "Learned at level 10",
    "id": 18960,
    "sc": "Arcane",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Druid|Thorns|Rank 1": {
    "l": [
@@ -62861,8 +63109,10 @@
    "lv": "Learned at level 6",
    "id": 467,
    "sc": "Nature",
-   "fx": "Since build 70009 Thorns grows with the caster's spell power. The damage shown is the base, with no gear.",
-   "cs": "same"
+   "fx": "Thorns grows with your spell power. The damage shown is with no gear.",
+   "cs": "changed",
+   "ck": "r",
+   "cx": "In Classic its damage did not grow with spell power."
   },
   "Druid|Thorns|Rank 2": {
    "l": [
@@ -62882,8 +63132,10 @@
    "lv": "Learned at level 14",
    "id": 782,
    "sc": "Nature",
-   "fx": "Since build 70009 Thorns grows with the caster's spell power. The damage shown is the base, with no gear.",
-   "cs": "same"
+   "fx": "Thorns grows with your spell power. The damage shown is with no gear.",
+   "cs": "changed",
+   "ck": "r",
+   "cx": "In Classic its damage did not grow with spell power."
   },
   "Druid|Thorns|Rank 3": {
    "l": [
@@ -62903,8 +63155,10 @@
    "lv": "Learned at level 24",
    "id": 1075,
    "sc": "Nature",
-   "fx": "Since build 70009 Thorns grows with the caster's spell power. The damage shown is the base, with no gear.",
-   "cs": "same"
+   "fx": "Thorns grows with your spell power. The damage shown is with no gear.",
+   "cs": "changed",
+   "ck": "r",
+   "cx": "In Classic its damage did not grow with spell power."
   },
   "Druid|Thorns|Rank 4": {
    "l": [
@@ -62924,8 +63178,10 @@
    "lv": "Learned at level 34",
    "id": 8914,
    "sc": "Nature",
-   "fx": "Since build 70009 Thorns grows with the caster's spell power. The damage shown is the base, with no gear.",
-   "cs": "same"
+   "fx": "Thorns grows with your spell power. The damage shown is with no gear.",
+   "cs": "changed",
+   "ck": "r",
+   "cx": "In Classic its damage did not grow with spell power."
   },
   "Druid|Thorns|Rank 5": {
    "l": [
@@ -62945,8 +63201,10 @@
    "lv": "Learned at level 44",
    "id": 9756,
    "sc": "Nature",
-   "fx": "Since build 70009 Thorns grows with the caster's spell power. The damage shown is the base, with no gear.",
-   "cs": "same"
+   "fx": "Thorns grows with your spell power. The damage shown is with no gear.",
+   "cs": "changed",
+   "ck": "r",
+   "cx": "In Classic its damage did not grow with spell power."
   },
   "Druid|Thorns|Rank 6": {
    "l": [
@@ -62966,8 +63224,10 @@
    "lv": "Learned at level 54",
    "id": 9910,
    "sc": "Nature",
-   "fx": "Since build 70009 Thorns grows with the caster's spell power. The damage shown is the base, with no gear.",
-   "cs": "same"
+   "fx": "Thorns grows with your spell power. The damage shown is with no gear.",
+   "cs": "changed",
+   "ck": "r",
+   "cx": "In Classic its damage did not grow with spell power."
   },
   "Druid|Wrath|Rank 1": {
    "l": [
@@ -63268,7 +63528,9 @@
    "sc": "Physical",
    "nt": 2,
    "ns": "quest",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can drink potions, use racial abilities and open most doors without leaving it now. In Classic you had to shift out first."
   },
   "Druid|Bash|Rank 1": {
    "l": [
@@ -63566,7 +63828,9 @@
    "lv": "Learned at level 28",
    "id": 8998,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it takes twice as much off your threat as in Classic: 480, 780 and 1,200 at ranks 1 to 3, in Classic 240, 390 and 600."
   },
   "Druid|Cower|Rank 2": {
    "l": [
@@ -63590,7 +63854,9 @@
    "lv": "Learned at level 40",
    "id": 9000,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it takes twice as much off your threat as in Classic: 480, 780 and 1,200 at ranks 1 to 3, in Classic 240, 390 and 600."
   },
   "Druid|Cower|Rank 3": {
    "l": [
@@ -63614,7 +63880,9 @@
    "lv": "Learned at level 52",
    "id": 9892,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it takes twice as much off your threat as in Classic: 480, 780 and 1,200 at ranks 1 to 3, in Classic 240, 390 and 600."
   },
   "Druid|Dash|Rank 1": {
    "l": [
@@ -64050,7 +64318,9 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "n",
-   "cd": "Finishing move that causes damage per combo point and converts each extra point of energy into 2.7 additional damage. Damage is increased by your Attack Power. 1 point : 199-259 damage 2 points: 346-406 damage 3 points: 493-553 damage 4 points: 640-700 damage 5 points: 787-847 damage"
+   "cd": "Finishing move that causes damage per combo point and converts each extra point of energy into 2.7 additional damage. Damage is increased by your Attack Power. 1 point : 199-259 damage 2 points: 346-406 damage 3 points: 493-553 damage 4 points: 640-700 damage 5 points: 787-847 damage",
+   "nt": 2,
+   "ns": "book"
   },
   "Druid|Frenzied Regeneration|": {
    "l": [
@@ -64072,7 +64342,8 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "r",
-   "cd": "Converts up to 10 rage per second into health for 10 sec. Each point of rage is converted into 10 health."
+   "cd": "Converts up to 10 rage per second into health for 10 sec. Each point of rage is converted into 20 health.",
+   "cx": "Classic's had 3 ranks. The Classic numbers here are its last rank's, learned at level 56."
   },
   "Druid|Growl|": {
    "l": [
@@ -64111,7 +64382,9 @@
      "Requires Bear Form, Dire Bear Form",
      ""
     ]
-   ]
+   ],
+   "nt": 2,
+   "ns": "quest"
   },
   "Druid|Lacerate|Rank 1": {
    "l": [
@@ -64256,7 +64529,11 @@
    "lv": "Learned at level 10",
    "id": 6807,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Your weapon's damage counts in the swing now. In Classic it did not count in the bear forms.",
+   "nt": 2,
+   "ns": "quest"
   },
   "Druid|Maul|Rank 2": {
    "l": [
@@ -64280,7 +64557,9 @@
    "lv": "Learned at level 18",
    "id": 6808,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Your weapon's damage counts in the swing now. In Classic it did not count in the bear forms."
   },
   "Druid|Maul|Rank 3": {
    "l": [
@@ -64304,7 +64583,9 @@
    "lv": "Learned at level 26",
    "id": 6809,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Your weapon's damage counts in the swing now. In Classic it did not count in the bear forms."
   },
   "Druid|Maul|Rank 4": {
    "l": [
@@ -64328,7 +64609,9 @@
    "lv": "Learned at level 34",
    "id": 8972,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Your weapon's damage counts in the swing now. In Classic it did not count in the bear forms."
   },
   "Druid|Maul|Rank 5": {
    "l": [
@@ -64352,7 +64635,9 @@
    "lv": "Learned at level 42",
    "id": 9745,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Your weapon's damage counts in the swing now. In Classic it did not count in the bear forms."
   },
   "Druid|Maul|Rank 6": {
    "l": [
@@ -64376,7 +64661,9 @@
    "lv": "Learned at level 50",
    "id": 9880,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Your weapon's damage counts in the swing now. In Classic it did not count in the bear forms."
   },
   "Druid|Maul|Rank 7": {
    "l": [
@@ -64400,7 +64687,9 @@
    "lv": "Learned at level 58",
    "id": 9881,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Your weapon's damage counts in the swing now. In Classic it did not count in the bear forms."
   },
   "Druid|Poised|Passive": {
    "l": [],
@@ -65059,7 +65348,7 @@
    "lv": "Learned at level 20",
    "id": 5221,
    "sc": "Physical",
-   "fx": "Shred deals 200% weapon damage since the launch realms' hotfixes of 3 Nov (it was 155%), as Blizzard's 2 Nov notes said, and Cat Form gets the good of weapon enchants and Weightstones (Blizzard's Class Highlights Part 3, 1:42). Rank 1 has 22 base points in the files where Classic had 24, since it moved to level 20.",
+   "fx": "Weapon enchants and Weightstones work in Cat Form now, so Shred gains from them too (Blizzard's Class Highlights Part 3).",
    "cs": "changed",
    "ck": "n",
    "cd": "Shred the target, causing 225% damage plus 54 to the target. Must be behind the target. Awards 1 combo point."
@@ -65086,7 +65375,7 @@
    "lv": "Learned at level 30",
    "id": 6800,
    "sc": "Physical",
-   "fx": "Shred deals 200% weapon damage since the launch realms' hotfixes of 3 Nov (it was 155%), as Blizzard's 2 Nov notes said, and Cat Form gets the good of weapon enchants and Weightstones (Blizzard's Class Highlights Part 3, 1:42). Rank 1 has 22 base points in the files where Classic had 24, since it moved to level 20.",
+   "fx": "Weapon enchants and Weightstones work in Cat Form now, so Shred gains from them too (Blizzard's Class Highlights Part 3).",
    "cs": "changed",
    "ck": "n",
    "cd": "Shred the target, causing 225% damage plus 72 to the target. Must be behind the target. Awards 1 combo point."
@@ -65113,7 +65402,7 @@
    "lv": "Learned at level 38",
    "id": 8992,
    "sc": "Physical",
-   "fx": "Shred deals 200% weapon damage since the launch realms' hotfixes of 3 Nov (it was 155%), as Blizzard's 2 Nov notes said, and Cat Form gets the good of weapon enchants and Weightstones (Blizzard's Class Highlights Part 3, 1:42). Rank 1 has 22 base points in the files where Classic had 24, since it moved to level 20.",
+   "fx": "Weapon enchants and Weightstones work in Cat Form now, so Shred gains from them too (Blizzard's Class Highlights Part 3).",
    "cs": "changed",
    "ck": "n",
    "cd": "Shred the target, causing 225% damage plus 99 to the target. Must be behind the target. Awards 1 combo point."
@@ -65140,7 +65429,7 @@
    "lv": "Learned at level 46",
    "id": 9829,
    "sc": "Physical",
-   "fx": "Shred deals 200% weapon damage since the launch realms' hotfixes of 3 Nov (it was 155%), as Blizzard's 2 Nov notes said, and Cat Form gets the good of weapon enchants and Weightstones (Blizzard's Class Highlights Part 3, 1:42). Rank 1 has 22 base points in the files where Classic had 24, since it moved to level 20.",
+   "fx": "Weapon enchants and Weightstones work in Cat Form now, so Shred gains from them too (Blizzard's Class Highlights Part 3).",
    "cs": "changed",
    "ck": "n",
    "cd": "Shred the target, causing 225% damage plus 144 to the target. Must be behind the target. Awards 1 combo point."
@@ -65167,7 +65456,7 @@
    "lv": "Learned at level 54",
    "id": 9830,
    "sc": "Physical",
-   "fx": "Shred deals 200% weapon damage since the launch realms' hotfixes of 3 Nov (it was 155%), as Blizzard's 2 Nov notes said, and Cat Form gets the good of weapon enchants and Weightstones (Blizzard's Class Highlights Part 3, 1:42). Rank 1 has 22 base points in the files where Classic had 24, since it moved to level 20.",
+   "fx": "Weapon enchants and Weightstones work in Cat Form now, so Shred gains from them too (Blizzard's Class Highlights Part 3).",
    "cs": "changed",
    "ck": "n",
    "cd": "Shred the target, causing 225% damage plus 180 to the target. Must be behind the target. Awards 1 combo point."
@@ -65195,7 +65484,7 @@
    "id": 779,
    "sc": "Physical",
    "cs": "note",
-   "cn": "Now gains 3% of your attack power, which Classic's Swipe did not (Blizzard's notes for build 70170). The game's tooltip does not show it yet."
+   "cn": "Now adds 3% of your attack power, which the tooltip does not show (Blizzard's 1 Oct notes)."
   },
   "Druid|Swipe|Rank 2": {
    "l": [
@@ -65220,7 +65509,7 @@
    "id": 780,
    "sc": "Physical",
    "cs": "note",
-   "cn": "Now gains 3% of your attack power, which Classic's Swipe did not (Blizzard's notes for build 70170). The game's tooltip does not show it yet."
+   "cn": "Now adds 3% of your attack power, which the tooltip does not show (Blizzard's 1 Oct notes)."
   },
   "Druid|Swipe|Rank 3": {
    "l": [
@@ -65245,7 +65534,7 @@
    "id": 769,
    "sc": "Physical",
    "cs": "note",
-   "cn": "Now gains 3% of your attack power, which Classic's Swipe did not (Blizzard's notes for build 70170). The game's tooltip does not show it yet."
+   "cn": "Now adds 3% of your attack power, which the tooltip does not show (Blizzard's 1 Oct notes)."
   },
   "Druid|Swipe|Rank 4": {
    "l": [
@@ -65270,7 +65559,7 @@
    "id": 9754,
    "sc": "Physical",
    "cs": "note",
-   "cn": "Now gains 3% of your attack power, which Classic's Swipe did not (Blizzard's notes for build 70170). The game's tooltip does not show it yet."
+   "cn": "Now adds 3% of your attack power, which the tooltip does not show (Blizzard's 1 Oct notes)."
   },
   "Druid|Swipe|Rank 5": {
    "l": [
@@ -65295,7 +65584,7 @@
    "id": 9908,
    "sc": "Physical",
    "cs": "note",
-   "cn": "Now gains 3% of your attack power, which Classic's Swipe did not (Blizzard's notes for build 70170). The game's tooltip does not show it yet."
+   "cn": "Now adds 3% of your attack power, which the tooltip does not show (Blizzard's 1 Oct notes)."
   },
   "Druid|Track Humanoids|": {
    "l": [
@@ -65336,8 +65625,8 @@
    "id": 783,
    "sc": "Physical",
    "cs": "changed",
-   "ck": "r",
-   "cd": "Transforms the druid into a travel form, increasing movement speed by 40%. Also protects the caster from Polymorph effects. Only useable outdoors. The act of shapeshifting frees the caster of Polymorph and Movement Impairing effects."
+   "cx": "You can drink potions, use racial abilities and open most doors without leaving it now. In Classic you had to shift out first.",
+   "ck": "r"
   },
   "Druid|Abolish Poison|": {
    "l": [
@@ -65357,7 +65646,9 @@
    "lv": "Learned at level 26",
    "id": 2893,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Moonkin Form now. In Classic you could not."
   },
   "Druid|Cure Poison|": {
    "l": [
@@ -65379,7 +65670,9 @@
    "sc": "Nature",
    "nt": 2,
    "ns": "quest",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Moonkin Form now. In Classic you could not."
   },
   "Druid|Gift of the Wild|Rank 1": {
    "l": [
@@ -65405,7 +65698,9 @@
    "sc": "Nature",
    "cs": "changed",
    "ck": "r",
-   "cd": "Gives the Gift of the Wild to the target's party, increasing armor by 240, all attributes by 10 and all resistances by 15 for 1 hour."
+   "cd": "Gives the Gift of the Wild to the target's party, increasing armor by 240, all attributes by 10 and all resistances by 15 for 1 hour.",
+   "nt": 2,
+   "ns": "book"
   },
   "Druid|Gift of the Wild|Rank 2": {
    "l": [
@@ -65431,7 +65726,9 @@
    "sc": "Nature",
    "cs": "changed",
    "ck": "r",
-   "cd": "Gives the Gift of the Wild to the target's party, increasing armor by 285, all attributes by 12 and all resistances by 20 for 1 hour."
+   "cd": "Gives the Gift of the Wild to the target's party, increasing armor by 285, all attributes by 12 and all resistances by 20 for 1 hour.",
+   "nt": 2,
+   "ns": "book"
   },
   "Druid|Healing Touch|Rank 1": {
    "l": [
@@ -65783,7 +66080,9 @@
      "3.5 sec cast",
      ""
     ]
-   ]
+   ],
+   "nt": 2,
+   "ns": "book"
   },
   "Druid|Innervate|": {
    "l": [
@@ -65803,7 +66102,9 @@
    "lv": "Learned at level 40",
    "id": 29166,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Moonkin Form now. In Classic you could not."
   },
   "Druid|Mark of the Wild|Rank 1": {
    "l": [
@@ -65998,7 +66299,9 @@
    "lv": "Learned at level 20",
    "id": 20484,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Moonkin Form now. In Classic you could not."
   },
   "Druid|Rebirth|Rank 2": {
    "l": [
@@ -66022,7 +66325,9 @@
    "lv": "Learned at level 30",
    "id": 20739,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Moonkin Form now. In Classic you could not."
   },
   "Druid|Rebirth|Rank 3": {
    "l": [
@@ -66046,7 +66351,9 @@
    "lv": "Learned at level 40",
    "id": 20742,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Moonkin Form now. In Classic you could not."
   },
   "Druid|Rebirth|Rank 4": {
    "l": [
@@ -66070,7 +66377,9 @@
    "lv": "Learned at level 50",
    "id": 20747,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Moonkin Form now. In Classic you could not."
   },
   "Druid|Rebirth|Rank 5": {
    "l": [
@@ -66094,7 +66403,9 @@
    "lv": "Learned at level 60",
    "id": 20748,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Moonkin Form now. In Classic you could not."
   },
   "Druid|Regrowth|Rank 1": {
    "l": [
@@ -66674,7 +66985,9 @@
    "sc": "Nature",
    "cs": "changed",
    "ck": "n",
-   "cd": "Heals the target for 888 over 12 sec."
+   "cd": "Heals the target for 888 over 12 sec.",
+   "nt": 2,
+   "ns": "book"
   },
   "Druid|Remove Curse|": {
    "l": [
@@ -67066,7 +67379,7 @@
      ],
      [
       "Cultivation",
-      "Instant. Cultivate a nearby herb, growing a duplicate you can harvest without requiring Herbalism skill. Each herb may only be cultivated once. In play it goes on a 15 min cooldown, though its tooltip shows none.",
+      "Instant, 15 min cooldown. Cultivate a nearby herb, growing a duplicate you can harvest without requiring Herbalism skill. Each herb may only be cultivated once.",
       "inv_misc_flower_01"
      ],
      [
@@ -67129,7 +67442,7 @@
      ],
      [
       "Skysight",
-      "0.5 sec cast, 2 min cooldown. Increases your movement speed by 15% for 15 sec. Used at an elemental convergence it also grants Charged for 1 hour, which raises the bonus to 30%. Charged persists through death and ends when you enter a raid.",
+      "0.5 sec cast, 2 min cooldown. Increases your movement and mounted movement speed by 15% for 30 sec. Used at an elemental convergence it also grants Charged for 1 hour, which raises the bonus to 30%. Charged persists through death and ends when you enter a raid.",
       "ability_skyreach_lens_flare"
      ],
      [
@@ -67206,7 +67519,7 @@
      [
       "Artisan's Precision",
       "Increases hit chance with spells and attacks by 1%.",
-      "ability_marksmanship"
+      "inv_hammer_09"
      ],
      [
       "Big Game Hunter",
@@ -67276,7 +67589,7 @@
      ],
      [
       "Eureka!",
-      "Instant, 2 min cooldown. For 8 sec, your non-periodic damaging abilities cost 10% less (Mana, Rage or Energy) and deal 10% more damage. For Priests, your non-periodic damaging or healing abilities cost 10% less Mana and do 10% more damage or healing. Periodic effects get nothing from it; a channeled spell is not periodic. The Mage's own tooltip is the one that leaves out non-periodic.",
+      "Instant, 2 min cooldown. For 8 sec, your non-periodic damaging abilities cost 10% less (Mana, Rage or Energy) and deal 10% more damage. For Priests, your non-periodic damaging or healing abilities cost 10% less Mana and do 10% more damage or healing. Periodic effects get nothing from it; a channeled spell is not periodic.",
       "inv_gnometoy"
      ]
     ]
@@ -67376,14 +67689,14 @@
      ],
      [
       "Touch of Weakness",
-      "195 Mana, Instant. The next melee attack on the caster will cause 56 Shadow damage and reduce the attacker's melee attack power by the attacker by 204 for 2 min.",
+      "195 Mana, Instant. The next melee attack on the caster will cause 56 Shadow damage and reduce the attacker's melee attack power by 204 for 2 min.",
       "spell_shadow_deadofnight"
      ]
     ],
     "Troll": [
      [
       "Hex of Weakness",
-      "240 Mana, 30 yd range, Instant. Weakens the target enemy, reducing melee attack power by 204 and reducing the effectiveness of any healing by 20%. Lasts 2 min",
+      "240 Mana, 30 yd range, Instant. Weakens the target enemy, reducing melee attack power by 204 and reducing the effectiveness of any healing by 20%. Lasts 2 min.",
       "spell_shadow_fingerofdeath"
      ],
      [
@@ -67399,12 +67712,12 @@
   "Paladin": [
    [
     "Judgement",
-    "Changed: it no longer eats your seal. 10 yd range, 10 sec cooldown. Judging Seal of Fury taunts for 3 sec since the launch realms' hotfix of 30 Oct.",
+    "Changed: it no longer eats your seal. 10 yd range, 10 sec cooldown. Judging Seal of Fury taunts for 3 sec.",
     "spell_holy_righteousfury"
    ],
    [
     "Seal of Fury",
-    "The tank seal: every hit adds Holy damage, and with a shield up an absorb worth half of it. Level 10, ranks to 58.",
+    "The tank seal: every hit adds Holy damage, and with a shield up an absorb worth the same. Level 10, ranks to 58.",
     "spell_holy_retributionaura"
    ],
    [
@@ -67443,17 +67756,17 @@
   "Hunter": [
    [
     "Aimed Shot",
-    "Trainable now, not a talent, and quicker: 2 sec cast (Classic 3), 6 sec cooldown shared with Multi-Shot. Level 20, ranks to 60. A reader caught the cast time on Xaryu's stream.",
+    "Trainable now, not a talent, and quicker: 2 sec cast (Classic 3), 6 sec cooldown shared with Multi-Shot. Level 20, ranks to 60.",
     "inv_spear_07"
    ],
    [
     "Call Owl",
-    "Call Pet is named after your pet. The demo Hunter's read Call Owl.",
+    "Call Pet is named after your pet: with an owl it reads Call Owl.",
     "ability_hunter_beastcall"
    ],
    [
     "Aspect of the Beast",
-    "Changed: rank 1 makes you untrackable and adds 50 melee attack power (Classic: untrackable only). Spotted by a reader on Xaryu's stream.",
+    "Changed: untrackable as in Classic, and it adds melee attack power now, 50 at rank 1 (level 30) up to 110 at rank 4 (level 60).",
     "ability_mount_pinktiger"
    ]
   ],
@@ -67480,7 +67793,7 @@
    ],
    [
     "Teleport: Dalaran",
-    "New at 50. The files give it to Alliance races only and the class trainer does not sell it; where it is learned is not known yet.",
+    "New at 50, for Alliance Mages only. The class trainer does not sell it, and where it is learned is not known yet.",
     "spell_arcane_teleporthalloftheguardian"
    ]
   ],
@@ -67494,17 +67807,17 @@
   "Warrior": [
    [
     "Rage",
-    "From damage taken and your swings. Slower weapons give more Rage a swing, so it comes in at a steady rate. Out of combat you lose 1.25 Rage a second. From the Rage tooltip and Blizzard's Class Highlights video (0:23).",
+    "From damage taken and your swings. Slower weapons give more Rage a swing, so it comes in at a steady rate. Out of combat you lose 1.25 Rage a second.",
     "ability_warrior_endlessrage"
    ],
    [
     "Victory Rush",
-    "Baseline, Arms tab. Instant, 30 sec cooldown: a melee hit that heals 10% of your max health, within 20 sec of a non-trivial kill. Read off Soda's stream via a reader.",
+    "Baseline, Arms tab. Instant, 30 sec cooldown: a melee hit that heals 10% of your max health, within 20 sec of a non-trivial kill.",
     "ability_warrior_devastate"
    ],
    [
     "Tactical Mastery",
-    "A passive in the Arms tab now, not a talent: keep up to 10 Rage when you change stances, and Improved Tactical Mastery adds up to 15 more. From Soda's Warrior video via a reader.",
+    "A passive in the Arms tab now, not a talent: keep up to 10 Rage when you change stances, and Improved Tactical Mastery adds up to 15 more.",
     "spell_nature_enchantarmor"
    ],
    [
@@ -67514,12 +67827,12 @@
    ],
    [
     "Slam",
-    "A new rank 1 at 20; Classic's four ranks follow at 30, 38, 46 and 54, one rank number higher. 15 sec cooldown now, down from 18 in Blizzard's 2 Nov notes (Classic had none).",
+    "A new rank 1 at 20; Classic's four ranks follow at 30, 38, 46 and 54, one rank number higher. It has a 15 sec cooldown now (Classic had none).",
     "ability_warrior_decisivestrike"
    ],
    [
     "Thunder Clap",
-    "Works in Battle or Defensive Stance. Rank 4 slows attacks 20% for 22 sec on up to 4 targets (Classic 10%). Xaryu's stream via a reader; the Classic number from the files.",
+    "Works in Battle or Defensive Stance. It slows the attacks of up to 4 targets by 20% (Classic 10%), for 10 sec at rank 1 up to 30 at rank 6.",
     "spell_nature_thunderclap"
    ],
    [
@@ -67529,29 +67842,29 @@
    ],
    [
     "Shield Wall",
-    "Changed: 15 min cooldown, 60% less damage for 12 sec (Classic 30 min, 75% for 10 sec). No shared cooldown with Retaliation and Recklessness any more: each has its own timer, and Blizzard's Class Highlights video (1:14) says so. Two readers flagged it first.",
+    "Changed: 15 min cooldown, 60% less damage for 12 sec (Classic 30 min, 75% for 10 sec). No shared cooldown with Retaliation and Recklessness any more: each has its own timer.",
     "ability_warrior_shieldwall"
    ],
    [
     "Shield Block",
-    "Changed: 2 charges and 7 sec (Classic 1 block for 5 sec). Still 10 Rage, 5 sec cooldown, Defensive Stance. From a Tyler1 spellbook screenshot a reader sent in.",
+    "Changed: 2 charges and 7 sec (Classic 1 block for 5 sec). Still 10 Rage, 5 sec cooldown, Defensive Stance.",
     "ability_defend"
    ]
   ],
   "Rogue": [
    [
     "Energy",
-    "Comes back 1 point every 0.1 sec, 10 a second: Classic's rate with no tick to wait for. From the Energy tooltip and Blizzard's Class Highlights video (3:41).",
+    "Comes back 1 point every 0.1 sec, 10 a second: Classic's rate with no tick to wait for.",
     "spell_shadow_fumble"
    ],
    [
     "Mutilate",
-    "New talent, at the bottom of Assassination (row 7) since Blizzard's 2 Nov notes: both weapons at 90% weapon damage each plus 36 at rank 1 (75% before), 20% more on poisoned targets, 2 combo points. Remorseless Attacks, Lethality, Cold Blood, Puncturing Wounds and Opportunity name it.",
+    "New talent, at the bottom of Assassination (row 7): both weapons at 100% weapon damage each plus 44 at rank 1, 50% more on poisoned targets, 2 combo points. Remorseless Attacks, Lethality, Cold Blood, Puncturing Wounds and Opportunity name it.",
     "ability_rogue_deadlybrew"
    ],
    [
     "Venom",
-    "New talent, Assassination row 5, and a passive since Blizzard's 2 Nov notes, no longer a finisher: your new Shank raises your poison damage by 30% and your chance to apply poisons by 20% for 6 sec.",
+    "New talent, Assassination row 5, a passive: your new Shank raises your poison damage by 30% and your chance to apply poisons by 20% for 6 sec.",
     "inv_sword_31"
    ],
    [
@@ -67573,12 +67886,12 @@
    ],
    [
     "Lacerate",
-    "Bear bleed from later expansions. A Feral talent since the launch realms' hotfix of 30 Oct (row 4): the talent teaches rank 1 at 25, trainers rank 2 at 34 and ranks 3 to 5 at 42, 50 and 58. Shredding Attacks cuts its Rage cost. Thanks to a reader.",
+    "Bear bleed from later expansions. A Feral talent in row 4: the talent teaches rank 1 at 25, trainers rank 2 at 34 and ranks 3 to 5 at 42, 50 and 58. Shredding Attacks cuts its Rage cost.",
     "ability_druid_lacerate"
    ],
    [
     "Cure Poison",
-    "Still here: level 14 from the quest Power over Poison, as in Classic. Since build 70170 High Order Skyborne can take that quest too (Blizzard's notes).",
+    "Still here: level 14 from the quest Power over Poison, as in Classic. High Order Skyborne can take that quest too.",
     "spell_nature_nullifypoison"
    ]
   ],
@@ -67590,17 +67903,17 @@
    ],
    [
     "Chain Lightning",
-    "A 2.5 sec cast again, as in Classic, since Blizzard's 2 Nov notes (it was 2 sec on the beta before): 6 sec cooldown, 3 targets, each jump 30% weaker, and its first hit about 145% of the same rank Lightning Bolt's base damage. Max Elemental Alacrity takes both down to 2 sec.",
+    "A 2.5 sec cast, as in Classic: 6 sec cooldown, 3 targets, each jump 30% weaker. The first hit does about 45% more than the Lightning Bolt you learn at the same level. Max Elemental Alacrity takes both down to 2 sec.",
     "spell_nature_chainlightning"
    ],
    [
     "Totemic Call",
-    "New: your totems teleport to where you stand, on a 30 sec cooldown. Called Totemic Projection until Blizzard's 2 Nov notes, when it moved them to a spot you picked up to 30 yd away. Totemic Recall is in too.",
+    "New: your totems teleport to where you stand, on a 30 sec cooldown. Totemic Recall is in too.",
     "ability_shaman_totemrelocation"
    ],
    [
     "Totems last 5 min",
-    "Lasting totems last 5 min now (most were 2 min in Classic; Healing Stream and Mana Spring 1 min). Searing (30 to 55 sec by rank), Magma (20), Stoneclaw (15), Earthbind and Grounding (45) and Mana Tide (12) keep their short timers. Blizzard's Class Highlights video (3:00) says five minutes.",
+    "Lasting totems last 5 min now (most were 2 min in Classic; Healing Stream and Mana Spring 1 min). Searing (30 to 55 sec by rank), Magma (20), Stoneclaw (15), Earthbind and Grounding (45) and Mana Tide (12) keep their short timers.",
     "spell_nature_strengthofearthtotem02"
    ],
    [
@@ -67610,7 +67923,7 @@
    ],
    [
     "Ghost Wolf",
-    "Still a 3 sec cast, but Improved Ghost Wolf takes 1 sec off at rank 1 and all 3 at rank 2, and lets it work indoors: instant at 2/2, as Guzu's tooltip showed.",
+    "Still a 3 sec cast, but Improved Ghost Wolf takes 1 sec off at rank 1 and all 3 at rank 2, and lets it work indoors: instant at 2/2.",
     "spell_nature_spiritwolf"
    ],
    [

@@ -1,6 +1,6 @@
 {
  "_readme": "talentsforever.com data export for the Rogue. Fan-made WoW Forever talent calculator; talents, racials, Legacy perks and the class spellbooks come from the WoW Forever client's own data files (the site began as frame-by-frame reads of the BlizzCon 2026 demo), so numbers can lag live tuning. A class can carry the server's hotfixes over the build it was read from, where the client's files do not have them: that class's talents.source line says so and names the days, and a spell rank a hotfix changed names it in its src. talents: per class, trees with talents (row/col are 1-based grid positions, max is the rank cap, desc lists the tooltip text of each rank, rank 1 first, as the client's files give it at level 60, or in the game's own words where a rank was read in game; confirmed lists the ranks whose text is real and not an estimate, which is every rank for trees from the beta client; classic compares the talent with Classic Era: status same, moved, changed or new, Classic's tree, row, col, rank count and rank 1 text, and renamed, note or replaces where they apply). spellbooks: per class, every trainer spell to level 60 with every rank (levels = the level each rank is learned at; checked = that class's city trainer was read in game, the rest are from the files only; the General tab is kept by hand from the demo and in-game reads). spell_desc: tooltip text keyed class|spell|rank, s=beta means the beta client's text at level 60 with no gear, s=demo means read off the BlizzCon demo footage, or read in game where src begins Read in game, s=classic means Wowhead Classic fallback, nt=1, 2, 3 or 4 means the class trainer does not sell that rank (1 portal trainer, 2 tome, quest or drop, 3 comes with the talent: taking the talent puts it in the book, 4 not sold by the class trainer, checked in game, and where it is learned is not known yet), ns=quest means a class quest teaches it (Wowhead Forever and Blizzard's notes), not a trainer read. racials and legacy: racial abilities and the Legacy perk trees. License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). You may copy, adapt and republish this data, including commercially, as long as you credit talentsforever.com with a link. Game names, icons and tooltip text belong to Blizzard Entertainment.",
- "generated": "2026-12-21",
+ "generated": "2026-12-25",
  "class": "Rogue",
  "talents": {
   "icon": "class_rogue",
@@ -30,7 +30,7 @@
       ],
       "src": "beta",
       "classic": {
-       "status": "changed",
+       "status": "moved",
        "tree": "Combat",
        "row": 1,
        "col": 1,
@@ -607,7 +607,13 @@
       ],
       "src": "beta",
       "classic": {
-       "status": "new"
+       "status": "changed",
+       "tree": "Combat",
+       "row": 2,
+       "col": 1,
+       "max": 3,
+       "text": "Increases the critical strike chance of your Backstab ability by 10%.",
+       "renamed": "Improved Backstab"
       }
      },
      {
@@ -920,7 +926,7 @@
       "src": "beta",
       "cost": "25 Energy | Instant | 2 min cooldown",
       "classic": {
-       "status": "changed",
+       "status": "same",
        "tree": "Combat",
        "row": 5,
        "col": 2,
@@ -1025,12 +1031,6 @@
     ],
     "removed": [
      {
-      "name": "Improved Backstab",
-      "max": 3,
-      "text": "Increases the critical strike chance of your Backstab ability by 10%.",
-      "row": 2
-     },
-     {
       "name": "Dagger Specialization",
       "max": 5,
       "text": "Increases your chance to get a critical strike with Daggers by 1%.",
@@ -1040,6 +1040,12 @@
       "name": "Mace Specialization",
       "max": 5,
       "text": "Increases your skill with Maces by 1, and gives you a 1% chance to stun your target for 3 sec with a mace.",
+      "row": 5
+     },
+     {
+      "name": "Sword Specialization",
+      "max": 5,
+      "text": "Gives you a 1% chance to get an extra attack on the same target after dealing damage with your Sword.",
       "row": 5
      },
      {
@@ -1253,7 +1259,14 @@
       "src": "beta",
       "hotfix": "2026-11-03",
       "classic": {
-       "status": "new"
+       "status": "changed",
+       "tree": "Subtlety",
+       "row": 4,
+       "col": 2,
+       "max": 3,
+       "text": "Gives you a 30% chance to return to stealth mode after using your Sap ability.",
+       "moved": true,
+       "renamed": "Improved Sap"
       }
      },
      {
@@ -1496,7 +1509,7 @@
        "row": 5,
        "col": 4,
        "max": 1,
-       "text": "An instant strike that damages the opponent and causes the target to hemorrhage, increasing any Physical damage dealt to the target by up to 3. Lasts 30 charges or 15 sec. Awards 1 combo point.",
+       "text": "An instant strike that damages the opponent and causes the target to hemorrhage, increasing any Physical damage dealt to the target by up to 7. Lasts 30 charges or 15 sec. Awards 1 combo point.",
        "moved": true
       }
      },
@@ -1536,14 +1549,14 @@
       "passive": false,
       "icon": "ability_creature_cursed_02",
       "desc": [
-       "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 165 damage cap\n 2 points: 24% stored, 267 damage cap\n 3 points: 36% stored, 369 damage cap\n 4 points: 48% stored, 471 damage cap\n 5 points: 60% stored, 573 damage cap"
+       "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 248 damage cap\n 2 points: 24% stored, 401 damage cap\n 3 points: 36% stored, 554 damage cap\n 4 points: 48% stored, 707 damage cap\n 5 points: 60% stored, 860 damage cap"
       ],
       "complete": true,
       "confirmed": [
        1
       ],
       "src": "beta",
-      "hotfix": "2026-11-03",
+      "hotfix": "2026-12-04",
       "req": "Preparation",
       "cost": "25 Energy | 1 to 5 Combo Points | 20 yd range | Instant | 10 sec cooldown",
       "classic": {
@@ -1557,12 +1570,6 @@
       "max": 2,
       "text": "Reduces the chance you are critically hit by melee and ranged attacks by 1% and increases the threat reduction of your Feint ability by 10%.",
       "row": 2
-     },
-     {
-      "name": "Improved Sap",
-      "max": 3,
-      "text": "Gives you a 30% chance to return to stealth mode after using your Sap ability.",
-      "row": 4
      },
      {
       "name": "Deadliness",
@@ -2948,7 +2955,7 @@
    "cs": "changed",
    "ck": "n",
    "cd": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 93-137 damage 2 points: 164-208 damage 3 points: 235-279 damage 4 points: 306-350 damage 5 points: 377-421 damage",
-   "cx": "Classic Era's own tooltip for rank 6 says 99-143 damage at 1 point to 407-451 at 5, numbers its spell row does not give: the row is 93-137 to 377-421, the same as Forever's."
+   "cx": "Classic's tooltip for rank 6 said 99-143 damage at 1 point to 407-451 at 5. It really did 93-137 to 377-421."
   },
   "Rogue|Eviscerate|Rank 7": {
    "l": [
@@ -3026,7 +3033,9 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "n",
-   "cd": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 224-332 damage 2 points: 394-502 damage 3 points: 564-672 damage 4 points: 734-842 damage 5 points: 904-1012 damage"
+   "cd": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 224-332 damage 2 points: 394-502 damage 3 points: 564-672 damage 4 points: 734-842 damage 5 points: 904-1012 damage",
+   "nt": 2,
+   "ns": "book"
   },
   "Rogue|Expose Armor|Rank 1": {
    "l": [
@@ -3336,7 +3345,9 @@
    "lv": "Learned at level 30",
    "id": 408,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "A miss, dodge or parry gives back 80% of its Energy now. In Classic it gave back nothing."
   },
   "Rogue|Kidney Shot|Rank 2": {
    "l": [
@@ -3360,7 +3371,9 @@
    "lv": "Learned at level 50",
    "id": 8643,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "A miss, dodge or parry gives back 80% of its Energy now. In Classic it gave back nothing."
   },
   "Rogue|Mutilate|Rank 1": {
    "l": [
@@ -3869,7 +3882,9 @@
    "lv": "Learned at level 60",
    "id": 25300,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "book"
   },
   "Rogue|Blade Flurry|": {
    "l": [
@@ -3890,9 +3905,8 @@
    "id": 13877,
    "sc": "Physical",
    "nt": 3,
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Increases your attack speed by 20%. In addition, attacks strike an additional nearby opponent. Lasts 15 sec."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Rogue|Evasion|": {
    "l": [
@@ -3930,7 +3944,7 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "n",
-   "cx": "The tooltip names no number, but in the game files the threat Feint drops is five times Classic's: 750, 1,200, 1,950, 3,000 and 4,000 at ranks 1 to 5 where Classic had 150, 240, 390, 600 and 800, and 5 more a level where Classic had 1. Blizzard's 7 Oct deep dive says \"Threat reduction doubled.\""
+   "cx": "The tooltip names no number, but the threat Feint drops is five times Classic's: 750, 1,200, 1,950, 3,000 and 4,000 at ranks 1 to 5 where Classic had 150, 240, 390, 600 and 800, and 5 more a level where Classic had 1."
   },
   "Rogue|Feint|Rank 2": {
    "l": [
@@ -3952,7 +3966,7 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "n",
-   "cx": "The tooltip names no number, but in the game files the threat Feint drops is five times Classic's: 750, 1,200, 1,950, 3,000 and 4,000 at ranks 1 to 5 where Classic had 150, 240, 390, 600 and 800, and 5 more a level where Classic had 1. Blizzard's 7 Oct deep dive says \"Threat reduction doubled.\""
+   "cx": "The tooltip names no number, but the threat Feint drops is five times Classic's: 750, 1,200, 1,950, 3,000 and 4,000 at ranks 1 to 5 where Classic had 150, 240, 390, 600 and 800, and 5 more a level where Classic had 1."
   },
   "Rogue|Feint|Rank 3": {
    "l": [
@@ -3974,7 +3988,7 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "n",
-   "cx": "The tooltip names no number, but in the game files the threat Feint drops is five times Classic's: 750, 1,200, 1,950, 3,000 and 4,000 at ranks 1 to 5 where Classic had 150, 240, 390, 600 and 800, and 5 more a level where Classic had 1. Blizzard's 7 Oct deep dive says \"Threat reduction doubled.\""
+   "cx": "The tooltip names no number, but the threat Feint drops is five times Classic's: 750, 1,200, 1,950, 3,000 and 4,000 at ranks 1 to 5 where Classic had 150, 240, 390, 600 and 800, and 5 more a level where Classic had 1."
   },
   "Rogue|Feint|Rank 4": {
    "l": [
@@ -3996,7 +4010,7 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "n",
-   "cx": "The tooltip names no number, but in the game files the threat Feint drops is five times Classic's: 750, 1,200, 1,950, 3,000 and 4,000 at ranks 1 to 5 where Classic had 150, 240, 390, 600 and 800, and 5 more a level where Classic had 1. Blizzard's 7 Oct deep dive says \"Threat reduction doubled.\""
+   "cx": "The tooltip names no number, but the threat Feint drops is five times Classic's: 750, 1,200, 1,950, 3,000 and 4,000 at ranks 1 to 5 where Classic had 150, 240, 390, 600 and 800, and 5 more a level where Classic had 1."
   },
   "Rogue|Feint|Rank 5": {
    "l": [
@@ -4018,7 +4032,9 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "n",
-   "cx": "The tooltip names no number, but in the game files the threat Feint drops is five times Classic's: 750, 1,200, 1,950, 3,000 and 4,000 at ranks 1 to 5 where Classic had 150, 240, 390, 600 and 800, and 5 more a level where Classic had 1. Blizzard's 7 Oct deep dive says \"Threat reduction doubled.\""
+   "cx": "The tooltip names no number, but the threat Feint drops is five times Classic's: 750, 1,200, 1,950, 3,000 and 4,000 at ranks 1 to 5 where Classic had 150, 240, 390, 600 and 800, and 5 more a level where Classic had 1.",
+   "nt": 2,
+   "ns": "book"
   },
   "Rogue|Gouge|Rank 1": {
    "l": [
@@ -4038,9 +4054,8 @@
    "lv": "Learned at level 6",
    "id": 1776,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Causes 10 damage, incapacitating the opponent for 4 sec, and turns off your attack. Target must be facing you. Any damage caused will revive the target. Awards 1 combo point."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Rogue|Gouge|Rank 2": {
    "l": [
@@ -4060,9 +4075,8 @@
    "lv": "Learned at level 18",
    "id": 1777,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Causes 20 damage, incapacitating the opponent for 4 sec, and turns off your attack. Target must be facing you. Any damage caused will revive the target. Awards 1 combo point."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Rogue|Gouge|Rank 3": {
    "l": [
@@ -4082,9 +4096,8 @@
    "lv": "Learned at level 32",
    "id": 8629,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Causes 32 damage, incapacitating the opponent for 4 sec, and turns off your attack. Target must be facing you. Any damage caused will revive the target. Awards 1 combo point."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Rogue|Gouge|Rank 4": {
    "l": [
@@ -4104,9 +4117,8 @@
    "lv": "Learned at level 46",
    "id": 11285,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Causes 55 damage, incapacitating the opponent for 4 sec, and turns off your attack. Target must be facing you. Any damage caused will revive the target. Awards 1 combo point."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Rogue|Gouge|Rank 5": {
    "l": [
@@ -4126,9 +4138,8 @@
    "lv": "Learned at level 60",
    "id": 11286,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Causes 75 damage, incapacitating the opponent for 4 sec, and turns off your attack. Target must be facing you. Any damage caused will revive the target. Awards 1 combo point."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Rogue|Kick|Rank 1": {
    "l": [
@@ -4518,9 +4529,9 @@
      "10 sec cooldown"
     ]
    ],
-   "d": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 165 damage cap\n 2 points: 24% stored, 267 damage cap\n 3 points: 36% stored, 369 damage cap\n 4 points: 48% stored, 471 damage cap\n 5 points: 60% stored, 573 damage cap",
+   "d": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 248 damage cap\n 2 points: 24% stored, 401 damage cap\n 3 points: 36% stored, 554 damage cap\n 4 points: 48% stored, 707 damage cap\n 5 points: 60% stored, 860 damage cap",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 40",
    "id": 1316709,
@@ -4543,9 +4554,9 @@
      "10 sec cooldown"
     ]
    ],
-   "d": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 256 damage cap\n 2 points: 24% stored, 414 damage cap\n 3 points: 36% stored, 572 damage cap\n 4 points: 48% stored, 730 damage cap\n 5 points: 60% stored, 888 damage cap",
+   "d": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 384 damage cap\n 2 points: 24% stored, 621 damage cap\n 3 points: 36% stored, 858 damage cap\n 4 points: 48% stored, 1095 damage cap\n 5 points: 60% stored, 1332 damage cap",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 48",
    "id": 1325756,
@@ -4567,9 +4578,9 @@
      "10 sec cooldown"
     ]
    ],
-   "d": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 355 damage cap\n 2 points: 24% stored, 572 damage cap\n 3 points: 36% stored, 789 damage cap\n 4 points: 48% stored, 1006 damage cap\n 5 points: 60% stored, 1223 damage cap",
+   "d": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 533 damage cap\n 2 points: 24% stored, 858 damage cap\n 3 points: 36% stored, 1184 damage cap\n 4 points: 48% stored, 1509 damage cap\n 5 points: 60% stored, 1835 damage cap",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 56",
    "id": 1325757,
@@ -4591,9 +4602,9 @@
      "10 sec cooldown"
     ]
    ],
-   "d": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 401 damage cap\n 2 points: 24% stored, 646 damage cap\n 3 points: 36% stored, 891 damage cap\n 4 points: 48% stored, 1136 damage cap\n 5 points: 60% stored, 1381 damage cap",
+   "d": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 602 damage cap\n 2 points: 24% stored, 969 damage cap\n 3 points: 36% stored, 1337 damage cap\n 4 points: 48% stored, 1704 damage cap\n 5 points: 60% stored, 2072 damage cap",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 60",
    "id": 1325758,
@@ -4676,7 +4687,6 @@
    "id": 14278,
    "sc": "Physical",
    "nt": 3,
-   "fx": "Blizzard's 2 Nov notes fix this dealing much more damage than intended with a Dagger and give no new number, so the Dagger percent here is the game files' until the game data shows the fix.",
    "cs": "changed",
    "ck": "r",
    "cd": "A strike that deals 125% weapon damage and increases your chance to dodge by 15% for 7 sec. Awards 1 combo point."
@@ -4700,10 +4710,10 @@
    "id": 16511,
    "sc": "Physical",
    "nt": 3,
-   "fx": "Blizzard's 2 Nov notes fix this dealing much more damage than intended with a Dagger and give no new number, so the Dagger percent here is the game files' until the game data shows the fix.",
    "cs": "changed",
    "ck": "r",
-   "cd": "An instant strike that damages the opponent and causes the target to hemorrhage, increasing any Physical damage dealt to the target by up to 3. Lasts 30 charges or 15 sec. Awards 1 combo point."
+   "cd": "An instant strike that damages the opponent and causes the target to hemorrhage, increasing any Physical damage dealt to the target by up to 7. Lasts 30 charges or 15 sec. Awards 1 combo point.",
+   "cx": "Classic's had 3 ranks. The Classic numbers here are its last rank's, learned at level 58."
   },
   "Rogue|Pick Pocket|": {
    "l": [
@@ -5007,7 +5017,9 @@
    "r": "",
    "lv": "Learned at level 20",
    "id": 3420,
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "A sharpening stone can go on the same weapon now. In Classic it was one or the other."
   },
   "Rogue|Crippling Poison|Rank 2": {
    "l": [
@@ -5030,7 +5042,9 @@
    "r": "",
    "lv": "Learned at level 50",
    "id": 3421,
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "A sharpening stone can go on the same weapon now. In Classic it was one or the other."
   },
   "Rogue|Instant Poison|Rank 1": {
    "l": [
@@ -5047,9 +5061,9 @@
      ""
     ]
    ],
-   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 13 to 17 Nature damage. 60 charges.",
+   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 16 to 20 Nature damage. 60 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 20",
    "id": 8681,
@@ -5057,7 +5071,9 @@
    "fx": "Blizzard's 2 Nov notes double its attack power share to 0.01 (was 0.005), a number the tooltip does not show.",
    "cs": "changed",
    "ck": "n",
-   "cd": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 19 to 25 Nature damage. 40 charges."
+   "cd": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 19 to 25 Nature damage. 40 charges.",
+   "nt": 2,
+   "ns": "quest"
   },
   "Rogue|Instant Poison|Rank 2": {
    "l": [
@@ -5074,9 +5090,9 @@
      ""
     ]
    ],
-   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 20 to 26 Nature damage. 85 charges.",
+   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 25 to 31 Nature damage. 85 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 28",
    "id": 8687,
@@ -5101,9 +5117,9 @@
      ""
     ]
    ],
-   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 29 to 37 Nature damage. 105 charges.",
+   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 35 to 45 Nature damage. 105 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 36",
    "id": 8691,
@@ -5128,14 +5144,14 @@
      ""
     ]
    ],
-   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 45 to 57 Nature damage. 130 charges.",
+   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 54 to 68 Nature damage. 130 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 44",
    "id": 11341,
    "sc": "Nature",
-   "fx": "The beta's own tooltip reads 1,800 charges here. That is the 30 minute duration in seconds, a slip in the game's text; the recipe's data says 130. Blizzard's 2 Nov notes double its attack power share to 0.01 (was 0.005), a number the tooltip does not show.",
+   "fx": "The game's own text says 1,800 charges by mistake; it has 130. Blizzard's 2 Nov notes double its attack power share to 0.01 (was 0.005), a number the tooltip does not show.",
    "cs": "changed",
    "ck": "n",
    "cd": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 67 to 85 Nature damage. 85 charges."
@@ -5155,9 +5171,9 @@
      ""
     ]
    ],
-   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 62 to 80 Nature damage. 150 charges.",
+   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 74 to 96 Nature damage. 150 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 52",
    "id": 11342,
@@ -5182,9 +5198,9 @@
      ""
     ]
    ],
-   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 76 to 100 Nature damage. 250 charges.",
+   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 91 to 121 Nature damage. 250 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 60",
    "id": 11343,
@@ -5284,9 +5300,9 @@
      ""
     ]
    ],
-   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 24 Nature damage over 12 sec. Stacks up to 5 times on a single target. 90 charges.",
+   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 32 Nature damage over 12 sec. Stacks up to 5 times on a single target. 90 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 30",
    "id": 2835,
@@ -5311,9 +5327,9 @@
      ""
     ]
    ],
-   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 36 Nature damage over 12 sec. Stacks up to 5 times on a single target. 115 charges.",
+   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 48 Nature damage over 12 sec. Stacks up to 5 times on a single target. 115 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 38",
    "id": 2837,
@@ -5338,9 +5354,9 @@
      ""
     ]
    ],
-   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 56 Nature damage over 12 sec. Stacks up to 5 times on a single target. 135 charges.",
+   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 76 Nature damage over 12 sec. Stacks up to 5 times on a single target. 135 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 46",
    "id": 11357,
@@ -5365,9 +5381,9 @@
      ""
     ]
    ],
-   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 72 Nature damage over 12 sec. Stacks up to 5 times on a single target. 240 charges.",
+   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 96 Nature damage over 12 sec. Stacks up to 5 times on a single target. 240 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 54",
    "id": 11358,
@@ -5392,9 +5408,9 @@
      ""
     ]
    ],
-   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 92 Nature damage over 12 sec. Stacks up to 5 times on a single target. 240 charges.",
+   "d": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 124 Nature damage over 12 sec. Stacks up to 5 times on a single target. 240 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 60",
    "id": 25347,
@@ -5403,7 +5419,9 @@
    "cs": "changed",
    "ck": "n",
    "cd": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 136 Nature damage over 12 sec. Stacks up to 5 times on a single target. 120 charges.",
-   "cx": "Classic Era's recipe text for Deadly Poison V says 105 charges, a slip: its coat spell's text and enchant row say 120."
+   "cx": "Classic's tooltip for Deadly Poison V said 105 charges, but it had 120.",
+   "nt": 2,
+   "ns": "book"
   },
   "Rogue|Wound Poison|Rank 1": {
    "l": [
@@ -5429,7 +5447,7 @@
    "cs": "changed",
    "ck": "n",
    "cd": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy, reducing all healing effects used on them by 55 for 15 sec. Stacks up to 5 times on a single target. 60 charges.",
-   "cx": "Classic Era's recipe text left out the stacking and the charges, but Classic's Wound Poison already stacked up to 5 times and had 60, 75, 90 and 105 charges at ranks 1 to 4 (its coat spells' text and enchant rows say so)."
+   "cx": "Classic's Wound Poison stacked up to 5 times too, with 60, 75, 90 and 105 charges at ranks 1 to 4. Its tooltip just left that out."
   },
   "Rogue|Wound Poison|Rank 2": {
    "l": [
@@ -5455,7 +5473,7 @@
    "cs": "changed",
    "ck": "n",
    "cd": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy, reducing all healing effects used on them by 75 for 15 sec. Stacks up to 5 times on a single target. 75 charges.",
-   "cx": "Classic Era's recipe text left out the stacking and the charges, but Classic's Wound Poison already stacked up to 5 times and had 60, 75, 90 and 105 charges at ranks 1 to 4 (its coat spells' text and enchant rows say so)."
+   "cx": "Classic's Wound Poison stacked up to 5 times too, with 60, 75, 90 and 105 charges at ranks 1 to 4. Its tooltip just left that out."
   },
   "Rogue|Wound Poison|Rank 3": {
    "l": [
@@ -5481,7 +5499,7 @@
    "cs": "changed",
    "ck": "n",
    "cd": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy, reducing all healing effects used on them by 105 for 15 sec. Stacks up to 5 times on a single target. 90 charges.",
-   "cx": "Classic Era's recipe text left out the stacking and the charges, but Classic's Wound Poison already stacked up to 5 times and had 60, 75, 90 and 105 charges at ranks 1 to 4 (its coat spells' text and enchant rows say so)."
+   "cx": "Classic's Wound Poison stacked up to 5 times too, with 60, 75, 90 and 105 charges at ranks 1 to 4. Its tooltip just left that out."
   },
   "Rogue|Wound Poison|Rank 4": {
    "l": [
@@ -5507,7 +5525,7 @@
    "cs": "changed",
    "ck": "n",
    "cd": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy, reducing all healing effects used on them by 135 for 15 sec. Stacks up to 5 times on a single target. 105 charges.",
-   "cx": "Classic Era's recipe text left out the stacking and the charges, but Classic's Wound Poison already stacked up to 5 times and had 60, 75, 90 and 105 charges at ranks 1 to 4 (its coat spells' text and enchant rows say so)."
+   "cx": "Classic's Wound Poison stacked up to 5 times too, with 60, 75, 90 and 105 charges at ranks 1 to 4. Its tooltip just left that out."
   },
   "Rogue|Blinding Powder|": {
    "l": [
@@ -5671,7 +5689,7 @@
      ],
      [
       "Skysight",
-      "0.5 sec cast, 2 min cooldown. Increases your movement speed by 15% for 15 sec. Used at an elemental convergence it also grants Charged for 1 hour, which raises the bonus to 30%. Charged persists through death and ends when you enter a raid.",
+      "0.5 sec cast, 2 min cooldown. Increases your movement and mounted movement speed by 15% for 30 sec. Used at an elemental convergence it also grants Charged for 1 hour, which raises the bonus to 30%. Charged persists through death and ends when you enter a raid.",
       "ability_skyreach_lens_flare"
      ],
      [
@@ -5748,7 +5766,7 @@
      [
       "Artisan's Precision",
       "Increases hit chance with spells and attacks by 1%.",
-      "ability_marksmanship"
+      "inv_hammer_09"
      ],
      [
       "Big Game Hunter",
@@ -5818,7 +5836,7 @@
      ],
      [
       "Eureka!",
-      "Instant, 2 min cooldown. For 8 sec, your non-periodic damaging abilities cost 10% less (Mana, Rage or Energy) and deal 10% more damage. For Priests, your non-periodic damaging or healing abilities cost 10% less Mana and do 10% more damage or healing. Periodic effects get nothing from it; a channeled spell is not periodic. The Mage's own tooltip is the one that leaves out non-periodic.",
+      "Instant, 2 min cooldown. For 8 sec, your non-periodic damaging abilities cost 10% less (Mana, Rage or Energy) and deal 10% more damage. For Priests, your non-periodic damaging or healing abilities cost 10% less Mana and do 10% more damage or healing. Periodic effects get nothing from it; a channeled spell is not periodic.",
       "inv_gnometoy"
      ]
     ]
@@ -5862,17 +5880,17 @@
  "class_abilities": [
   [
    "Energy",
-   "Comes back 1 point every 0.1 sec, 10 a second: Classic's rate with no tick to wait for. From the Energy tooltip and Blizzard's Class Highlights video (3:41).",
+   "Comes back 1 point every 0.1 sec, 10 a second: Classic's rate with no tick to wait for.",
    "spell_shadow_fumble"
   ],
   [
    "Mutilate",
-   "New talent, at the bottom of Assassination (row 7) since Blizzard's 2 Nov notes: both weapons at 90% weapon damage each plus 36 at rank 1 (75% before), 20% more on poisoned targets, 2 combo points. Remorseless Attacks, Lethality, Cold Blood, Puncturing Wounds and Opportunity name it.",
+   "New talent, at the bottom of Assassination (row 7): both weapons at 100% weapon damage each plus 44 at rank 1, 50% more on poisoned targets, 2 combo points. Remorseless Attacks, Lethality, Cold Blood, Puncturing Wounds and Opportunity name it.",
    "ability_rogue_deadlybrew"
   ],
   [
    "Venom",
-   "New talent, Assassination row 5, and a passive since Blizzard's 2 Nov notes, no longer a finisher: your new Shank raises your poison damage by 30% and your chance to apply poisons by 20% for 6 sec.",
+   "New talent, Assassination row 5, a passive: your new Shank raises your poison damage by 30% and your chance to apply poisons by 20% for 6 sec.",
    "inv_sword_31"
   ],
   [

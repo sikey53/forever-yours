@@ -1,6 +1,6 @@
 {
  "_readme": "talentsforever.com data export for the Shaman. Fan-made WoW Forever talent calculator; talents, racials, Legacy perks and the class spellbooks come from the WoW Forever client's own data files (the site began as frame-by-frame reads of the BlizzCon 2026 demo), so numbers can lag live tuning. A class can carry the server's hotfixes over the build it was read from, where the client's files do not have them: that class's talents.source line says so and names the days, and a spell rank a hotfix changed names it in its src. talents: per class, trees with talents (row/col are 1-based grid positions, max is the rank cap, desc lists the tooltip text of each rank, rank 1 first, as the client's files give it at level 60, or in the game's own words where a rank was read in game; confirmed lists the ranks whose text is real and not an estimate, which is every rank for trees from the beta client; classic compares the talent with Classic Era: status same, moved, changed or new, Classic's tree, row, col, rank count and rank 1 text, and renamed, note or replaces where they apply). spellbooks: per class, every trainer spell to level 60 with every rank (levels = the level each rank is learned at; checked = that class's city trainer was read in game, the rest are from the files only; the General tab is kept by hand from the demo and in-game reads). spell_desc: tooltip text keyed class|spell|rank, s=beta means the beta client's text at level 60 with no gear, s=demo means read off the BlizzCon demo footage, or read in game where src begins Read in game, s=classic means Wowhead Classic fallback, nt=1, 2, 3 or 4 means the class trainer does not sell that rank (1 portal trainer, 2 tome, quest or drop, 3 comes with the talent: taking the talent puts it in the book, 4 not sold by the class trainer, checked in game, and where it is learned is not known yet), ns=quest means a class quest teaches it (Wowhead Forever and Blizzard's notes), not a trainer read. racials and legacy: racial abilities and the Legacy perk trees. License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). You may copy, adapt and republish this data, including commercially, as long as you credit talentsforever.com with a link. Game names, icons and tooltip text belong to Blizzard Entertainment.",
- "generated": "2026-12-21",
+ "generated": "2026-12-25",
  "class": "Shaman",
  "talents": {
   "icon": "class_shaman",
@@ -1354,7 +1354,7 @@
        "max": 1,
        "text": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 170 mana every 3 seconds to group members within 20 yards.",
        "moved": true,
-       "note": "no longer requires Restorative Totems"
+       "note": "no longer requires Restorative Totems, Classic's rank 1 was a level 40 spell; Forever's rank 2, at level 38, restores 166 mana every 3 sec"
       }
      },
      {
@@ -2546,7 +2546,8 @@
    "Totemic Call": "ability_shaman_totemrelocation"
   },
   "gone": [
-   "Fire Nova Totem"
+   "Fire Nova Totem",
+   "Tranquil Air Totem"
   ]
  },
  "spell_desc": {
@@ -2572,7 +2573,7 @@
    "r": "",
    "lv": "",
    "id": 1293712,
-   "fx": "Mail joins the list at level 40, per the beta client's files."
+   "fx": "Mail joins the list at level 40."
   },
   "Shaman|Block|Passive": {
    "l": [
@@ -3001,7 +3002,9 @@
    "lv": "Learned at level 6",
    "id": 2484,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "Its global cooldown is 1 sec now, in Classic 1.5 sec."
   },
   "Shaman|Fire Nova|Rank 1": {
    "l": [
@@ -3256,7 +3259,9 @@
    "id": 29228,
    "co": "21.4% of spell power (direct), 10% of spell power (per tick)",
    "sc": "Fire",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "book"
   },
   "Shaman|Frost Shock|Rank 1": {
    "l": [
@@ -3909,7 +3914,9 @@
      "scales with 5.2% of spell power (direct)",
      ""
     ]
-   ]
+   ],
+   "nt": 2,
+   "ns": "quest"
   },
   "Shaman|Searing Totem|Rank 2": {
    "l": [
@@ -4098,7 +4105,9 @@
    "lv": "Learned at level 8",
    "id": 5730,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "Its global cooldown is 1 sec now, in Classic 1.5 sec."
   },
   "Shaman|Stoneclaw Totem|Rank 2": {
    "l": [
@@ -4122,7 +4131,9 @@
    "lv": "Learned at level 18",
    "id": 6390,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "Its global cooldown is 1 sec now, in Classic 1.5 sec."
   },
   "Shaman|Stoneclaw Totem|Rank 3": {
    "l": [
@@ -4146,7 +4157,9 @@
    "lv": "Learned at level 28",
    "id": 6391,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "Its global cooldown is 1 sec now, in Classic 1.5 sec."
   },
   "Shaman|Stoneclaw Totem|Rank 4": {
    "l": [
@@ -4170,7 +4183,9 @@
    "lv": "Learned at level 38",
    "id": 6392,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "Its global cooldown is 1 sec now, in Classic 1.5 sec."
   },
   "Shaman|Stoneclaw Totem|Rank 5": {
    "l": [
@@ -4194,7 +4209,9 @@
    "lv": "Learned at level 48",
    "id": 10427,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "Its global cooldown is 1 sec now, in Classic 1.5 sec."
   },
   "Shaman|Stoneclaw Totem|Rank 6": {
    "l": [
@@ -4218,7 +4235,9 @@
    "lv": "Learned at level 58",
    "id": 10428,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "Its global cooldown is 1 sec now, in Classic 1.5 sec."
   },
   "Shaman|Totemic Recall|": {
    "l": [
@@ -4886,7 +4905,9 @@
    "sc": "Nature",
    "cs": "changed",
    "ck": "r",
-   "cd": "Summons a Grace of Air Totem with 5 health at the feet of the caster. The totem increases the agility of party members within 20 yards by 77. Lasts 2 min."
+   "cd": "Summons a Grace of Air Totem with 5 health at the feet of the caster. The totem increases the agility of party members within 20 yards by 77. Lasts 2 min.",
+   "nt": 2,
+   "ns": "book"
   },
   "Shaman|Grounding Totem|": {
    "l": [
@@ -4910,7 +4931,9 @@
    "lv": "Learned at level 30",
    "id": 8177,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "It covers party members within 30 yards now, in Classic within 20. Its global cooldown is 1 sec, in Classic 1.5 sec."
   },
   "Shaman|Lightning Shield|Rank 1": {
    "l": [
@@ -5357,7 +5380,9 @@
    "lv": "Learned at level 34",
    "id": 6495,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "Its global cooldown is 1 sec now, in Classic 1.5 sec."
   },
   "Shaman|Stoneskin Totem|Rank 1": {
    "l": [
@@ -5383,7 +5408,9 @@
    "sc": "Nature",
    "cs": "changed",
    "ck": "r",
-   "cd": "Summons a Stoneskin Totem with 5 health at the feet of the caster. The totem protects party members within 20 yards, reducing melee damage taken by 4. Lasts 2 min."
+   "cd": "Summons a Stoneskin Totem with 5 health at the feet of the caster. The totem protects party members within 20 yards, reducing melee damage taken by 4. Lasts 2 min.",
+   "nt": 2,
+   "ns": "quest"
   },
   "Shaman|Stoneskin Totem|Rank 2": {
    "l": [
@@ -5533,7 +5560,7 @@
    "lv": "Learned at level 25",
    "id": 17364,
    "sc": "Physical",
-   "fx": "Row 4 of Enhancement opens at level 25 (20 with the Legacy perk Talented at 5/5), so that is when the talent can give it. The game files still put the spell itself at level 40.",
+   "fx": "You can take it at level 25, when row 4 of Enhancement opens (20 with the Legacy perk Talented at 5/5).",
    "nt": 3,
    "cs": "changed",
    "ck": "r",
@@ -5677,7 +5704,9 @@
    "sc": "Nature",
    "cs": "changed",
    "ck": "r",
-   "cd": "Summons a Strength of Earth Totem with 5 health at the feet of the caster. The totem increases the strength of party members within 20 yards by 77. Lasts 2 min."
+   "cd": "Summons a Strength of Earth Totem with 5 health at the feet of the caster. The totem increases the strength of party members within 20 yards by 77. Lasts 2 min.",
+   "nt": 2,
+   "ns": "book"
   },
   "Shaman|Totemic Call|": {
    "l": [
@@ -6250,7 +6279,9 @@
    "sc": "Frost",
    "cs": "changed",
    "ck": "n",
-   "cd": "Summons a Healing Stream Totem with 5 health at the feet of the caster for 1 min that heals group members within 20 yards for 6 every 2 seconds."
+   "cd": "Summons a Healing Stream Totem with 5 health at the feet of the caster for 1 min that heals group members within 20 yards for 6 every 2 seconds.",
+   "nt": 2,
+   "ns": "quest"
   },
   "Shaman|Healing Stream Totem|Rank 2": {
    "l": [
@@ -6610,7 +6641,9 @@
    "sc": "Nature",
    "cs": "changed",
    "ck": "n",
-   "cd": "Heals a friendly target for 1,620 to 1,850."
+   "cd": "Heals a friendly target for 1,620 to 1,850.",
+   "nt": 2,
+   "ns": "book"
   },
   "Shaman|Lesser Healing Wave|Rank 1": {
    "l": [
@@ -6997,8 +7030,8 @@
    "lv": "Learned at level 58",
    "id": 1325256,
    "sc": "Frost",
-   "cs": "note",
-   "cn": "Rank 4 is a new spell id since build 70425, with Classic's top rank numbers: level 58, 290 mana every 3 seconds, 60 Mana. Its reach is 30 yards, where Classic's was 20."
+   "cs": "new",
+   "cn": "New in Forever. A new top rank: 363 mana every 3 sec within 30 yards, where Classic's top rank had 290 within 20 yards."
   },
   "Shaman|Nature's Swiftness|": {
    "l": [
@@ -7240,7 +7273,7 @@
      ],
      [
       "Cultivation",
-      "Instant. Cultivate a nearby herb, growing a duplicate you can harvest without requiring Herbalism skill. Each herb may only be cultivated once. In play it goes on a 15 min cooldown, though its tooltip shows none.",
+      "Instant, 15 min cooldown. Cultivate a nearby herb, growing a duplicate you can harvest without requiring Herbalism skill. Each herb may only be cultivated once.",
       "inv_misc_flower_01"
      ],
      [
@@ -7303,7 +7336,7 @@
      ],
      [
       "Skysight",
-      "0.5 sec cast, 2 min cooldown. Increases your movement speed by 15% for 15 sec. Used at an elemental convergence it also grants Charged for 1 hour, which raises the bonus to 30%. Charged persists through death and ends when you enter a raid.",
+      "0.5 sec cast, 2 min cooldown. Increases your movement and mounted movement speed by 15% for 30 sec. Used at an elemental convergence it also grants Charged for 1 hour, which raises the bonus to 30%. Charged persists through death and ends when you enter a raid.",
       "ability_skyreach_lens_flare"
      ],
      [
@@ -7345,7 +7378,7 @@
      [
       "Artisan's Precision",
       "Increases hit chance with spells and attacks by 1%.",
-      "ability_marksmanship"
+      "inv_hammer_09"
      ],
      [
       "Big Game Hunter",
@@ -7365,17 +7398,17 @@
   ],
   [
    "Chain Lightning",
-   "A 2.5 sec cast again, as in Classic, since Blizzard's 2 Nov notes (it was 2 sec on the beta before): 6 sec cooldown, 3 targets, each jump 30% weaker, and its first hit about 145% of the same rank Lightning Bolt's base damage. Max Elemental Alacrity takes both down to 2 sec.",
+   "A 2.5 sec cast, as in Classic: 6 sec cooldown, 3 targets, each jump 30% weaker. The first hit does about 45% more than the Lightning Bolt you learn at the same level. Max Elemental Alacrity takes both down to 2 sec.",
    "spell_nature_chainlightning"
   ],
   [
    "Totemic Call",
-   "New: your totems teleport to where you stand, on a 30 sec cooldown. Called Totemic Projection until Blizzard's 2 Nov notes, when it moved them to a spot you picked up to 30 yd away. Totemic Recall is in too.",
+   "New: your totems teleport to where you stand, on a 30 sec cooldown. Totemic Recall is in too.",
    "ability_shaman_totemrelocation"
   ],
   [
    "Totems last 5 min",
-   "Lasting totems last 5 min now (most were 2 min in Classic; Healing Stream and Mana Spring 1 min). Searing (30 to 55 sec by rank), Magma (20), Stoneclaw (15), Earthbind and Grounding (45) and Mana Tide (12) keep their short timers. Blizzard's Class Highlights video (3:00) says five minutes.",
+   "Lasting totems last 5 min now (most were 2 min in Classic; Healing Stream and Mana Spring 1 min). Searing (30 to 55 sec by rank), Magma (20), Stoneclaw (15), Earthbind and Grounding (45) and Mana Tide (12) keep their short timers.",
    "spell_nature_strengthofearthtotem02"
   ],
   [
@@ -7385,7 +7418,7 @@
   ],
   [
    "Ghost Wolf",
-   "Still a 3 sec cast, but Improved Ghost Wolf takes 1 sec off at rank 1 and all 3 at rank 2, and lets it work indoors: instant at 2/2, as Guzu's tooltip showed.",
+   "Still a 3 sec cast, but Improved Ghost Wolf takes 1 sec off at rank 1 and all 3 at rank 2, and lets it work indoors: instant at 2/2.",
    "spell_nature_spiritwolf"
   ],
   [

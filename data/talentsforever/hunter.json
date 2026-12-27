@@ -1,6 +1,6 @@
 {
  "_readme": "talentsforever.com data export for the Hunter. Fan-made WoW Forever talent calculator; talents, racials, Legacy perks and the class spellbooks come from the WoW Forever client's own data files (the site began as frame-by-frame reads of the BlizzCon 2026 demo), so numbers can lag live tuning. A class can carry the server's hotfixes over the build it was read from, where the client's files do not have them: that class's talents.source line says so and names the days, and a spell rank a hotfix changed names it in its src. talents: per class, trees with talents (row/col are 1-based grid positions, max is the rank cap, desc lists the tooltip text of each rank, rank 1 first, as the client's files give it at level 60, or in the game's own words where a rank was read in game; confirmed lists the ranks whose text is real and not an estimate, which is every rank for trees from the beta client; classic compares the talent with Classic Era: status same, moved, changed or new, Classic's tree, row, col, rank count and rank 1 text, and renamed, note or replaces where they apply). spellbooks: per class, every trainer spell to level 60 with every rank (levels = the level each rank is learned at; checked = that class's city trainer was read in game, the rest are from the files only; the General tab is kept by hand from the demo and in-game reads). spell_desc: tooltip text keyed class|spell|rank, s=beta means the beta client's text at level 60 with no gear, s=demo means read off the BlizzCon demo footage, or read in game where src begins Read in game, s=classic means Wowhead Classic fallback, nt=1, 2, 3 or 4 means the class trainer does not sell that rank (1 portal trainer, 2 tome, quest or drop, 3 comes with the talent: taking the talent puts it in the book, 4 not sold by the class trainer, checked in game, and where it is learned is not known yet), ns=quest means a class quest teaches it (Wowhead Forever and Blizzard's notes), not a trainer read. racials and legacy: racial abilities and the Legacy perk trees. License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). You may copy, adapt and republish this data, including commercially, as long as you credit talentsforever.com with a link. Game names, icons and tooltip text belong to Blizzard Entertainment.",
- "generated": "2026-12-21",
+ "generated": "2026-12-25",
  "class": "Hunter",
  "talents": {
   "icon": "class_hunter",
@@ -76,7 +76,8 @@
        "row": 1,
        "col": 3,
        "max": 5,
-       "text": "Increases the Health of your pets by 3%."
+       "text": "Increases the Health of your pets by 3%.",
+       "note": "takes in Classic's Thick Hide too, the pets' Armor"
       }
      },
      {
@@ -760,7 +761,7 @@
        "max": 1,
        "text": "Increases the attack power of party members within 45 yards by 50. Lasts 30 min.",
        "moved": true,
-       "note": "no longer requires Barrage"
+       "note": "no longer requires Barrage, Classic's rank 1 was a level 40 spell, which is Forever's rank 3 (45 Ranged Attack Power); ranks 1 and 2 are new and lower"
       }
      },
      {
@@ -1101,7 +1102,7 @@
       ],
       "src": "beta",
       "classic": {
-       "status": "changed",
+       "status": "moved",
        "tree": "Survival",
        "row": 3,
        "col": 2,
@@ -1237,9 +1238,14 @@
       ],
       "src": "beta",
       "classic": {
-       "status": "new",
+       "status": "changed",
+       "tree": "Survival",
+       "row": 4,
+       "col": 1,
+       "max": 2,
+       "text": "Decreases the chance enemies will resist trap effects by 5%.",
+       "renamed": "Trap Mastery",
        "replaces": [
-        "Trap Mastery",
         "Improved Feign Death"
        ]
       }
@@ -1295,7 +1301,8 @@
        "col": 3,
        "max": 1,
        "text": "A strike that becomes active after parrying an opponent's attack. This attack deals 40 damage and immobilizes the target for 5 sec. Counterattack cannot be blocked, dodged, or parried.",
-       "moved": true
+       "moved": true,
+       "note": "Classic's rank 1 was a level 30 spell, which is Forever's rank 2 (50% weapon damage plus 20); the rank 1 this talent teaches at level 25 is new and lower"
       }
      },
      {
@@ -3230,9 +3237,8 @@
    "r": "",
    "lv": "",
    "id": null,
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Lets the Hunter train his pet with various abilities that he has learned."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Hunter|Dual Wield|Passive": {
    "l": [
@@ -3261,7 +3267,7 @@
    "r": "",
    "lv": "",
    "id": 1293712,
-   "fx": "Mail joins the list at level 40, per the beta client's files."
+   "fx": "Mail joins the list at level 40."
   },
   "Hunter|Dodge|Passive": {
    "l": [
@@ -3546,7 +3552,9 @@
    "lv": "Learned at level 60",
    "id": 25296,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "book"
   },
   "Hunter|Aspect of the Monkey|": {
    "l": [
@@ -3566,18 +3574,8 @@
    "lv": "Learned at level 4",
    "id": 13163,
    "sc": "Nature",
-   "cs": "changed",
-   "ck": "r",
-   "cl": [
-    [
-     "20 Mana",
-     ""
-    ],
-    [
-     "Instant",
-     ""
-    ]
-   ]
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Hunter|Aspect of the Pack|": {
    "l": [
@@ -3698,7 +3696,9 @@
    "lv": "Learned at level 10",
    "id": 883,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Hunter|Dismiss Pet|": {
    "l": [
@@ -3718,7 +3718,9 @@
    "lv": "Learned at level 10",
    "id": 2641,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Hunter|Eagle Eye|": {
    "l": [
@@ -3780,7 +3782,9 @@
    "lv": "Learned at level 10",
    "id": 6991,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Hunter|Intimidation|": {
    "l": [
@@ -4033,7 +4037,9 @@
    "lv": "Learned at level 10",
    "id": 982,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Hunter|Scare Beast|Rank 1": {
    "l": [
@@ -4194,7 +4200,9 @@
    "lv": "Learned at level 10",
    "id": 1515,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Hunter|Tranquilizing Shot|": {
    "l": [
@@ -4214,7 +4222,9 @@
    "lv": "Learned at level 60",
    "id": 19801,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "book"
   },
   "Hunter|Aimed Shot|Rank 1": {
    "l": [
@@ -4426,7 +4436,7 @@
    "lv": "Learned at level 6",
    "id": 3044,
    "sc": "Arcane",
-   "fx": "Blizzard's 2 Nov notes raise its attack power share from 0.1 to 0.15, a number the tooltip does not show.",
+   "fx": "Blizzard's 2 Nov notes raised its attack power share from 0.1 to 0.15, before the 4 Dec cut of about 30%. The tooltip does not show the share.",
    "cs": "changed",
    "ck": "r",
    "cd": "An instant shot that causes 13 Arcane damage.",
@@ -4459,7 +4469,7 @@
    "lv": "Learned at level 12",
    "id": 14281,
    "sc": "Arcane",
-   "fx": "Blizzard's 2 Nov notes raise its attack power share from 0.1 to 0.15, a number the tooltip does not show.",
+   "fx": "Blizzard's 2 Nov notes raised its attack power share from 0.1 to 0.15, before the 4 Dec cut of about 30%. The tooltip does not show the share.",
    "cs": "changed",
    "ck": "r",
    "cd": "An instant shot that causes 21 Arcane damage.",
@@ -4492,7 +4502,7 @@
    "lv": "Learned at level 20",
    "id": 14282,
    "sc": "Arcane",
-   "fx": "Blizzard's 2 Nov notes raise its attack power share from 0.1 to 0.15, a number the tooltip does not show.",
+   "fx": "Blizzard's 2 Nov notes raised its attack power share from 0.1 to 0.15, before the 4 Dec cut of about 30%. The tooltip does not show the share.",
    "cs": "changed",
    "ck": "r",
    "cd": "An instant shot that causes 33 Arcane damage.",
@@ -4525,7 +4535,7 @@
    "lv": "Learned at level 28",
    "id": 14283,
    "sc": "Arcane",
-   "fx": "Blizzard's 2 Nov notes raise its attack power share from 0.1 to 0.15, a number the tooltip does not show.",
+   "fx": "Blizzard's 2 Nov notes raised its attack power share from 0.1 to 0.15, before the 4 Dec cut of about 30%. The tooltip does not show the share.",
    "cs": "changed",
    "ck": "r",
    "cd": "An instant shot that causes 59 Arcane damage.",
@@ -4558,7 +4568,7 @@
    "lv": "Learned at level 36",
    "id": 14284,
    "sc": "Arcane",
-   "fx": "Blizzard's 2 Nov notes raise its attack power share from 0.1 to 0.15, a number the tooltip does not show.",
+   "fx": "Blizzard's 2 Nov notes raised its attack power share from 0.1 to 0.15, before the 4 Dec cut of about 30%. The tooltip does not show the share.",
    "cs": "changed",
    "ck": "r",
    "cd": "An instant shot that causes 83 Arcane damage.",
@@ -4591,7 +4601,7 @@
    "lv": "Learned at level 44",
    "id": 14285,
    "sc": "Arcane",
-   "fx": "Blizzard's 2 Nov notes raise its attack power share from 0.1 to 0.15, a number the tooltip does not show.",
+   "fx": "Blizzard's 2 Nov notes raised its attack power share from 0.1 to 0.15, before the 4 Dec cut of about 30%. The tooltip does not show the share.",
    "cs": "changed",
    "ck": "r",
    "cd": "An instant shot that causes 115 Arcane damage.",
@@ -4624,7 +4634,7 @@
    "lv": "Learned at level 52",
    "id": 14286,
    "sc": "Arcane",
-   "fx": "Blizzard's 2 Nov notes raise its attack power share from 0.1 to 0.15, a number the tooltip does not show.",
+   "fx": "Blizzard's 2 Nov notes raised its attack power share from 0.1 to 0.15, before the 4 Dec cut of about 30%. The tooltip does not show the share.",
    "cs": "changed",
    "ck": "r",
    "cd": "An instant shot that causes 145 Arcane damage.",
@@ -4657,7 +4667,7 @@
    "lv": "Learned at level 60",
    "id": 14287,
    "sc": "Arcane",
-   "fx": "Blizzard's 2 Nov notes raise its attack power share from 0.1 to 0.15, a number the tooltip does not show.",
+   "fx": "Blizzard's 2 Nov notes raised its attack power share from 0.1 to 0.15, before the 4 Dec cut of about 30%. The tooltip does not show the share.",
    "cs": "changed",
    "ck": "r",
    "cd": "An instant shot that causes 183 Arcane damage.",
@@ -4690,7 +4700,7 @@
    "lv": "Learned at level 1",
    "id": 75,
    "sc": "Physical",
-   "fx": "Since build 70425 you stand still for 0.5 sec before it shoots, as in early World of Warcraft (Blizzard's 15 Oct notes).",
+   "fx": "You stand still for 0.5 sec before it shoots, as in early World of Warcraft (Blizzard's 15 Oct notes).",
    "cs": "same"
   },
   "Hunter|Concussive Shot|": {
@@ -4961,10 +4971,11 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "r",
-   "cd": "Fires several missiles, hitting 3 targets.",
+   "cd": "Fires several missiles, hitting 3 targets for an additional 150 damage.",
+   "cx": "Classic's had 5 ranks. The Classic numbers here are its last rank's, learned at level 60.",
    "cl": [
     [
-     "100 Mana",
+     "230 Mana",
      "8-35 yd range"
     ],
     [
@@ -5036,10 +5047,11 @@
    "sc": "Nature",
    "cs": "changed",
    "ck": "r",
-   "cd": "Stings the target, reducing Strength and Agility by 20 for 20 sec. Only one Sting per Hunter can be active on any one target.",
+   "cd": "Stings the target, reducing Strength and Agility by 68 for 20 sec. Only one Sting per Hunter can be active on any one target.",
+   "cx": "Classic's had 4 ranks. The Classic numbers here are its last rank's, learned at level 52.",
    "cl": [
     [
-     "70 Mana",
+     "165 Mana",
      "8-35 yd range"
     ],
     [
@@ -5251,7 +5263,9 @@
    "fx": "Blizzard's 2 Nov notes raise its attack power share per tick from 3% to 5%, a number the tooltip does not show.",
    "cs": "changed",
    "ck": "n",
-   "cd": "Stings the target, causing 555 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target."
+   "cd": "Stings the target, causing 555 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target.",
+   "nt": 2,
+   "ns": "book"
   },
   "Hunter|Sniper Shot|Rank 1": {
    "l": [
@@ -5630,21 +5644,10 @@
    "lv": "Learned at level 25",
    "id": 19306,
    "sc": "Physical",
-   "fx": "Row 4 of Survival opens at level 25 (20 with the Legacy perk Talented at 5/5), so that is when the talent can give it. The game files still put the spell itself at level 30.",
+   "fx": "You can take it at level 25, when row 4 of Survival opens (20 with the Legacy perk Talented at 5/5).",
    "nt": 3,
-   "cs": "changed",
-   "ck": "r",
-   "cd": "A strike that becomes active after parrying an opponent's attack. This attack deals 40 damage and immobilizes the target for 5 sec. Counterattack cannot be blocked, dodged, or parried.",
-   "cl": [
-    [
-     "45 Mana",
-     "Melee Range"
-    ],
-    [
-     "Instant",
-     "5 sec cooldown"
-    ]
-   ]
+   "cs": "new",
+   "cn": "New in Forever. A new low rank. Classic's Counterattack began at level 30, which is Forever's rank 2."
   },
   "Hunter|Counterattack|Rank 2": {
    "l": [
@@ -5664,8 +5667,9 @@
    "lv": "Learned at level 30",
    "id": 1242634,
    "sc": "Physical",
-   "cs": "new",
-   "cn": "New in Forever. A new rank between Classic's first and second. Classic's ranks are Forever's 1, 3 and 4."
+   "cs": "changed",
+   "ck": "r",
+   "cd": "A strike that becomes active after parrying an opponent's attack. This attack deals 40 damage and immobilizes the target for 5 sec. Counterattack cannot be blocked, dodged, or parried."
   },
   "Hunter|Counterattack|Rank 3": {
    "l": [
@@ -5911,9 +5915,8 @@
    "lv": "Learned at level 30",
    "id": 5384,
    "sc": "Physical",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Feign death which may trick enemies into ignoring you. Lasts up to 6 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Hunter|Freezing Trap|Rank 1": {
    "l": [
@@ -7691,7 +7694,7 @@
      "15 sec cooldown"
     ],
     [
-     "Pet: Crocilisk",
+     "Pet: Crocolisk",
      ""
     ]
    ],
@@ -7715,7 +7718,7 @@
      "15 sec cooldown"
     ],
     [
-     "Pet: Crocilisk",
+     "Pet: Crocolisk",
      ""
     ]
    ],
@@ -7739,7 +7742,7 @@
      "15 sec cooldown"
     ],
     [
-     "Pet: Crocilisk",
+     "Pet: Crocolisk",
      ""
     ]
    ],
@@ -7763,7 +7766,7 @@
      "15 sec cooldown"
     ],
     [
-     "Pet: Crocilisk",
+     "Pet: Crocolisk",
      ""
     ]
    ],
@@ -7787,7 +7790,7 @@
      "15 sec cooldown"
     ],
     [
-     "Pet: Crocilisk",
+     "Pet: Crocolisk",
      ""
     ]
    ],
@@ -10120,7 +10123,7 @@
      ],
      [
       "Cultivation",
-      "Instant. Cultivate a nearby herb, growing a duplicate you can harvest without requiring Herbalism skill. Each herb may only be cultivated once. In play it goes on a 15 min cooldown, though its tooltip shows none.",
+      "Instant, 15 min cooldown. Cultivate a nearby herb, growing a duplicate you can harvest without requiring Herbalism skill. Each herb may only be cultivated once.",
       "inv_misc_flower_01"
      ],
      [
@@ -10183,7 +10186,7 @@
      ],
      [
       "Skysight",
-      "0.5 sec cast, 2 min cooldown. Increases your movement speed by 15% for 15 sec. Used at an elemental convergence it also grants Charged for 1 hour, which raises the bonus to 30%. Charged persists through death and ends when you enter a raid.",
+      "0.5 sec cast, 2 min cooldown. Increases your movement and mounted movement speed by 15% for 30 sec. Used at an elemental convergence it also grants Charged for 1 hour, which raises the bonus to 30%. Charged persists through death and ends when you enter a raid.",
       "ability_skyreach_lens_flare"
      ],
      [
@@ -10260,7 +10263,7 @@
      [
       "Artisan's Precision",
       "Increases hit chance with spells and attacks by 1%.",
-      "ability_marksmanship"
+      "inv_hammer_09"
      ],
      [
       "Big Game Hunter",
@@ -10341,17 +10344,17 @@
  "class_abilities": [
   [
    "Aimed Shot",
-   "Trainable now, not a talent, and quicker: 2 sec cast (Classic 3), 6 sec cooldown shared with Multi-Shot. Level 20, ranks to 60. A reader caught the cast time on Xaryu's stream.",
+   "Trainable now, not a talent, and quicker: 2 sec cast (Classic 3), 6 sec cooldown shared with Multi-Shot. Level 20, ranks to 60.",
    "inv_spear_07"
   ],
   [
    "Call Owl",
-   "Call Pet is named after your pet. The demo Hunter's read Call Owl.",
+   "Call Pet is named after your pet: with an owl it reads Call Owl.",
    "ability_hunter_beastcall"
   ],
   [
    "Aspect of the Beast",
-   "Changed: rank 1 makes you untrackable and adds 50 melee attack power (Classic: untrackable only). Spotted by a reader on Xaryu's stream.",
+   "Changed: untrackable as in Classic, and it adds melee attack power now, 50 at rank 1 (level 30) up to 110 at rank 4 (level 60).",
    "ability_mount_pinktiger"
   ]
  ],

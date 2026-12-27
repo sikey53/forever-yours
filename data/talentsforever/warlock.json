@@ -1,6 +1,6 @@
 {
  "_readme": "talentsforever.com data export for the Warlock. Fan-made WoW Forever talent calculator; talents, racials, Legacy perks and the class spellbooks come from the WoW Forever client's own data files (the site began as frame-by-frame reads of the BlizzCon 2026 demo), so numbers can lag live tuning. A class can carry the server's hotfixes over the build it was read from, where the client's files do not have them: that class's talents.source line says so and names the days, and a spell rank a hotfix changed names it in its src. talents: per class, trees with talents (row/col are 1-based grid positions, max is the rank cap, desc lists the tooltip text of each rank, rank 1 first, as the client's files give it at level 60, or in the game's own words where a rank was read in game; confirmed lists the ranks whose text is real and not an estimate, which is every rank for trees from the beta client; classic compares the talent with Classic Era: status same, moved, changed or new, Classic's tree, row, col, rank count and rank 1 text, and renamed, note or replaces where they apply). spellbooks: per class, every trainer spell to level 60 with every rank (levels = the level each rank is learned at; checked = that class's city trainer was read in game, the rest are from the files only; the General tab is kept by hand from the demo and in-game reads). spell_desc: tooltip text keyed class|spell|rank, s=beta means the beta client's text at level 60 with no gear, s=demo means read off the BlizzCon demo footage, or read in game where src begins Read in game, s=classic means Wowhead Classic fallback, nt=1, 2, 3 or 4 means the class trainer does not sell that rank (1 portal trainer, 2 tome, quest or drop, 3 comes with the talent: taking the talent puts it in the book, 4 not sold by the class trainer, checked in game, and where it is learned is not known yet), ns=quest means a class quest teaches it (Wowhead Forever and Blizzard's notes), not a trainer read. racials and legacy: racial abilities and the Legacy perk trees. License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). You may copy, adapt and republish this data, including commercially, as long as you credit talentsforever.com with a link. Game names, icons and tooltip text belong to Blizzard Entertainment.",
- "generated": "2026-12-21",
+ "generated": "2026-12-25",
  "class": "Warlock",
  "talents": {
   "icon": "class_warlock",
@@ -146,7 +146,13 @@
       ],
       "src": "beta",
       "classic": {
-       "status": "new"
+       "status": "changed",
+       "tree": "Affliction",
+       "row": 2,
+       "col": 2,
+       "max": 2,
+       "text": "Gives you a 50% chance to get a 100% increase to your Mana regeneration for 10 sec if the target is killed by you while you drain its soul. In addition your Mana may continue to regenerate while casting at 50% of normal.",
+       "renamed": "Improved Drain Soul"
       }
      },
      {
@@ -244,7 +250,7 @@
       "src": "beta",
       "cost": "Instant | 3 min cooldown",
       "classic": {
-       "status": "changed",
+       "status": "same",
        "tree": "Affliction",
        "row": 3,
        "col": 3,
@@ -473,12 +479,6 @@
       "name": "Improved Curse of Weakness",
       "max": 3,
       "text": "Increases the effect of your Curse of Weakness by 6%.",
-      "row": 2
-     },
-     {
-      "name": "Improved Drain Soul",
-      "max": 2,
-      "text": "Gives you a 50% chance to get a 100% increase to your Mana regeneration for 10 sec if the target is killed by you while you drain its soul. In addition your Mana may continue to regenerate while casting at 50% of normal.",
       "row": 2
      },
      {
@@ -925,7 +925,7 @@
       "req": "Demonic Sacrifice",
       "cost": "20% of base mana | 100 yd range | Instant",
       "classic": {
-       "status": "changed",
+       "status": "moved",
        "tree": "Demonology",
        "row": 7,
        "col": 2,
@@ -1371,7 +1371,7 @@
        "max": 1,
        "text": "Ignites a target that is already afflicted by Immolate, dealing 249 to 315 Fire damage and consuming the Immolate spell.",
        "moved": true,
-       "note": "no longer requires Improved Immolate"
+       "note": "no longer requires Improved Immolate, Classic's rank 1 was a level 40 spell, which is Forever's rank 3 (134 to 170 Fire damage); ranks 1 and 2 are new and lower"
       }
      },
      {
@@ -1393,7 +1393,7 @@
       "src": "beta",
       "req": "Intensity",
       "classic": {
-       "status": "changed",
+       "status": "same",
        "tree": "Destruction",
        "row": 5,
        "col": 1,
@@ -2969,7 +2969,7 @@
    "r": "",
    "lv": "",
    "id": 5019,
-   "fx": "With a wand equipped, the game shows the wand's speed as a cooldown and no Requires Wands line. Since build 70425 you stand still for 0.5 sec before it shoots (Blizzard's 15 Oct notes)."
+   "fx": "With a wand on, the game shows the wand's speed as a cooldown. You stand still for 0.5 sec before it shoots (Blizzard's 15 Oct notes)."
   },
   "Warlock|Armor Proficiency|Passive": {
    "l": [
@@ -3029,9 +3029,8 @@
    "id": 18288,
    "sc": "Shadow",
    "nt": 3,
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Increases the effect of your next Curse of Weakness or Curse of Agony by 50%, or your next Curse of Exhaustion by 20%. Lasts 30 sec."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Bane of Agony|Rank 1": {
    "l": [
@@ -3457,7 +3456,9 @@
      "scales with 16.7% of spell power (per tick)",
      ""
     ]
-   ]
+   ],
+   "nt": 2,
+   "ns": "book"
   },
   "Warlock|Curse of Exhaustion|": {
    "l": [
@@ -3589,7 +3590,7 @@
    "id": 440892,
    "sc": "Shadow",
    "cs": "new",
-   "cn": "New in Forever. A new low rank. Classic's Curse of the Elements began at level 32, which is Forever's rank 2."
+   "cn": "New in Forever. A new low rank. Classic's Curse of the Elements began at level 32. That rank is Forever's rank 2, at level 30."
   },
   "Warlock|Curse of the Elements|Rank 2": {
    "l": [
@@ -3675,9 +3676,8 @@
    "lv": "Learned at level 26",
    "id": 1714,
    "sc": "Shadow",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Forces the target to speak in Demonic, slowing the casting time of all spells by 50%. Only one Curse per Warlock can be active on any one target. Lasts 30 sec."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Curse of Tongues|Rank 2": {
    "l": [
@@ -3697,9 +3697,8 @@
    "lv": "Learned at level 50",
    "id": 11719,
    "sc": "Shadow",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Forces the target to speak in Demonic, slowing the casting time of all spells by 60%. Only one Curse per Warlock can be active on any one target. Lasts 30 sec."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Curse of Weakness|Rank 1": {
    "l": [
@@ -5079,9 +5078,8 @@
    "lv": "Learned at level 20",
    "id": 706,
    "sc": "Shadow",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Protects the caster, increasing armor by 210, Shadow resistance by 3 and restores 7 health every 5 sec. for 30 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Demon Armor|Rank 2": {
    "l": [
@@ -5101,9 +5099,8 @@
    "lv": "Learned at level 30",
    "id": 1086,
    "sc": "Shadow",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Protects the caster, increasing armor by 300, Shadow resistance by 6 and restores 9 health every 5 sec. for 30 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Demon Armor|Rank 3": {
    "l": [
@@ -5123,9 +5120,8 @@
    "lv": "Learned at level 40",
    "id": 11733,
    "sc": "Shadow",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Protects the caster, increasing armor by 390, Shadow resistance by 9 and restores 11 health every 5 sec. for 30 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Demon Armor|Rank 4": {
    "l": [
@@ -5145,9 +5141,8 @@
    "lv": "Learned at level 50",
    "id": 11734,
    "sc": "Shadow",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Protects the caster, increasing armor by 480, Shadow resistance by 12 and restores 13 health every 5 sec. for 30 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Demon Armor|Rank 5": {
    "l": [
@@ -5167,9 +5162,8 @@
    "lv": "Learned at level 60",
    "id": 11735,
    "sc": "Shadow",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Protects the caster, increasing armor by 570, Shadow resistance by 15 and restores 15 health every 5 sec. for 30 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Demon Skin|Rank 1": {
    "l": [
@@ -5189,9 +5183,8 @@
    "lv": "Learned at level 1",
    "id": 687,
    "sc": "Shadow",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Protects the caster, increasing armor by 40 and restores 3 Health per 5 sec. for 30 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Demon Skin|Rank 2": {
    "l": [
@@ -5211,9 +5204,8 @@
    "lv": "Learned at level 10",
    "id": 696,
    "sc": "Shadow",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Protects the caster, increasing armor by 120 and restores 5 Health per 5 sec. for 30 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Demonic Sacrifice|": {
    "l": [
@@ -5561,7 +5553,9 @@
    "id": 1122,
    "co": "100% of spell power (direct)",
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Warlock|Ritual of Doom|": {
    "l": [
@@ -5585,7 +5579,9 @@
    "lv": "Learned at level 60",
    "id": 18540,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Warlock|Ritual of Summoning|": {
    "l": [
@@ -5705,7 +5701,9 @@
    "lv": "Learned at level 60",
    "id": 28610,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "book"
   },
   "Warlock|Soul Link|": {
    "l": [
@@ -5726,9 +5724,8 @@
    "id": 19028,
    "sc": "Shadow",
    "nt": 3,
-   "cs": "changed",
-   "ck": "r",
-   "cd": "When active, 30% of all damage taken by the caster is taken by your Imp, Voidwalker, Succubus, Incubus, or Felhunter demon instead. In addition, both the demon and master will inflict 3% more damage. Lasts as long as the demon is active."
+   "cs": "same",
+   "cx": "The spell does the same. Its talent is in Demonology row 5 now, in Classic row 7."
   },
   "Warlock|Subjugate Demon|Rank 1": {
    "l": [
@@ -5824,7 +5821,9 @@
    "lv": "Learned at level 30",
    "id": 691,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Warlock|Summon Imp|Summon": {
    "l": [
@@ -5868,7 +5867,9 @@
    "lv": "Learned at level 20",
    "id": 713,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Warlock|Summon Succubus|Summon": {
    "l": [
@@ -5892,7 +5893,9 @@
    "lv": "Learned at level 20",
    "id": 712,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Warlock|Summon Voidwalker|Summon": {
    "l": [
@@ -5916,7 +5919,9 @@
    "lv": "Learned at level 10",
    "id": 697,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Warlock|Unending Breath|": {
    "l": [
@@ -6361,7 +6366,9 @@
    "sc": "Fire",
    "cs": "changed",
    "ck": "n",
-   "cd": "Burns the enemy for 279 Fire damage and then an additional 510 Fire damage over 15 sec."
+   "cd": "Burns the enemy for 279 Fire damage and then an additional 510 Fire damage over 15 sec.",
+   "nt": 2,
+   "ns": "book"
   },
   "Warlock|Incinerate|Rank 1": {
    "l": [
@@ -6913,7 +6920,9 @@
    "sc": "Shadow",
    "cs": "changed",
    "ck": "n",
-   "cd": "Sends a shadowy bolt at the enemy, causing 482 to 538 Shadow damage."
+   "cd": "Sends a shadowy bolt at the enemy, causing 482 to 538 Shadow damage.",
+   "nt": 2,
+   "ns": "book"
   },
   "Warlock|Shadowburn|Rank 1": {
    "l": [
@@ -7604,9 +7613,8 @@
    "lv": "Learned at level 14",
    "id": 2947,
    "sc": "Fire",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Surrounds the target in a shield of fire. Every strike against the target causes 5 Fire damage to the attacker. Lasts 3 min. The caster cannot cast Fire Shield on himself."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Fire Shield|Rank 2": {
    "l": [
@@ -7630,9 +7638,8 @@
    "lv": "Learned at level 24",
    "id": 8316,
    "sc": "Fire",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Surrounds the target in a shield of fire. Every strike against the target causes 7 Fire damage to the attacker. Lasts 3 min. The caster cannot cast Fire Shield on himself."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Fire Shield|Rank 3": {
    "l": [
@@ -7656,9 +7663,8 @@
    "lv": "Learned at level 34",
    "id": 8317,
    "sc": "Fire",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Surrounds the target in a shield of fire. Every strike against the target causes 9 Fire damage to the attacker. Lasts 3 min. The caster cannot cast Fire Shield on himself."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Fire Shield|Rank 4": {
    "l": [
@@ -7682,9 +7688,8 @@
    "lv": "Learned at level 44",
    "id": 11770,
    "sc": "Fire",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Surrounds the target in a shield of fire. Every strike against the target causes 11 Fire damage to the attacker. Lasts 3 min. The caster cannot cast Fire Shield on himself."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Fire Shield|Rank 5": {
    "l": [
@@ -7708,9 +7713,8 @@
    "lv": "Learned at level 54",
    "id": 11771,
    "sc": "Fire",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Surrounds the target in a shield of fire. Every strike against the target causes 13 Fire damage to the attacker. Lasts 3 min. The caster cannot cast Fire Shield on himself."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Firebolt|Rank 1": {
    "l": [
@@ -8105,9 +8109,8 @@
    "lv": "Learned at level 42",
    "id": 19480,
    "sc": "Shadow",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Increases the stealth detection of all party members within 30 yds of the Felhunter."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Warlock|Phase Shift|": {
    "l": [
@@ -8655,7 +8658,9 @@
    "lv": "Learned at level 10",
    "id": 3716,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it makes about half again as much threat as in Classic: 70, 115, 190, 320, 450 and 600 at ranks 1 to 6, in Classic 45, 75, 125, 215, 300 and 395."
   },
   "Warlock|Torment|Rank 2": {
    "l": [
@@ -8679,7 +8684,9 @@
    "lv": "Learned at level 20",
    "id": 7809,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it makes about half again as much threat as in Classic: 70, 115, 190, 320, 450 and 600 at ranks 1 to 6, in Classic 45, 75, 125, 215, 300 and 395."
   },
   "Warlock|Torment|Rank 3": {
    "l": [
@@ -8703,7 +8710,9 @@
    "lv": "Learned at level 30",
    "id": 7810,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it makes about half again as much threat as in Classic: 70, 115, 190, 320, 450 and 600 at ranks 1 to 6, in Classic 45, 75, 125, 215, 300 and 395."
   },
   "Warlock|Torment|Rank 4": {
    "l": [
@@ -8727,7 +8736,9 @@
    "lv": "Learned at level 40",
    "id": 7811,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it makes about half again as much threat as in Classic: 70, 115, 190, 320, 450 and 600 at ranks 1 to 6, in Classic 45, 75, 125, 215, 300 and 395."
   },
   "Warlock|Torment|Rank 5": {
    "l": [
@@ -8751,7 +8762,9 @@
    "lv": "Learned at level 50",
    "id": 11774,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it makes about half again as much threat as in Classic: 70, 115, 190, 320, 450 and 600 at ranks 1 to 6, in Classic 45, 75, 125, 215, 300 and 395."
   },
   "Warlock|Torment|Rank 6": {
    "l": [
@@ -8775,7 +8788,9 @@
    "lv": "Learned at level 60",
    "id": 11775,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it makes about half again as much threat as in Classic: 70, 115, 190, 320, 450 and 600 at ranks 1 to 6, in Classic 45, 75, 125, 215, 300 and 395."
   }
  },
  "races": {
@@ -8959,7 +8974,7 @@
      ],
      [
       "Eureka!",
-      "Instant, 2 min cooldown. For 8 sec, your non-periodic damaging abilities cost 10% less (Mana, Rage or Energy) and deal 10% more damage. For Priests, your non-periodic damaging or healing abilities cost 10% less Mana and do 10% more damage or healing. Periodic effects get nothing from it; a channeled spell is not periodic. The Mage's own tooltip is the one that leaves out non-periodic.",
+      "Instant, 2 min cooldown. For 8 sec, your non-periodic damaging abilities cost 10% less (Mana, Rage or Energy) and deal 10% more damage. For Priests, your non-periodic damaging or healing abilities cost 10% less Mana and do 10% more damage or healing. Periodic effects get nothing from it; a channeled spell is not periodic.",
       "inv_gnometoy"
      ]
     ]

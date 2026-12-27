@@ -1,6 +1,6 @@
 {
  "_readme": "talentsforever.com data export for the Priest. Fan-made WoW Forever talent calculator; talents, racials, Legacy perks and the class spellbooks come from the WoW Forever client's own data files (the site began as frame-by-frame reads of the BlizzCon 2026 demo), so numbers can lag live tuning. A class can carry the server's hotfixes over the build it was read from, where the client's files do not have them: that class's talents.source line says so and names the days, and a spell rank a hotfix changed names it in its src. talents: per class, trees with talents (row/col are 1-based grid positions, max is the rank cap, desc lists the tooltip text of each rank, rank 1 first, as the client's files give it at level 60, or in the game's own words where a rank was read in game; confirmed lists the ranks whose text is real and not an estimate, which is every rank for trees from the beta client; classic compares the talent with Classic Era: status same, moved, changed or new, Classic's tree, row, col, rank count and rank 1 text, and renamed, note or replaces where they apply). spellbooks: per class, every trainer spell to level 60 with every rank (levels = the level each rank is learned at; checked = that class's city trainer was read in game, the rest are from the files only; the General tab is kept by hand from the demo and in-game reads). spell_desc: tooltip text keyed class|spell|rank, s=beta means the beta client's text at level 60 with no gear, s=demo means read off the BlizzCon demo footage, or read in game where src begins Read in game, s=classic means Wowhead Classic fallback, nt=1, 2, 3 or 4 means the class trainer does not sell that rank (1 portal trainer, 2 tome, quest or drop, 3 comes with the talent: taking the talent puts it in the book, 4 not sold by the class trainer, checked in game, and where it is learned is not known yet), ns=quest means a class quest teaches it (Wowhead Forever and Blizzard's notes), not a trainer read. racials and legacy: racial abilities and the Legacy perk trees. License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). You may copy, adapt and republish this data, including commercially, as long as you credit talentsforever.com with a link. Game names, icons and tooltip text belong to Blizzard Entertainment.",
- "generated": "2026-12-21",
+ "generated": "2026-12-25",
  "class": "Priest",
  "talents": {
   "icon": "class_priest",
@@ -247,7 +247,7 @@
       "src": "beta",
       "cost": "Instant | 3 min cooldown",
       "classic": {
-       "status": "changed",
+       "status": "same",
        "tree": "Discipline",
        "row": 3,
        "col": 2,
@@ -603,12 +603,13 @@
       ],
       "src": "beta",
       "classic": {
-       "status": "same",
+       "status": "changed",
        "tree": "Holy",
        "row": 1,
        "col": 3,
        "max": 5,
-       "text": "Increases the critical effect chance of your Holy spells by 1%."
+       "text": "Increases the critical effect chance of your Holy spells by 1%.",
+       "note": "now counts for Renew too, which can crit now"
       }
      },
      {
@@ -1449,7 +1450,7 @@
       ],
       "src": "beta",
       "classic": {
-       "status": "changed",
+       "status": "same",
        "tree": "Shadow",
        "row": 6,
        "col": 3,
@@ -2894,7 +2895,7 @@
    "r": "",
    "lv": "",
    "id": 5019,
-   "fx": "With a wand equipped, the game shows the wand's speed as a cooldown and no Requires Wands line. Since build 70425 you stand still for 0.5 sec before it shoots (Blizzard's 15 Oct notes)."
+   "fx": "With a wand on, the game shows the wand's speed as a cooldown. You stand still for 0.5 sec before it shoots (Blizzard's 15 Oct notes)."
   },
   "Priest|Armor Proficiency|Passive": {
    "l": [
@@ -2957,7 +2958,9 @@
    "lv": "Learned at level 10",
    "id": 1277455,
    "sc": "Holy",
-   "cs": "new"
+   "cs": "new",
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Contingency Plan|Rank 1": {
    "l": [
@@ -2978,7 +2981,9 @@
    "id": 1277462,
    "co": "20% of spell power (per tick)",
    "sc": "Holy",
-   "cs": "new"
+   "cs": "new",
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Contingency Plan|Rank 2": {
    "l": [
@@ -3123,7 +3128,7 @@
    "id": 14752,
    "sc": "Holy",
    "cs": "note",
-   "cn": "Baseline now. In Classic this was a Discipline talent."
+   "cn": "Trained now. In Classic this was a Discipline talent."
   },
   "Priest|Divine Spirit|Rank 2": {
    "l": [
@@ -3211,17 +3216,20 @@
    "sc": "Holy",
    "cs": "changed",
    "ck": "r",
-   "cd": "Reduces ranged damage taken by 21 and increases chance to dodge by 10% for 15 sec.",
+   "cd": "Reduces ranged damage taken by 95 and increases chance to dodge by 10% for 15 sec.",
+   "cx": "Classic's had 5 ranks. The Classic numbers here are its last rank's, learned at level 60.",
    "cl": [
     [
-     "60 Mana",
+     "240 Mana",
      ""
     ],
     [
      "Instant",
      "5 min cooldown"
     ]
-   ]
+   ],
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Feedback|Rank 1": {
    "l": [
@@ -3252,7 +3260,9 @@
      "Instant",
      "3 min cooldown"
     ]
-   ]
+   ],
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Feedback|Rank 2": {
    "l": [
@@ -3513,9 +3523,8 @@
    "id": 14751,
    "sc": "Physical",
    "nt": 3,
-   "cs": "changed",
-   "ck": "r",
-   "cd": "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is capable of a critical effect."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Priest|Levitate|": {
    "l": [
@@ -3539,9 +3548,8 @@
    "lv": "Learned at level 34",
    "id": 1706,
    "sc": "Holy",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Allows the caster to levitate, floating a few feet above the ground. While levitating, you will fall at a reduced speed and travel over water-like surfaces. Any damage will cancel the effect. Lasts 2 min."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Priest|Mana Burn|Rank 1": {
    "l": [
@@ -4143,7 +4151,9 @@
    "sc": "Holy",
    "cs": "changed",
    "ck": "r",
-   "cd": "Power infuses the target's party, increasing their Stamina by 43 for 1 hour."
+   "cd": "Power infuses the target's party, increasing their Stamina by 43 for 1 hour.",
+   "nt": 2,
+   "ns": "book"
   },
   "Priest|Prayer of Fortitude|Rank 2": {
    "l": [
@@ -4169,7 +4179,9 @@
    "sc": "Holy",
    "cs": "changed",
    "ck": "r",
-   "cd": "Power infuses the target's party, increasing their Stamina by 54 for 1 hour."
+   "cd": "Power infuses the target's party, increasing their Stamina by 54 for 1 hour.",
+   "nt": 2,
+   "ns": "book"
   },
   "Priest|Prayer of Spirit|Rank 1": {
    "l": [
@@ -4293,7 +4305,9 @@
      ""
     ]
    ],
-   "cc": "10.4% of spell power (per tick)"
+   "cc": "10.4% of spell power (per tick)",
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Starshards|Rank 2": {
    "l": [
@@ -4516,7 +4530,9 @@
    "lv": "Learned at level 32",
    "id": 552,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Shadowform now. In Classic you could not."
   },
   "Priest|Chastise|Rank 1": {
    "l": [
@@ -4537,7 +4553,9 @@
    "id": 1277331,
    "co": "14.3% of spell power (direct)",
    "sc": "Holy",
-   "cs": "new"
+   "cs": "new",
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Chastise|Rank 2": {
    "l": [
@@ -4641,7 +4659,9 @@
    "lv": "Learned at level 14",
    "id": 528,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Shadowform now. In Classic you could not."
   },
   "Priest|Desperate Prayer|Rank 1": {
    "l": [
@@ -4667,7 +4687,9 @@
      "scales with 26.8% of spell power (heal)",
      ""
     ]
-   ]
+   ],
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Desperate Prayer|Rank 2": {
    "l": [
@@ -4809,7 +4831,9 @@
    "id": 1277370,
    "co": "42.9% of spell power (heal)",
    "sc": "Holy",
-   "cs": "new"
+   "cs": "new",
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Divine Grace|Rank 2": {
    "l": [
@@ -5243,7 +5267,9 @@
    "sc": "Holy",
    "cs": "changed",
    "ck": "n",
-   "cd": "A slow casting spell that heals a single target for 1,966 to 2,194."
+   "cd": "A slow casting spell that heals a single target for 1,966 to 2,194.",
+   "nt": 2,
+   "ns": "book"
   },
   "Priest|Heal|Rank 1": {
    "l": [
@@ -5920,7 +5946,9 @@
      "3 sec cast",
      ""
     ]
-   ]
+   ],
+   "nt": 2,
+   "ns": "book"
   },
   "Priest|Prayer of Mending|Rank 1": {
    "l": [
@@ -6224,7 +6252,9 @@
    "sc": "Holy",
    "cs": "changed",
    "ck": "n",
-   "cd": "Heals the target of 970 damage over 15 sec."
+   "cd": "Heals the target of 970 damage over 15 sec.",
+   "nt": 2,
+   "ns": "book"
   },
   "Priest|Resurrection|Rank 1": {
    "l": [
@@ -6244,7 +6274,9 @@
    "lv": "Learned at level 10",
    "id": 2006,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Shadowform now. In Classic you could not."
   },
   "Priest|Resurrection|Rank 2": {
    "l": [
@@ -6264,7 +6296,9 @@
    "lv": "Learned at level 22",
    "id": 2010,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Shadowform now. In Classic you could not."
   },
   "Priest|Resurrection|Rank 3": {
    "l": [
@@ -6284,7 +6318,9 @@
    "lv": "Learned at level 34",
    "id": 10880,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Shadowform now. In Classic you could not."
   },
   "Priest|Resurrection|Rank 4": {
    "l": [
@@ -6304,7 +6340,9 @@
    "lv": "Learned at level 46",
    "id": 10881,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Shadowform now. In Classic you could not."
   },
   "Priest|Resurrection|Rank 5": {
    "l": [
@@ -6324,7 +6362,9 @@
    "lv": "Learned at level 58",
    "id": 20770,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Shadowform now. In Classic you could not."
   },
   "Priest|Smite|Rank 1": {
    "l": [
@@ -6545,7 +6585,9 @@
    "lv": "Learned at level 20",
    "id": 1277324,
    "sc": "Shadow",
-   "cs": "new"
+   "cs": "new",
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Dark Sacrifice|Rank 2": {
    "l": [
@@ -6857,7 +6899,9 @@
    "lv": "Learned at level 8",
    "id": 586,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it takes five times as much off your threat as in Classic: 275, 775, 1,425, 2,200, 3,100 and 4,100 at ranks 1 to 6, in Classic 55, 155, 285, 440, 620 and 820."
   },
   "Priest|Fade|Rank 2": {
    "l": [
@@ -6877,7 +6921,9 @@
    "lv": "Learned at level 20",
    "id": 9578,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it takes five times as much off your threat as in Classic: 275, 775, 1,425, 2,200, 3,100 and 4,100 at ranks 1 to 6, in Classic 55, 155, 285, 440, 620 and 820."
   },
   "Priest|Fade|Rank 3": {
    "l": [
@@ -6897,7 +6943,9 @@
    "lv": "Learned at level 30",
    "id": 9579,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it takes five times as much off your threat as in Classic: 275, 775, 1,425, 2,200, 3,100 and 4,100 at ranks 1 to 6, in Classic 55, 155, 285, 440, 620 and 820."
   },
   "Priest|Fade|Rank 4": {
    "l": [
@@ -6917,7 +6965,9 @@
    "lv": "Learned at level 40",
    "id": 9592,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it takes five times as much off your threat as in Classic: 275, 775, 1,425, 2,200, 3,100 and 4,100 at ranks 1 to 6, in Classic 55, 155, 285, 440, 620 and 820."
   },
   "Priest|Fade|Rank 5": {
    "l": [
@@ -6937,7 +6987,9 @@
    "lv": "Learned at level 50",
    "id": 10941,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it takes five times as much off your threat as in Classic: 275, 775, 1,425, 2,200, 3,100 and 4,100 at ranks 1 to 6, in Classic 55, 155, 285, 440, 620 and 820."
   },
   "Priest|Fade|Rank 6": {
    "l": [
@@ -6957,7 +7009,9 @@
    "lv": "Learned at level 60",
    "id": 10942,
    "sc": "Shadow",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it takes five times as much off your threat as in Classic: 275, 775, 1,425, 2,200, 3,100 and 4,100 at ranks 1 to 6, in Classic 55, 155, 285, 440, 620 and 820."
   },
   "Priest|Hex of Weakness|Rank 1": {
    "l": [
@@ -6979,7 +7033,9 @@
    "sc": "Shadow",
    "cs": "changed",
    "ck": "r",
-   "cd": "Weakens the target enemy, reducing damage caused by 2 and reducing the effectiveness of any healing by 20%. Lasts 2 min."
+   "cd": "Weakens the target enemy, reducing damage caused by 2 and reducing the effectiveness of any healing by 20%. Lasts 2 min.",
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Hex of Weakness|Rank 2": {
    "l": [
@@ -7677,7 +7733,9 @@
    "sc": "Holy",
    "cs": "changed",
    "ck": "r",
-   "cd": "Power infuses the target's party, increasing their Shadow resistance by 60 for 20 min."
+   "cd": "Power infuses the target's party, increasing their Shadow resistance by 60 for 20 min.",
+   "nt": 2,
+   "ns": "book"
   },
   "Priest|Psychic Scream|Rank 1": {
    "l": [
@@ -8186,7 +8244,9 @@
    "sc": "Shadow",
    "cs": "changed",
    "ck": "n",
-   "cd": "The caster is surrounded by shadows. When a spell, melee or ranged attack hits the caster, the attacker will be struck for 20 Shadow damage. Attackers can only be damaged once every few seconds. This damage causes no threat. 3 charges. Lasts 10 min."
+   "cd": "The caster is surrounded by shadows. When a spell, melee or ranged attack hits the caster, the attacker will be struck for 20 Shadow damage. Attackers can only be damaged once every few seconds. This damage causes no threat. 3 charges. Lasts 10 min.",
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Shadowguard|Rank 2": {
    "l": [
@@ -8354,7 +8414,9 @@
      "scales with 6.7% of spell power (direct)",
      ""
     ]
-   ]
+   ],
+   "nt": 2,
+   "ns": "quest"
   },
   "Priest|Touch of Weakness|Rank 2": {
    "l": [
@@ -8489,7 +8551,7 @@
    "lv": "Learned at level 25",
    "id": 15286,
    "sc": "Shadow",
-   "fx": "Row 4 of Shadow opens at level 25 (20 with the Legacy perk Talented at 5/5), so that is when the talent can give it. The game files still put the spell itself at level 30.",
+   "fx": "You can take it at level 25, when row 4 of Shadow opens (20 with the Legacy perk Talented at 5/5).",
    "nt": 3,
    "cs": "changed",
    "ck": "r",
@@ -8651,7 +8713,7 @@
      [
       "Artisan's Precision",
       "Increases hit chance with spells and attacks by 1%.",
-      "ability_marksmanship"
+      "inv_hammer_09"
      ],
      [
       "Big Game Hunter",
@@ -8721,7 +8783,7 @@
      ],
      [
       "Eureka!",
-      "Instant, 2 min cooldown. For 8 sec, your non-periodic damaging abilities cost 10% less (Mana, Rage or Energy) and deal 10% more damage. For Priests, your non-periodic damaging or healing abilities cost 10% less Mana and do 10% more damage or healing. Periodic effects get nothing from it; a channeled spell is not periodic. The Mage's own tooltip is the one that leaves out non-periodic.",
+      "Instant, 2 min cooldown. For 8 sec, your non-periodic damaging abilities cost 10% less (Mana, Rage or Energy) and deal 10% more damage. For Priests, your non-periodic damaging or healing abilities cost 10% less Mana and do 10% more damage or healing. Periodic effects get nothing from it; a channeled spell is not periodic.",
       "inv_gnometoy"
      ]
     ]
@@ -8787,14 +8849,14 @@
     ],
     [
      "Touch of Weakness",
-     "195 Mana, Instant. The next melee attack on the caster will cause 56 Shadow damage and reduce the attacker's melee attack power by the attacker by 204 for 2 min.",
+     "195 Mana, Instant. The next melee attack on the caster will cause 56 Shadow damage and reduce the attacker's melee attack power by 204 for 2 min.",
      "spell_shadow_deadofnight"
     ]
    ],
    "Troll": [
     [
      "Hex of Weakness",
-     "240 Mana, 30 yd range, Instant. Weakens the target enemy, reducing melee attack power by 204 and reducing the effectiveness of any healing by 20%. Lasts 2 min",
+     "240 Mana, 30 yd range, Instant. Weakens the target enemy, reducing melee attack power by 204 and reducing the effectiveness of any healing by 20%. Lasts 2 min.",
      "spell_shadow_fingerofdeath"
     ],
     [

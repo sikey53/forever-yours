@@ -1,6 +1,6 @@
 {
  "_readme": "talentsforever.com data export for the Mage. Fan-made WoW Forever talent calculator; talents, racials, Legacy perks and the class spellbooks come from the WoW Forever client's own data files (the site began as frame-by-frame reads of the BlizzCon 2026 demo), so numbers can lag live tuning. A class can carry the server's hotfixes over the build it was read from, where the client's files do not have them: that class's talents.source line says so and names the days, and a spell rank a hotfix changed names it in its src. talents: per class, trees with talents (row/col are 1-based grid positions, max is the rank cap, desc lists the tooltip text of each rank, rank 1 first, as the client's files give it at level 60, or in the game's own words where a rank was read in game; confirmed lists the ranks whose text is real and not an estimate, which is every rank for trees from the beta client; classic compares the talent with Classic Era: status same, moved, changed or new, Classic's tree, row, col, rank count and rank 1 text, and renamed, note or replaces where they apply). spellbooks: per class, every trainer spell to level 60 with every rank (levels = the level each rank is learned at; checked = that class's city trainer was read in game, the rest are from the files only; the General tab is kept by hand from the demo and in-game reads). spell_desc: tooltip text keyed class|spell|rank, s=beta means the beta client's text at level 60 with no gear, s=demo means read off the BlizzCon demo footage, or read in game where src begins Read in game, s=classic means Wowhead Classic fallback, nt=1, 2, 3 or 4 means the class trainer does not sell that rank (1 portal trainer, 2 tome, quest or drop, 3 comes with the talent: taking the talent puts it in the book, 4 not sold by the class trainer, checked in game, and where it is learned is not known yet), ns=quest means a class quest teaches it (Wowhead Forever and Blizzard's notes), not a trainer read. racials and legacy: racial abilities and the Legacy perk trees. License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). You may copy, adapt and republish this data, including commercially, as long as you credit talentsforever.com with a link. Game names, icons and tooltip text belong to Blizzard Entertainment.",
- "generated": "2026-12-21",
+ "generated": "2026-12-25",
  "class": "Mage",
  "talents": {
   "icon": "class_mage",
@@ -177,12 +177,13 @@
       ],
       "src": "beta",
       "classic": {
-       "status": "same",
+       "status": "changed",
        "tree": "Arcane",
        "row": 2,
        "col": 3,
        "max": 5,
-       "text": "Gives you a 2% chance of entering a Clearcasting state after any damage spell hits a target. The Clearcasting state reduces the mana cost of your next damage spell by 100%."
+       "text": "Gives you a 2% chance of entering a Clearcasting state after any damage spell hits a target. The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
+       "note": "now works less often from low ranks of Blizzard, those learned more than 12 levels below yours"
       }
      },
      {
@@ -265,13 +266,14 @@
       "passive": false,
       "icon": "spell_arcane_blast",
       "desc": [
-       "Blasts the target with energy, dealing 34 to 38 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application."
+       "Blasts the target with energy, dealing 37 to 43 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application."
       ],
       "complete": true,
       "confirmed": [
        1
       ],
       "src": "beta",
+      "hotfix": "2026-12-22",
       "cost": "15% of base mana | 30 yd range | 1.5 sec cast",
       "classic": {
        "status": "new"
@@ -369,13 +371,14 @@
       "passive": false,
       "icon": "ability_mage_netherwindpresence",
       "desc": [
-       "Launches a projectile of pure Arcane energy at the enemy target, causing 122 to 146 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana."
+       "Launches a projectile of pure Arcane energy at the enemy target, causing 146 to 174 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana."
       ],
       "complete": true,
       "confirmed": [
        1
       ],
       "src": "beta",
+      "hotfix": "2026-12-22",
       "req": "Arcane Blast",
       "cost": "140 Mana | 30 yd range | 3.5 sec cast | 6 sec cooldown",
       "classic": {
@@ -610,12 +613,13 @@
       ],
       "src": "beta",
       "classic": {
-       "status": "same",
+       "status": "changed",
        "tree": "Fire",
        "row": 2,
        "col": 1,
        "max": 5,
-       "text": "Your critical strikes from Fire damage spells cause the target to burn for an additional 8% of your spell's damage over 4 sec."
+       "text": "Your critical strikes from Fire damage spells cause the target to burn for an additional 8% of your spell's damage over 4 sec.",
+       "note": "now burns once for each Mage, where all Mages shared one Ignite on a target in Classic"
       }
      },
      {
@@ -738,13 +742,14 @@
       "passive": false,
       "icon": "spell_fire_fireball02",
       "desc": [
-       "Hurls an immense fiery boulder that causes 101 to 131 Fire damage and an additional 44 Fire damage over 12 sec."
+       "Hurls an immense fiery boulder that causes 111 to 145 Fire damage and an additional 44 Fire damage over 12 sec."
       ],
       "complete": true,
       "confirmed": [
        1
       ],
       "src": "beta",
+      "hotfix": "2026-12-22",
       "cost": "125 Mana | 35 yd range | 6 sec cast",
       "classic": {
        "status": "changed",
@@ -876,7 +881,7 @@
       ],
       "src": "beta",
       "classic": {
-       "status": "changed",
+       "status": "same",
        "tree": "Fire",
        "row": 4,
        "col": 4,
@@ -1140,12 +1145,13 @@
       ],
       "src": "beta",
       "classic": {
-       "status": "same",
+       "status": "changed",
        "tree": "Frost",
        "row": 2,
        "col": 2,
        "max": 3,
-       "text": "Gives your Chill effects a 5% chance to freeze the target for 5 sec."
+       "text": "Gives your Chill effects a 5% chance to freeze the target for 5 sec.",
+       "note": "now works less often from low ranks of Blizzard, those learned more than 12 levels below yours"
       }
      },
      {
@@ -1409,7 +1415,7 @@
       "src": "beta",
       "cost": "Instant | 10 min cooldown",
       "classic": {
-       "status": "changed",
+       "status": "moved",
        "tree": "Frost",
        "row": 3,
        "col": 2,
@@ -1512,7 +1518,7 @@
     ]
    }
   ],
-  "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. Some Mage numbers follow Blizzard's development notes of 2 Nov 2026, ahead of any game data. The Mage trees carry the server's hotfixes of 3 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Mage trees carry the server's hotfixes of 11 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Mage trees carry the server's hotfixes of 14 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files.",
+  "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. Some Mage numbers follow Blizzard's development notes of 2 Nov 2026, ahead of any game data. The Mage trees carry the server's hotfixes of 3 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Mage trees carry the server's hotfixes of 11 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Mage trees carry the server's hotfixes of 14 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Mage trees carry the server's hotfixes of 22 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files.",
   "classic_total": 49
  },
  "spellbook": {
@@ -2185,6 +2191,10 @@
       "Rank 4"
      ],
      [
+      "Cone of Cold",
+      "Rank 5"
+     ],
+     [
       "Frost Armor",
       "Rank 1"
      ],
@@ -2485,7 +2495,8 @@
     26,
     34,
     42,
-    50
+    50,
+    58
    ],
    "Blast Wave": [
     30,
@@ -2696,7 +2707,7 @@
    "r": "",
    "lv": "",
    "id": 5019,
-   "fx": "With a wand equipped, the game shows the wand's speed as a cooldown and no Requires Wands line. Since build 70425 you stand still for 0.5 sec before it shoots (Blizzard's 15 Oct notes)."
+   "fx": "With a wand on, the game shows the wand's speed as a cooldown. You stand still for 0.5 sec before it shoots (Blizzard's 15 Oct notes)."
   },
   "Mage|Comprehend Scroll|": {
    "l": [
@@ -2859,9 +2870,9 @@
      ""
     ]
    ],
-   "d": "Blasts the target with energy, dealing 34 to 38 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+   "d": "Blasts the target with energy, dealing 37 to 43 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 20",
    "id": 400574,
@@ -2881,9 +2892,9 @@
      ""
     ]
    ],
-   "d": "Blasts the target with energy, dealing 78 to 90 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+   "d": "Blasts the target with energy, dealing 89 to 103 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 30",
    "id": 1239696,
@@ -2902,9 +2913,9 @@
      ""
     ]
    ],
-   "d": "Blasts the target with energy, dealing 101 to 117 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+   "d": "Blasts the target with energy, dealing 114 to 132 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 40",
    "id": 1239697,
@@ -2923,9 +2934,9 @@
      ""
     ]
    ],
-   "d": "Blasts the target with energy, dealing 165 to 191 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+   "d": "Blasts the target with energy, dealing 190 to 218 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 50",
    "id": 1239699,
@@ -2944,9 +2955,9 @@
      ""
     ]
    ],
-   "d": "Blasts the target with energy, dealing 218 to 254 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+   "d": "Blasts the target with energy, dealing 249 to 289 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 60",
    "id": 1239700,
@@ -3248,9 +3259,9 @@
      ""
     ]
    ],
-   "d": "Launches Arcane Missiles at the enemy, causing 24 Arcane damage each second for 3 sec.",
+   "d": "Launches Arcane Missiles at the enemy, causing 27 Arcane damage each second for 3 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 8",
    "id": 5143,
@@ -3278,9 +3289,9 @@
      ""
     ]
    ],
-   "d": "Launches Arcane Missiles at the enemy, causing 35 Arcane damage each second for 4 sec.",
+   "d": "Launches Arcane Missiles at the enemy, causing 39 Arcane damage each second for 4 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 16",
    "id": 5144,
@@ -3308,9 +3319,9 @@
      ""
     ]
    ],
-   "d": "Launches Arcane Missiles at the enemy, causing 48 Arcane damage each second for 5 sec.",
+   "d": "Launches Arcane Missiles at the enemy, causing 55 Arcane damage each second for 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 24",
    "id": 5145,
@@ -3338,9 +3349,9 @@
      ""
     ]
    ],
-   "d": "Launches Arcane Missiles at the enemy, causing 68 Arcane damage each second for 5 sec.",
+   "d": "Launches Arcane Missiles at the enemy, causing 77 Arcane damage each second for 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 32",
    "id": 8416,
@@ -3368,9 +3379,9 @@
      ""
     ]
    ],
-   "d": "Launches Arcane Missiles at the enemy, causing 97 Arcane damage each second for 5 sec.",
+   "d": "Launches Arcane Missiles at the enemy, causing 110 Arcane damage each second for 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 40",
    "id": 8417,
@@ -3398,9 +3409,9 @@
      ""
     ]
    ],
-   "d": "Launches Arcane Missiles at the enemy, causing 133 Arcane damage each second for 5 sec.",
+   "d": "Launches Arcane Missiles at the enemy, causing 150 Arcane damage each second for 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 48",
    "id": 10211,
@@ -3428,9 +3439,9 @@
      ""
     ]
    ],
-   "d": "Launches Arcane Missiles at the enemy, causing 174 Arcane damage each second for 5 sec.",
+   "d": "Launches Arcane Missiles at the enemy, causing 197 Arcane damage each second for 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 56",
    "id": 10212,
@@ -3458,9 +3469,9 @@
      ""
     ]
    ],
-   "d": "Launches Arcane Missiles at the enemy, causing 209 Arcane damage each second for 5 sec.",
+   "d": "Launches Arcane Missiles at the enemy, causing 236 Arcane damage each second for 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 56",
    "id": 25345,
@@ -3493,9 +3504,8 @@
    "id": 12042,
    "sc": "Arcane",
    "nt": 3,
-   "cs": "changed",
-   "ck": "r",
-   "cd": "When activated, your spells deal 30% more damage while costing 30% more mana to cast. This effect lasts 15 sec."
+   "cs": "same",
+   "cx": "Its talent needs Presence of Mind now, in Classic Arcane Instability, and it raises the cost of Arcane Missiles too now."
   },
   "Mage|Arcane Wrath|Rank 1": {
    "l": [
@@ -3508,9 +3518,9 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "Launches a projectile of pure Arcane energy at the enemy target, causing 122 to 146 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
+   "d": "Launches a projectile of pure Arcane energy at the enemy target, causing 146 to 174 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 25",
    "id": 1326079,
@@ -3530,9 +3540,9 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "Launches a projectile of pure Arcane energy at the enemy target, causing 193 to 231 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
+   "d": "Launches a projectile of pure Arcane energy at the enemy target, causing 230 to 274 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 36",
    "id": 1326080,
@@ -3551,9 +3561,9 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "Launches a projectile of pure Arcane energy at the enemy target, causing 296 to 356 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
+   "d": "Launches a projectile of pure Arcane energy at the enemy target, causing 352 to 424 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 48",
    "id": 1326081,
@@ -3572,9 +3582,9 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "Launches a projectile of pure Arcane energy at the enemy target, causing 406 to 496 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
+   "d": "Launches a projectile of pure Arcane energy at the enemy target, causing 483 to 591 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 60",
    "id": 1326082,
@@ -3600,9 +3610,8 @@
    "lv": "Learned at level 20",
    "id": 1953,
    "sc": "Arcane",
-   "cs": "changed",
-   "ck": "r",
-   "cd": "Teleports the caster 20 yards forward, unless something is in the way. Also frees the caster from stuns and bonds."
+   "cs": "same",
+   "cx": "Only the tooltip's wording is different from Classic's."
   },
   "Mage|Conjure Food|Rank 1": {
    "l": [
@@ -4667,7 +4676,7 @@
    "lv": "Learned at level 50",
    "id": 1297659,
    "sc": "Arcane",
-   "fx": "The game files give this one to Alliance races only, the same list as Teleport: Stormwind. Not yet checked on a Horde character.",
+   "fx": "For Alliance Mages only, like Teleport: Stormwind.",
    "nt": 4,
    "cs": "new"
   },
@@ -4967,9 +4976,9 @@
      "8 sec cooldown"
     ]
    ],
-   "d": "Blasts the enemy for 27 to 35 Fire damage.",
+   "d": "Blasts the enemy for 30 to 38 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 6",
    "id": 2136,
@@ -4978,6 +4987,7 @@
    "fx": "Blizzard's 2 Nov notes: its 8 sec cooldown is shared with Ice Lance.",
    "cs": "changed",
    "ck": "n",
+   "cd": "Blasts the enemy for 27 to 35 Fire damage.",
    "cc": "20.4% of spell power (direct)",
    "cl": [
     [
@@ -4997,9 +5007,9 @@
      "8 sec cooldown"
     ]
    ],
-   "d": "Blasts the enemy for 57 to 69 Fire damage.",
+   "d": "Blasts the enemy for 61 to 75 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 14",
    "id": 2137,
@@ -5028,9 +5038,9 @@
      "8 sec cooldown"
     ]
    ],
-   "d": "Blasts the enemy for 97 to 117 Fire damage.",
+   "d": "Blasts the enemy for 105 to 127 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 22",
    "id": 2138,
@@ -5052,9 +5062,9 @@
      "8 sec cooldown"
     ]
    ],
-   "d": "Blasts the enemy for 157 to 187 Fire damage.",
+   "d": "Blasts the enemy for 172 to 204 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 30",
    "id": 8412,
@@ -5076,9 +5086,9 @@
      "8 sec cooldown"
     ]
    ],
-   "d": "Blasts the enemy for 226 to 268 Fire damage.",
+   "d": "Blasts the enemy for 246 to 292 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 38",
    "id": 8413,
@@ -5100,9 +5110,9 @@
      "8 sec cooldown"
     ]
    ],
-   "d": "Blasts the enemy for 316 to 372 Fire damage.",
+   "d": "Blasts the enemy for 344 to 406 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 46",
    "id": 10197,
@@ -5124,9 +5134,9 @@
      "8 sec cooldown"
     ]
    ],
-   "d": "Blasts the enemy for 417 to 489 Fire damage.",
+   "d": "Blasts the enemy for 453 to 533 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 54",
    "id": 10199,
@@ -5258,9 +5268,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 14 to 22 Fire damage and an additional 2 Fire damage over 4 sec.",
+   "d": "Hurls a fiery ball that causes 16 to 24 Fire damage and an additional 2 Fire damage over 4 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 1",
    "id": 133,
@@ -5268,7 +5278,6 @@
    "sc": "Fire",
    "cs": "changed",
    "ck": "n",
-   "cd": "Hurls a fiery ball that causes 16 to 24 Fire damage and an additional 2 Fire damage over 4 sec.",
    "cc": "12.3% of spell power (direct)",
    "cl": [
     [
@@ -5288,9 +5297,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 27 to 39 Fire damage and an additional 3 Fire damage over 6 sec.",
+   "d": "Hurls a fiery ball that causes 30 to 44 Fire damage and an additional 3 Fire damage over 6 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 6",
    "id": 143,
@@ -5318,9 +5327,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 45 to 61 Fire damage and an additional 6 Fire damage over 6 sec.",
+   "d": "Hurls a fiery ball that causes 51 to 69 Fire damage and an additional 6 Fire damage over 6 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 12",
    "id": 145,
@@ -5348,9 +5357,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 68 to 92 Fire damage and an additional 12 Fire damage over 8 sec.",
+   "d": "Hurls a fiery ball that causes 77 to 105 Fire damage and an additional 12 Fire damage over 8 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 18",
    "id": 3140,
@@ -5378,9 +5387,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 107 to 143 Fire damage and an additional 16 Fire damage over 8 sec.",
+   "d": "Hurls a fiery ball that causes 122 to 162 Fire damage and an additional 16 Fire damage over 8 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 24",
    "id": 8400,
@@ -5401,9 +5410,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 138 to 182 Fire damage and an additional 24 Fire damage over 8 sec.",
+   "d": "Hurls a fiery ball that causes 156 to 206 Fire damage and an additional 24 Fire damage over 8 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 30",
    "id": 8401,
@@ -5424,9 +5433,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 171 to 221 Fire damage and an additional 24 Fire damage over 8 sec.",
+   "d": "Hurls a fiery ball that causes 192 to 250 Fire damage and an additional 24 Fire damage over 8 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 36",
    "id": 8402,
@@ -5447,9 +5456,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 212 to 274 Fire damage and an additional 32 Fire damage over 8 sec.",
+   "d": "Hurls a fiery ball that causes 241 to 311 Fire damage and an additional 32 Fire damage over 8 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 42",
    "id": 10148,
@@ -5470,9 +5479,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 271 to 347 Fire damage and an additional 40 Fire damage over 8 sec.",
+   "d": "Hurls a fiery ball that causes 306 to 392 Fire damage and an additional 40 Fire damage over 8 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 48",
    "id": 10149,
@@ -5493,9 +5502,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 338 to 430 Fire damage and an additional 48 Fire damage over 8 sec.",
+   "d": "Hurls a fiery ball that causes 383 to 487 Fire damage and an additional 48 Fire damage over 8 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 54",
    "id": 10150,
@@ -5516,9 +5525,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 397 to 505 Fire damage and an additional 56 Fire damage over 8 sec.",
+   "d": "Hurls a fiery ball that causes 448 to 572 Fire damage and an additional 56 Fire damage over 8 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 60",
    "id": 10151,
@@ -5539,9 +5548,9 @@
      ""
     ]
    ],
-   "d": "Hurls a fiery ball that causes 425 to 541 Fire damage and an additional 60 Fire damage over 8 sec.",
+   "d": "Hurls a fiery ball that causes 480 to 612 Fire damage and an additional 60 Fire damage over 8 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 60",
    "id": 25306,
@@ -5806,9 +5815,9 @@
      ""
     ]
    ],
-   "d": "Hurls an immense fiery boulder that causes 101 to 131 Fire damage and an additional 44 Fire damage over 12 sec.",
+   "d": "Hurls an immense fiery boulder that causes 111 to 145 Fire damage and an additional 44 Fire damage over 12 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 20",
    "id": 11366,
@@ -5830,9 +5839,9 @@
      ""
     ]
    ],
-   "d": "Hurls an immense fiery boulder that causes 126 to 162 Fire damage and an additional 56 Fire damage over 12 sec.",
+   "d": "Hurls an immense fiery boulder that causes 140 to 180 Fire damage and an additional 56 Fire damage over 12 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 24",
    "id": 12505,
@@ -5853,9 +5862,9 @@
      ""
     ]
    ],
-   "d": "Hurls an immense fiery boulder that causes 179 to 227 Fire damage and an additional 76 Fire damage over 12 sec.",
+   "d": "Hurls an immense fiery boulder that causes 199 to 251 Fire damage and an additional 76 Fire damage over 12 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 30",
    "id": 12522,
@@ -5876,9 +5885,9 @@
      ""
     ]
    ],
-   "d": "Hurls an immense fiery boulder that causes 230 to 288 Fire damage and an additional 100 Fire damage over 12 sec.",
+   "d": "Hurls an immense fiery boulder that causes 255 to 321 Fire damage and an additional 100 Fire damage over 12 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 36",
    "id": 12523,
@@ -5899,9 +5908,9 @@
      ""
     ]
    ],
-   "d": "Hurls an immense fiery boulder that causes 291 to 363 Fire damage and an additional 124 Fire damage over 12 sec.",
+   "d": "Hurls an immense fiery boulder that causes 323 to 403 Fire damage and an additional 124 Fire damage over 12 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 42",
    "id": 12524,
@@ -5922,9 +5931,9 @@
      ""
     ]
    ],
-   "d": "Hurls an immense fiery boulder that causes 368 to 456 Fire damage and an additional 152 Fire damage over 12 sec.",
+   "d": "Hurls an immense fiery boulder that causes 407 to 505 Fire damage and an additional 152 Fire damage over 12 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 48",
    "id": 12525,
@@ -5945,9 +5954,9 @@
      ""
     ]
    ],
-   "d": "Hurls an immense fiery boulder that causes 448 to 554 Fire damage and an additional 184 Fire damage over 12 sec.",
+   "d": "Hurls an immense fiery boulder that causes 497 to 615 Fire damage and an additional 184 Fire damage over 12 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 54",
    "id": 12526,
@@ -5968,9 +5977,9 @@
      ""
     ]
    ],
-   "d": "Hurls an immense fiery boulder that causes 520 to 646 Fire damage and an additional 212 Fire damage over 12 sec.",
+   "d": "Hurls an immense fiery boulder that causes 577 to 717 Fire damage and an additional 212 Fire damage over 12 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 60",
    "id": 18809,
@@ -5991,9 +6000,9 @@
      ""
     ]
    ],
-   "d": "Scorch the enemy for 38 to 46 Fire damage.",
+   "d": "Scorch the enemy for 43 to 51 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 22",
    "id": 2948,
@@ -6014,9 +6023,9 @@
      ""
     ]
    ],
-   "d": "Scorch the enemy for 54 to 64 Fire damage.",
+   "d": "Scorch the enemy for 60 to 72 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 28",
    "id": 8444,
@@ -6037,9 +6046,9 @@
      ""
     ]
    ],
-   "d": "Scorch the enemy for 67 to 79 Fire damage.",
+   "d": "Scorch the enemy for 74 to 88 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 34",
    "id": 8445,
@@ -6060,9 +6069,9 @@
      ""
     ]
    ],
-   "d": "Scorch the enemy for 89 to 105 Fire damage.",
+   "d": "Scorch the enemy for 100 to 118 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 40",
    "id": 8446,
@@ -6083,9 +6092,9 @@
      ""
     ]
    ],
-   "d": "Scorch the enemy for 111 to 131 Fire damage.",
+   "d": "Scorch the enemy for 125 to 147 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 46",
    "id": 10205,
@@ -6106,9 +6115,9 @@
      ""
     ]
    ],
-   "d": "Scorch the enemy for 143 to 169 Fire damage.",
+   "d": "Scorch the enemy for 159 to 189 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 52",
    "id": 10206,
@@ -6129,9 +6138,9 @@
      ""
     ]
    ],
-   "d": "Scorch the enemy for 166 to 196 Fire damage.",
+   "d": "Scorch the enemy for 186 to 218 Fire damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-22",
    "r": "",
    "lv": "Learned at level 58",
    "id": 10207,
@@ -6294,9 +6303,8 @@
    "id": 12472,
    "sc": "Physical",
    "nt": 3,
-   "cs": "changed",
-   "ck": "r",
-   "cd": "When activated, this spell finishes the cooldown on all of your Frost spells."
+   "cs": "same",
+   "cx": "The spell does the same. Its talent is in Frost row 5 now, in Classic row 3."
   },
   "Mage|Cone of Cold|Rank 1": {
    "l": [
@@ -6389,6 +6397,29 @@
    "cs": "changed",
    "ck": "r",
    "cd": "Targets in a cone in front of the caster take 270 to 296 Frost damage and are slowed by 50% for 8 sec."
+  },
+  "Mage|Cone of Cold|Rank 5": {
+   "l": [
+    [
+     "555 Mana",
+     ""
+    ],
+    [
+     "Instant",
+     "10 sec cooldown"
+    ]
+   ],
+   "d": "Targets in a cone in front of the caster take 328 to 358 Frost damage and are slowed by 40% for 6 sec. The first 4 targets hit by this cone are slowed by an additional 10% for an additional 3 sec.",
+   "s": "beta",
+   "src": "game client 1.60.1.71619",
+   "r": "",
+   "lv": "Learned at level 58",
+   "id": 10161,
+   "co": "12.9% of spell power (direct)",
+   "sc": "Frost",
+   "cs": "changed",
+   "ck": "r",
+   "cd": "Targets in a cone in front of the caster take 338 to 368 Frost damage and are slowed by 50% for 8 sec."
   },
   "Mage|Frost Armor|Rank 1": {
    "l": [
@@ -7434,7 +7465,7 @@
      ],
      [
       "Eureka!",
-      "Instant, 2 min cooldown. For 8 sec, your non-periodic damaging abilities cost 10% less (Mana, Rage or Energy) and deal 10% more damage. For Priests, your non-periodic damaging or healing abilities cost 10% less Mana and do 10% more damage or healing. Periodic effects get nothing from it; a channeled spell is not periodic. The Mage's own tooltip is the one that leaves out non-periodic.",
+      "Instant, 2 min cooldown. For 8 sec, your non-periodic damaging abilities cost 10% less (Mana, Rage or Energy) and deal 10% more damage. For Priests, your non-periodic damaging or healing abilities cost 10% less Mana and do 10% more damage or healing. Periodic effects get nothing from it; a channeled spell is not periodic.",
       "inv_gnometoy"
      ]
     ]
@@ -7498,7 +7529,7 @@
   ],
   [
    "Teleport: Dalaran",
-   "New at 50. The files give it to Alliance races only and the class trainer does not sell it; where it is learned is not known yet.",
+   "New at 50, for Alliance Mages only. The class trainer does not sell it, and where it is learned is not known yet.",
    "spell_arcane_teleporthalloftheguardian"
   ]
  ],

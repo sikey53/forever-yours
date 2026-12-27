@@ -1,6 +1,6 @@
 {
  "_readme": "talentsforever.com data export for the Druid. Fan-made WoW Forever talent calculator; talents, racials, Legacy perks and the class spellbooks come from the WoW Forever client's own data files (the site began as frame-by-frame reads of the BlizzCon 2026 demo), so numbers can lag live tuning. A class can carry the server's hotfixes over the build it was read from, where the client's files do not have them: that class's talents.source line says so and names the days, and a spell rank a hotfix changed names it in its src. talents: per class, trees with talents (row/col are 1-based grid positions, max is the rank cap, desc lists the tooltip text of each rank, rank 1 first, as the client's files give it at level 60, or in the game's own words where a rank was read in game; confirmed lists the ranks whose text is real and not an estimate, which is every rank for trees from the beta client; classic compares the talent with Classic Era: status same, moved, changed or new, Classic's tree, row, col, rank count and rank 1 text, and renamed, note or replaces where they apply). spellbooks: per class, every trainer spell to level 60 with every rank (levels = the level each rank is learned at; checked = that class's city trainer was read in game, the rest are from the files only; the General tab is kept by hand from the demo and in-game reads). spell_desc: tooltip text keyed class|spell|rank, s=beta means the beta client's text at level 60 with no gear, s=demo means read off the BlizzCon demo footage, or read in game where src begins Read in game, s=classic means Wowhead Classic fallback, nt=1, 2, 3 or 4 means the class trainer does not sell that rank (1 portal trainer, 2 tome, quest or drop, 3 comes with the talent: taking the talent puts it in the book, 4 not sold by the class trainer, checked in game, and where it is learned is not known yet), ns=quest means a class quest teaches it (Wowhead Forever and Blizzard's notes), not a trainer read. racials and legacy: racial abilities and the Legacy perk trees. License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). You may copy, adapt and republish this data, including commercially, as long as you credit talentsforever.com with a link. Game names, icons and tooltip text belong to Blizzard Entertainment.",
- "generated": "2026-12-21",
+ "generated": "2026-12-25",
  "class": "Druid",
  "talents": {
   "icon": "class_druid",
@@ -789,7 +789,7 @@
       ],
       "src": "beta",
       "classic": {
-       "status": "changed",
+       "status": "moved",
        "tree": "Feral Combat",
        "row": 4,
        "col": 2,
@@ -1020,6 +1020,12 @@
       "max": 5,
       "text": "Increases the Attack Power reduction of your Demoralizing Roar by 8% and the damage caused by your Ferocious Bite by 3%.",
       "row": 1
+     },
+     {
+      "name": "Primal Fury",
+      "max": 2,
+      "text": "Gives you a 50% chance to gain an additional 5 Rage anytime you get a critical strike while in Bear and Dire Bear Form.",
+      "row": 4
      },
      {
       "name": "Faerie Fire (Feral)",
@@ -4083,7 +4089,9 @@
    "sc": "Arcane",
    "cs": "changed",
    "ck": "n",
-   "cd": "Causes 496 to 584 Arcane damage to the target."
+   "cd": "Causes 496 to 584 Arcane damage to the target.",
+   "nt": 2,
+   "ns": "book"
   },
   "Druid|Teleport: Moonglade|": {
    "l": [
@@ -4103,7 +4111,9 @@
    "lv": "Learned at level 10",
    "id": 18960,
    "sc": "Arcane",
-   "cs": "same"
+   "cs": "same",
+   "nt": 2,
+   "ns": "quest"
   },
   "Druid|Thorns|Rank 1": {
    "l": [
@@ -4123,8 +4133,10 @@
    "lv": "Learned at level 6",
    "id": 467,
    "sc": "Nature",
-   "fx": "Since build 70009 Thorns grows with the caster's spell power. The damage shown is the base, with no gear.",
-   "cs": "same"
+   "fx": "Thorns grows with your spell power. The damage shown is with no gear.",
+   "cs": "changed",
+   "ck": "r",
+   "cx": "In Classic its damage did not grow with spell power."
   },
   "Druid|Thorns|Rank 2": {
    "l": [
@@ -4144,8 +4156,10 @@
    "lv": "Learned at level 14",
    "id": 782,
    "sc": "Nature",
-   "fx": "Since build 70009 Thorns grows with the caster's spell power. The damage shown is the base, with no gear.",
-   "cs": "same"
+   "fx": "Thorns grows with your spell power. The damage shown is with no gear.",
+   "cs": "changed",
+   "ck": "r",
+   "cx": "In Classic its damage did not grow with spell power."
   },
   "Druid|Thorns|Rank 3": {
    "l": [
@@ -4165,8 +4179,10 @@
    "lv": "Learned at level 24",
    "id": 1075,
    "sc": "Nature",
-   "fx": "Since build 70009 Thorns grows with the caster's spell power. The damage shown is the base, with no gear.",
-   "cs": "same"
+   "fx": "Thorns grows with your spell power. The damage shown is with no gear.",
+   "cs": "changed",
+   "ck": "r",
+   "cx": "In Classic its damage did not grow with spell power."
   },
   "Druid|Thorns|Rank 4": {
    "l": [
@@ -4186,8 +4202,10 @@
    "lv": "Learned at level 34",
    "id": 8914,
    "sc": "Nature",
-   "fx": "Since build 70009 Thorns grows with the caster's spell power. The damage shown is the base, with no gear.",
-   "cs": "same"
+   "fx": "Thorns grows with your spell power. The damage shown is with no gear.",
+   "cs": "changed",
+   "ck": "r",
+   "cx": "In Classic its damage did not grow with spell power."
   },
   "Druid|Thorns|Rank 5": {
    "l": [
@@ -4207,8 +4225,10 @@
    "lv": "Learned at level 44",
    "id": 9756,
    "sc": "Nature",
-   "fx": "Since build 70009 Thorns grows with the caster's spell power. The damage shown is the base, with no gear.",
-   "cs": "same"
+   "fx": "Thorns grows with your spell power. The damage shown is with no gear.",
+   "cs": "changed",
+   "ck": "r",
+   "cx": "In Classic its damage did not grow with spell power."
   },
   "Druid|Thorns|Rank 6": {
    "l": [
@@ -4228,8 +4248,10 @@
    "lv": "Learned at level 54",
    "id": 9910,
    "sc": "Nature",
-   "fx": "Since build 70009 Thorns grows with the caster's spell power. The damage shown is the base, with no gear.",
-   "cs": "same"
+   "fx": "Thorns grows with your spell power. The damage shown is with no gear.",
+   "cs": "changed",
+   "ck": "r",
+   "cx": "In Classic its damage did not grow with spell power."
   },
   "Druid|Wrath|Rank 1": {
    "l": [
@@ -4530,7 +4552,9 @@
    "sc": "Physical",
    "nt": 2,
    "ns": "quest",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can drink potions, use racial abilities and open most doors without leaving it now. In Classic you had to shift out first."
   },
   "Druid|Bash|Rank 1": {
    "l": [
@@ -4828,7 +4852,9 @@
    "lv": "Learned at level 28",
    "id": 8998,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it takes twice as much off your threat as in Classic: 480, 780 and 1,200 at ranks 1 to 3, in Classic 240, 390 and 600."
   },
   "Druid|Cower|Rank 2": {
    "l": [
@@ -4852,7 +4878,9 @@
    "lv": "Learned at level 40",
    "id": 9000,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it takes twice as much off your threat as in Classic: 480, 780 and 1,200 at ranks 1 to 3, in Classic 240, 390 and 600."
   },
   "Druid|Cower|Rank 3": {
    "l": [
@@ -4876,7 +4904,9 @@
    "lv": "Learned at level 52",
    "id": 9892,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cx": "The tooltip names no number, but it takes twice as much off your threat as in Classic: 480, 780 and 1,200 at ranks 1 to 3, in Classic 240, 390 and 600."
   },
   "Druid|Dash|Rank 1": {
    "l": [
@@ -5312,7 +5342,9 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "n",
-   "cd": "Finishing move that causes damage per combo point and converts each extra point of energy into 2.7 additional damage. Damage is increased by your Attack Power. 1 point : 199-259 damage 2 points: 346-406 damage 3 points: 493-553 damage 4 points: 640-700 damage 5 points: 787-847 damage"
+   "cd": "Finishing move that causes damage per combo point and converts each extra point of energy into 2.7 additional damage. Damage is increased by your Attack Power. 1 point : 199-259 damage 2 points: 346-406 damage 3 points: 493-553 damage 4 points: 640-700 damage 5 points: 787-847 damage",
+   "nt": 2,
+   "ns": "book"
   },
   "Druid|Frenzied Regeneration|": {
    "l": [
@@ -5334,7 +5366,8 @@
    "sc": "Physical",
    "cs": "changed",
    "ck": "r",
-   "cd": "Converts up to 10 rage per second into health for 10 sec. Each point of rage is converted into 10 health."
+   "cd": "Converts up to 10 rage per second into health for 10 sec. Each point of rage is converted into 20 health.",
+   "cx": "Classic's had 3 ranks. The Classic numbers here are its last rank's, learned at level 56."
   },
   "Druid|Growl|": {
    "l": [
@@ -5373,7 +5406,9 @@
      "Requires Bear Form, Dire Bear Form",
      ""
     ]
-   ]
+   ],
+   "nt": 2,
+   "ns": "quest"
   },
   "Druid|Lacerate|Rank 1": {
    "l": [
@@ -5518,7 +5553,11 @@
    "lv": "Learned at level 10",
    "id": 6807,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Your weapon's damage counts in the swing now. In Classic it did not count in the bear forms.",
+   "nt": 2,
+   "ns": "quest"
   },
   "Druid|Maul|Rank 2": {
    "l": [
@@ -5542,7 +5581,9 @@
    "lv": "Learned at level 18",
    "id": 6808,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Your weapon's damage counts in the swing now. In Classic it did not count in the bear forms."
   },
   "Druid|Maul|Rank 3": {
    "l": [
@@ -5566,7 +5607,9 @@
    "lv": "Learned at level 26",
    "id": 6809,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Your weapon's damage counts in the swing now. In Classic it did not count in the bear forms."
   },
   "Druid|Maul|Rank 4": {
    "l": [
@@ -5590,7 +5633,9 @@
    "lv": "Learned at level 34",
    "id": 8972,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Your weapon's damage counts in the swing now. In Classic it did not count in the bear forms."
   },
   "Druid|Maul|Rank 5": {
    "l": [
@@ -5614,7 +5659,9 @@
    "lv": "Learned at level 42",
    "id": 9745,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Your weapon's damage counts in the swing now. In Classic it did not count in the bear forms."
   },
   "Druid|Maul|Rank 6": {
    "l": [
@@ -5638,7 +5685,9 @@
    "lv": "Learned at level 50",
    "id": 9880,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Your weapon's damage counts in the swing now. In Classic it did not count in the bear forms."
   },
   "Druid|Maul|Rank 7": {
    "l": [
@@ -5662,7 +5711,9 @@
    "lv": "Learned at level 58",
    "id": 9881,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "Your weapon's damage counts in the swing now. In Classic it did not count in the bear forms."
   },
   "Druid|Poised|Passive": {
    "l": [],
@@ -6321,7 +6372,7 @@
    "lv": "Learned at level 20",
    "id": 5221,
    "sc": "Physical",
-   "fx": "Shred deals 200% weapon damage since the launch realms' hotfixes of 3 Nov (it was 155%), as Blizzard's 2 Nov notes said, and Cat Form gets the good of weapon enchants and Weightstones (Blizzard's Class Highlights Part 3, 1:42). Rank 1 has 22 base points in the files where Classic had 24, since it moved to level 20.",
+   "fx": "Weapon enchants and Weightstones work in Cat Form now, so Shred gains from them too (Blizzard's Class Highlights Part 3).",
    "cs": "changed",
    "ck": "n",
    "cd": "Shred the target, causing 225% damage plus 54 to the target. Must be behind the target. Awards 1 combo point."
@@ -6348,7 +6399,7 @@
    "lv": "Learned at level 30",
    "id": 6800,
    "sc": "Physical",
-   "fx": "Shred deals 200% weapon damage since the launch realms' hotfixes of 3 Nov (it was 155%), as Blizzard's 2 Nov notes said, and Cat Form gets the good of weapon enchants and Weightstones (Blizzard's Class Highlights Part 3, 1:42). Rank 1 has 22 base points in the files where Classic had 24, since it moved to level 20.",
+   "fx": "Weapon enchants and Weightstones work in Cat Form now, so Shred gains from them too (Blizzard's Class Highlights Part 3).",
    "cs": "changed",
    "ck": "n",
    "cd": "Shred the target, causing 225% damage plus 72 to the target. Must be behind the target. Awards 1 combo point."
@@ -6375,7 +6426,7 @@
    "lv": "Learned at level 38",
    "id": 8992,
    "sc": "Physical",
-   "fx": "Shred deals 200% weapon damage since the launch realms' hotfixes of 3 Nov (it was 155%), as Blizzard's 2 Nov notes said, and Cat Form gets the good of weapon enchants and Weightstones (Blizzard's Class Highlights Part 3, 1:42). Rank 1 has 22 base points in the files where Classic had 24, since it moved to level 20.",
+   "fx": "Weapon enchants and Weightstones work in Cat Form now, so Shred gains from them too (Blizzard's Class Highlights Part 3).",
    "cs": "changed",
    "ck": "n",
    "cd": "Shred the target, causing 225% damage plus 99 to the target. Must be behind the target. Awards 1 combo point."
@@ -6402,7 +6453,7 @@
    "lv": "Learned at level 46",
    "id": 9829,
    "sc": "Physical",
-   "fx": "Shred deals 200% weapon damage since the launch realms' hotfixes of 3 Nov (it was 155%), as Blizzard's 2 Nov notes said, and Cat Form gets the good of weapon enchants and Weightstones (Blizzard's Class Highlights Part 3, 1:42). Rank 1 has 22 base points in the files where Classic had 24, since it moved to level 20.",
+   "fx": "Weapon enchants and Weightstones work in Cat Form now, so Shred gains from them too (Blizzard's Class Highlights Part 3).",
    "cs": "changed",
    "ck": "n",
    "cd": "Shred the target, causing 225% damage plus 144 to the target. Must be behind the target. Awards 1 combo point."
@@ -6429,7 +6480,7 @@
    "lv": "Learned at level 54",
    "id": 9830,
    "sc": "Physical",
-   "fx": "Shred deals 200% weapon damage since the launch realms' hotfixes of 3 Nov (it was 155%), as Blizzard's 2 Nov notes said, and Cat Form gets the good of weapon enchants and Weightstones (Blizzard's Class Highlights Part 3, 1:42). Rank 1 has 22 base points in the files where Classic had 24, since it moved to level 20.",
+   "fx": "Weapon enchants and Weightstones work in Cat Form now, so Shred gains from them too (Blizzard's Class Highlights Part 3).",
    "cs": "changed",
    "ck": "n",
    "cd": "Shred the target, causing 225% damage plus 180 to the target. Must be behind the target. Awards 1 combo point."
@@ -6457,7 +6508,7 @@
    "id": 779,
    "sc": "Physical",
    "cs": "note",
-   "cn": "Now gains 3% of your attack power, which Classic's Swipe did not (Blizzard's notes for build 70170). The game's tooltip does not show it yet."
+   "cn": "Now adds 3% of your attack power, which the tooltip does not show (Blizzard's 1 Oct notes)."
   },
   "Druid|Swipe|Rank 2": {
    "l": [
@@ -6482,7 +6533,7 @@
    "id": 780,
    "sc": "Physical",
    "cs": "note",
-   "cn": "Now gains 3% of your attack power, which Classic's Swipe did not (Blizzard's notes for build 70170). The game's tooltip does not show it yet."
+   "cn": "Now adds 3% of your attack power, which the tooltip does not show (Blizzard's 1 Oct notes)."
   },
   "Druid|Swipe|Rank 3": {
    "l": [
@@ -6507,7 +6558,7 @@
    "id": 769,
    "sc": "Physical",
    "cs": "note",
-   "cn": "Now gains 3% of your attack power, which Classic's Swipe did not (Blizzard's notes for build 70170). The game's tooltip does not show it yet."
+   "cn": "Now adds 3% of your attack power, which the tooltip does not show (Blizzard's 1 Oct notes)."
   },
   "Druid|Swipe|Rank 4": {
    "l": [
@@ -6532,7 +6583,7 @@
    "id": 9754,
    "sc": "Physical",
    "cs": "note",
-   "cn": "Now gains 3% of your attack power, which Classic's Swipe did not (Blizzard's notes for build 70170). The game's tooltip does not show it yet."
+   "cn": "Now adds 3% of your attack power, which the tooltip does not show (Blizzard's 1 Oct notes)."
   },
   "Druid|Swipe|Rank 5": {
    "l": [
@@ -6557,7 +6608,7 @@
    "id": 9908,
    "sc": "Physical",
    "cs": "note",
-   "cn": "Now gains 3% of your attack power, which Classic's Swipe did not (Blizzard's notes for build 70170). The game's tooltip does not show it yet."
+   "cn": "Now adds 3% of your attack power, which the tooltip does not show (Blizzard's 1 Oct notes)."
   },
   "Druid|Track Humanoids|": {
    "l": [
@@ -6598,8 +6649,8 @@
    "id": 783,
    "sc": "Physical",
    "cs": "changed",
-   "ck": "r",
-   "cd": "Transforms the druid into a travel form, increasing movement speed by 40%. Also protects the caster from Polymorph effects. Only useable outdoors. The act of shapeshifting frees the caster of Polymorph and Movement Impairing effects."
+   "cx": "You can drink potions, use racial abilities and open most doors without leaving it now. In Classic you had to shift out first.",
+   "ck": "r"
   },
   "Druid|Abolish Poison|": {
    "l": [
@@ -6619,7 +6670,9 @@
    "lv": "Learned at level 26",
    "id": 2893,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Moonkin Form now. In Classic you could not."
   },
   "Druid|Cure Poison|": {
    "l": [
@@ -6641,7 +6694,9 @@
    "sc": "Nature",
    "nt": 2,
    "ns": "quest",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Moonkin Form now. In Classic you could not."
   },
   "Druid|Gift of the Wild|Rank 1": {
    "l": [
@@ -6667,7 +6722,9 @@
    "sc": "Nature",
    "cs": "changed",
    "ck": "r",
-   "cd": "Gives the Gift of the Wild to the target's party, increasing armor by 240, all attributes by 10 and all resistances by 15 for 1 hour."
+   "cd": "Gives the Gift of the Wild to the target's party, increasing armor by 240, all attributes by 10 and all resistances by 15 for 1 hour.",
+   "nt": 2,
+   "ns": "book"
   },
   "Druid|Gift of the Wild|Rank 2": {
    "l": [
@@ -6693,7 +6750,9 @@
    "sc": "Nature",
    "cs": "changed",
    "ck": "r",
-   "cd": "Gives the Gift of the Wild to the target's party, increasing armor by 285, all attributes by 12 and all resistances by 20 for 1 hour."
+   "cd": "Gives the Gift of the Wild to the target's party, increasing armor by 285, all attributes by 12 and all resistances by 20 for 1 hour.",
+   "nt": 2,
+   "ns": "book"
   },
   "Druid|Healing Touch|Rank 1": {
    "l": [
@@ -7045,7 +7104,9 @@
      "3.5 sec cast",
      ""
     ]
-   ]
+   ],
+   "nt": 2,
+   "ns": "book"
   },
   "Druid|Innervate|": {
    "l": [
@@ -7065,7 +7126,9 @@
    "lv": "Learned at level 40",
    "id": 29166,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Moonkin Form now. In Classic you could not."
   },
   "Druid|Mark of the Wild|Rank 1": {
    "l": [
@@ -7260,7 +7323,9 @@
    "lv": "Learned at level 20",
    "id": 20484,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Moonkin Form now. In Classic you could not."
   },
   "Druid|Rebirth|Rank 2": {
    "l": [
@@ -7284,7 +7349,9 @@
    "lv": "Learned at level 30",
    "id": 20739,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Moonkin Form now. In Classic you could not."
   },
   "Druid|Rebirth|Rank 3": {
    "l": [
@@ -7308,7 +7375,9 @@
    "lv": "Learned at level 40",
    "id": 20742,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Moonkin Form now. In Classic you could not."
   },
   "Druid|Rebirth|Rank 4": {
    "l": [
@@ -7332,7 +7401,9 @@
    "lv": "Learned at level 50",
    "id": 20747,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Moonkin Form now. In Classic you could not."
   },
   "Druid|Rebirth|Rank 5": {
    "l": [
@@ -7356,7 +7427,9 @@
    "lv": "Learned at level 60",
    "id": 20748,
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cx": "You can cast it in Moonkin Form now. In Classic you could not."
   },
   "Druid|Regrowth|Rank 1": {
    "l": [
@@ -7936,7 +8009,9 @@
    "sc": "Nature",
    "cs": "changed",
    "ck": "n",
-   "cd": "Heals the target for 888 over 12 sec."
+   "cd": "Heals the target for 888 over 12 sec.",
+   "nt": 2,
+   "ns": "book"
   },
   "Druid|Remove Curse|": {
    "l": [
@@ -8270,7 +8345,7 @@
      ],
      [
       "Cultivation",
-      "Instant. Cultivate a nearby herb, growing a duplicate you can harvest without requiring Herbalism skill. Each herb may only be cultivated once. In play it goes on a 15 min cooldown, though its tooltip shows none.",
+      "Instant, 15 min cooldown. Cultivate a nearby herb, growing a duplicate you can harvest without requiring Herbalism skill. Each herb may only be cultivated once.",
       "inv_misc_flower_01"
      ],
      [
@@ -8298,7 +8373,7 @@
      ],
      [
       "Skysight",
-      "0.5 sec cast, 2 min cooldown. Increases your movement speed by 15% for 15 sec. Used at an elemental convergence it also grants Charged for 1 hour, which raises the bonus to 30%. Charged persists through death and ends when you enter a raid.",
+      "0.5 sec cast, 2 min cooldown. Increases your movement and mounted movement speed by 15% for 30 sec. Used at an elemental convergence it also grants Charged for 1 hour, which raises the bonus to 30%. Charged persists through death and ends when you enter a raid.",
       "ability_skyreach_lens_flare"
      ],
      [
@@ -8397,12 +8472,12 @@
   ],
   [
    "Lacerate",
-   "Bear bleed from later expansions. A Feral talent since the launch realms' hotfix of 30 Oct (row 4): the talent teaches rank 1 at 25, trainers rank 2 at 34 and ranks 3 to 5 at 42, 50 and 58. Shredding Attacks cuts its Rage cost. Thanks to a reader.",
+   "Bear bleed from later expansions. A Feral talent in row 4: the talent teaches rank 1 at 25, trainers rank 2 at 34 and ranks 3 to 5 at 42, 50 and 58. Shredding Attacks cuts its Rage cost.",
    "ability_druid_lacerate"
   ],
   [
    "Cure Poison",
-   "Still here: level 14 from the quest Power over Poison, as in Classic. Since build 70170 High Order Skyborne can take that quest too (Blizzard's notes).",
+   "Still here: level 14 from the quest Power over Poison, as in Classic. High Order Skyborne can take that quest too.",
    "spell_nature_nullifypoison"
   ]
  ],
